@@ -1,0 +1,36 @@
+# --- Brief (not ours to publish) ---
+AI_Aero_Technical_Exercise.docx
+~$*.docx
+
+# --- Data: large, and the brief asks us not to send it ---
+data/
+*.wav
+*.avi
+*.mp4
+*.zip
+*.part
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# --- Model weights / caches ---
+models/
+*.pt
+*.bin
+*.safetensors
+.cache/
+
+# --- Secrets (e.g. Hugging Face token for pyannote) ---
+.env
+
+# --- OS / editor junk ---
+Thumbs.db
+desktop.ini
+.DS_Store
+.vscode/
+.idea/
