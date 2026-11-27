@@ -4,14 +4,16 @@ Fetches, for each meeting (default ES2002a-d):
   - audio/<meeting>.Mix-Headset.wav   (all headset mics mixed to one track)
   - slidesBackUp/                     (slide captures, named <start>__<end>.jpg)
   - whiteboard/, pens/, shared-doc/   (small, optional extras)
-  - video/<meeting>.Overhead.avi      (only with --video)
+  - video/<meeting>.<View>.avi        (only with --video; low-res, 40-60 MB each)
 plus the AMI manual annotations v1.6.2 zip (reference transcripts etc.).
 
 Standard library only. Re-running skips files that are already downloaded.
 
 Usage:
-    python scripts/download_data.py                 # ES2002a-d into ./data/ami
-    python scripts/download_data.py --video         # also grab the overhead video
+    python scripts/download_data.py                        # ES2002a-d into ./data/ami
+    python scripts/download_data.py --video                # + Corner and Overhead video
+    python scripts/download_data.py --video Corner --meetings ES2002a
+    python scripts/download_data.py --video Corner --video-orig   # full resolution
     python scripts/download_data.py --meetings ES2002a ES2002b
 """
 
@@ -29,6 +31,7 @@ ANNOTATIONS_URL = (
     "https://groups.inf.ed.ac.uk/ami/AMICorpusAnnotations/ami_public_manual_1.6.2.zip"
 )
 EXTRA_FOLDERS = ["slidesBackUp", "whiteboard", "pens", "shared-doc"]
+VIDEO_VIEWS = ["Corner", "Overhead", "Closeup1", "Closeup2", "Closeup3", "Closeup4"]
 HREF_RE = re.compile(r'href="([^"?/][^"]*)"')
 RETRY_CODES = {429, 500, 502, 503, 504}
 MAX_TRIES = 6
@@ -114,8 +117,11 @@ def main() -> int:
     p.add_argument("--meetings", nargs="+",
                    default=["ES2002a", "ES2002b", "ES2002c", "ES2002d"])
     p.add_argument("--out", type=Path, default=Path("data/ami"))
-    p.add_argument("--video", action="store_true",
-                   help="also download the low-res overhead video")
+    p.add_argument("--video", nargs="*", choices=VIDEO_VIEWS, default=None,
+                   help="also download room video (low-res). No value = Corner + Overhead; "
+                        "or name views, e.g. --video Corner")
+    p.add_argument("--video-orig", action="store_true",
+                   help="full-resolution video instead (~340 MB per file)")
     args = p.parse_args()
     out: Path = args.out
 
@@ -142,11 +148,14 @@ def main() -> int:
         for m in args.meetings:
             mirror_folder(f"{MIRROR}/{m}/{folder}/", mdir(m) / folder)
 
-    if args.video:
-        print("\nVideo")
+    if args.video is not None:
+        views = args.video or ["Corner", "Overhead"]
+        suffix = "_orig" if args.video_orig else ""
+        print(f"\nVideo ({', '.join(views)}{', full resolution' if suffix else ''})")
         for m in args.meetings:
-            fetch(f"{MIRROR}/{m}/video/{m}.Overhead.avi",
-                  mdir(m) / "video" / f"{m}.Overhead.avi")
+            for view in views:
+                name = f"{m}.{view}{suffix}.avi"
+                fetch(f"{MIRROR}/{m}/video/{name}", mdir(m) / "video" / name)
 
     print(f"\nData is in {out.resolve()}")
     if FAILED:
