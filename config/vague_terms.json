@@ -1,0 +1,14 @@
+{
+  "description": "Words flagged as possibly vague (deictic) by the brute-force baseline. A transcript word is flagged if, lower-cased with punctuation and any contraction ending ('s, 'll, 'd, 're, 've) removed, it equals one of these. Add or remove words here; scripts/build_timeline.py reads this file.",
+  "words": {
+    "this": "demonstrative",
+    "that": "demonstrative",
+    "these": "demonstrative",
+    "those": "demonstrative",
+    "here": "place",
+    "there": "place",
+    "it": "pronoun",
+    "one": "pronoun",
+    "ones": "pronoun"
+  }
+}

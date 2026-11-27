@@ -1,0 +1,241 @@
+{
+  "labels": 42,
+  "categories": {
+    "Recording Set-up": 7,
+    "Physical Object": 11,
+    "On Screen Element": 10,
+    "On Screen Slide": 3,
+    "Whiteboard: Entire Drawing": 2,
+    "Whiteboard: Element of Drawing": 5,
+    "Gesture / Action": 4
+  },
+  "truth_kinds": {
+    "none": 22,
+    "screen": 9,
+    "not_captured": 4,
+    "whiteboard": 7
+  },
+  "methods": {
+    "baseline": {
+      "correct": 0,
+      "answered": 16,
+      "abstain": 26,
+      "abstain_appropriate": 18,
+      "accuracy": 0.0,
+      "precision_when_answering": 0.0
+    },
+    "lag +10 s": {
+      "correct": 1,
+      "answered": 16,
+      "abstain": 26,
+      "abstain_appropriate": 18,
+      "accuracy": 0.024,
+      "precision_when_answering": 0.062
+    },
+    "lag +20 s": {
+      "correct": 3,
+      "answered": 18,
+      "abstain": 24,
+      "abstain_appropriate": 17,
+      "accuracy": 0.071,
+      "precision_when_answering": 0.167
+    },
+    "lag +30 s": {
+      "correct": 4,
+      "answered": 20,
+      "abstain": 22,
+      "abstain_appropriate": 16,
+      "accuracy": 0.095,
+      "precision_when_answering": 0.2
+    },
+    "lag +60 s": {
+      "correct": 2,
+      "answered": 22,
+      "abstain": 20,
+      "abstain_appropriate": 15,
+      "accuracy": 0.048,
+      "precision_when_answering": 0.091
+    },
+    "next update": {
+      "correct": 6,
+      "answered": 32,
+      "abstain": 10,
+      "abstain_appropriate": 8,
+      "accuracy": 0.143,
+      "precision_when_answering": 0.188
+    },
+    "next update within 60 s, else current": {
+      "correct": 6,
+      "answered": 23,
+      "abstain": 19,
+      "abstain_appropriate": 14,
+      "accuracy": 0.143,
+      "precision_when_answering": 0.261
+    },
+    "text match W=10 s": {
+      "correct": 0,
+      "answered": 16,
+      "abstain": 26,
+      "abstain_appropriate": 18,
+      "accuracy": 0.0,
+      "precision_when_answering": 0.0
+    },
+    "text match W=30 s": {
+      "correct": 1,
+      "answered": 17,
+      "abstain": 25,
+      "abstain_appropriate": 18,
+      "accuracy": 0.024,
+      "precision_when_answering": 0.059
+    },
+    "text match W=60 s": {
+      "correct": 2,
+      "answered": 18,
+      "abstain": 24,
+      "abstain_appropriate": 18,
+      "accuracy": 0.048,
+      "precision_when_answering": 0.111
+    },
+    "router: whiteboard + text match": {
+      "correct": 8,
+      "answered": 22,
+      "abstain": 20,
+      "abstain_appropriate": 18,
+      "accuracy": 0.19,
+      "precision_when_answering": 0.364
+    },
+    "router: whiteboard + next update (60 s) + abstain": {
+      "correct": 13,
+      "answered": 28,
+      "abstain": 14,
+      "abstain_appropriate": 14,
+      "accuracy": 0.31,
+      "precision_when_answering": 0.464
+    }
+  },
+  "per_category_correct": {
+    "baseline": {
+      "Recording Set-up": 0,
+      "Physical Object": 0,
+      "On Screen Element": 0,
+      "On Screen Slide": 0,
+      "Whiteboard: Entire Drawing": 0,
+      "Whiteboard: Element of Drawing": 0,
+      "Gesture / Action": 0
+    },
+    "lag +10 s": {
+      "Recording Set-up": 0,
+      "Physical Object": 0,
+      "On Screen Element": 1,
+      "On Screen Slide": 0,
+      "Whiteboard: Entire Drawing": 0,
+      "Whiteboard: Element of Drawing": 0,
+      "Gesture / Action": 0
+    },
+    "lag +20 s": {
+      "Recording Set-up": 0,
+      "Physical Object": 0,
+      "On Screen Element": 2,
+      "On Screen Slide": 1,
+      "Whiteboard: Entire Drawing": 0,
+      "Whiteboard: Element of Drawing": 0,
+      "Gesture / Action": 0
+    },
+    "lag +30 s": {
+      "Recording Set-up": 0,
+      "Physical Object": 0,
+      "On Screen Element": 3,
+      "On Screen Slide": 1,
+      "Whiteboard: Entire Drawing": 0,
+      "Whiteboard: Element of Drawing": 0,
+      "Gesture / Action": 0
+    },
+    "lag +60 s": {
+      "Recording Set-up": 0,
+      "Physical Object": 0,
+      "On Screen Element": 2,
+      "On Screen Slide": 0,
+      "Whiteboard: Entire Drawing": 0,
+      "Whiteboard: Element of Drawing": 0,
+      "Gesture / Action": 0
+    },
+    "next update": {
+      "Recording Set-up": 0,
+      "Physical Object": 0,
+      "On Screen Element": 5,
+      "On Screen Slide": 1,
+      "Whiteboard: Entire Drawing": 0,
+      "Whiteboard: Element of Drawing": 0,
+      "Gesture / Action": 0
+    },
+    "next update within 60 s, else current": {
+      "Recording Set-up": 0,
+      "Physical Object": 0,
+      "On Screen Element": 5,
+      "On Screen Slide": 1,
+      "Whiteboard: Entire Drawing": 0,
+      "Whiteboard: Element of Drawing": 0,
+      "Gesture / Action": 0
+    },
+    "text match W=10 s": {
+      "Recording Set-up": 0,
+      "Physical Object": 0,
+      "On Screen Element": 0,
+      "On Screen Slide": 0,
+      "Whiteboard: Entire Drawing": 0,
+      "Whiteboard: Element of Drawing": 0,
+      "Gesture / Action": 0
+    },
+    "text match W=30 s": {
+      "Recording Set-up": 0,
+      "Physical Object": 0,
+      "On Screen Element": 1,
+      "On Screen Slide": 0,
+      "Whiteboard: Entire Drawing": 0,
+      "Whiteboard: Element of Drawing": 0,
+      "Gesture / Action": 0
+    },
+    "text match W=60 s": {
+      "Recording Set-up": 0,
+      "Physical Object": 0,
+      "On Screen Element": 2,
+      "On Screen Slide": 0,
+      "Whiteboard: Entire Drawing": 0,
+      "Whiteboard: Element of Drawing": 0,
+      "Gesture / Action": 0
+    },
+    "router: whiteboard + text match": {
+      "Recording Set-up": 0,
+      "Physical Object": 0,
+      "On Screen Element": 1,
+      "On Screen Slide": 0,
+      "Whiteboard: Entire Drawing": 2,
+      "Whiteboard: Element of Drawing": 5,
+      "Gesture / Action": 0
+    },
+    "router: whiteboard + next update (60 s) + abstain": {
+      "Recording Set-up": 0,
+      "Physical Object": 0,
+      "On Screen Element": 5,
+      "On Screen Slide": 1,
+      "Whiteboard: Entire Drawing": 2,
+      "Whiteboard: Element of Drawing": 5,
+      "Gesture / Action": 0
+    }
+  },
+  "window_ceiling_screen_labels": {
+    "W=10 s": 1,
+    "W=30 s": 5,
+    "W=60 s": 6
+  },
+  "baseline_failure_reasons": {
+    "no data source (Physical Object)": 11,
+    "no data source (Recording Set-up)": 7,
+    "referent is the whiteboard": 7,
+    "capture late": 6,
+    "slide never captured": 4,
+    "no data source (Gesture / Action)": 4,
+    "wrong screen (right one shown earlier)": 3
+  },
+  "caveat": "router thresholds and word lists were chosen on these same labels"
+}

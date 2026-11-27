@@ -1,0 +1,8427 @@
+{
+  "source": "reference",
+  "vague_terms": [
+    "here",
+    "it",
+    "one",
+    "ones",
+    "that",
+    "there",
+    "these",
+    "this",
+    "those"
+  ],
+  "watched_spans": {
+    "ES2002b": [
+      [
+        0,
+        null
+      ]
+    ],
+    "ES2002c": [
+      [
+        0,
+        null
+      ]
+    ],
+    "ES2002d": [
+      [
+        400,
+        1260
+      ]
+    ]
+  },
+  "flagged_words": 1335,
+  "flagged_words_in_a_reference": 51,
+  "word_precision": 0.0382,
+  "labels": 42,
+  "labels_detected": 40,
+  "label_recall": 0.9524,
+  "flagged_segments": 434,
+  "flagged_segments_with_a_reference": 39,
+  "segment_precision": 0.0899,
+  "per_meeting": {
+    "ES2002b": {
+      "flagged_words": 504,
+      "in_reference": 20,
+      "precision": 0.0397
+    },
+    "ES2002c": {
+      "flagged_words": 607,
+      "in_reference": 21,
+      "precision": 0.0346
+    },
+    "ES2002d": {
+      "flagged_words": 224,
+      "in_reference": 10,
+      "precision": 0.0446
+    }
+  },
+  "per_term": {
+    "that": {
+      "flagged": 478,
+      "in_reference": 14,
+      "precision": 0.0293
+    },
+    "it": {
+      "flagged": 453,
+      "in_reference": 8,
+      "precision": 0.0177
+    },
+    "this": {
+      "flagged": 127,
+      "in_reference": 10,
+      "precision": 0.0787
+    },
+    "one": {
+      "flagged": 95,
+      "in_reference": 4,
+      "precision": 0.0421
+    },
+    "there": {
+      "flagged": 94,
+      "in_reference": 2,
+      "precision": 0.0213
+    },
+    "here": {
+      "flagged": 37,
+      "in_reference": 11,
+      "precision": 0.2973
+    },
+    "these": {
+      "flagged": 27,
+      "in_reference": 1,
+      "precision": 0.037
+    },
+    "those": {
+      "flagged": 14,
+      "in_reference": 1,
+      "precision": 0.0714
+    },
+    "ones": {
+      "flagged": 10,
+      "in_reference": 0,
+      "precision": 0.0
+    }
+  },
+  "per_category": {
+    "Gesture / Action": {
+      "labels": 4,
+      "detected": 4,
+      "recall": 1.0
+    },
+    "On Screen Element": {
+      "labels": 10,
+      "detected": 9,
+      "recall": 0.9
+    },
+    "On Screen Slide": {
+      "labels": 3,
+      "detected": 3,
+      "recall": 1.0
+    },
+    "Physical Object": {
+      "labels": 11,
+      "detected": 11,
+      "recall": 1.0
+    },
+    "Recording Set-up": {
+      "labels": 7,
+      "detected": 7,
+      "recall": 1.0
+    },
+    "Whiteboard: Element of Drawing": {
+      "labels": 5,
+      "detected": 4,
+      "recall": 0.8
+    },
+    "Whiteboard: Entire Drawing": {
+      "labels": 2,
+      "detected": 2,
+      "recall": 1.0
+    }
+  },
+  "misses": [
+    {
+      "meeting": "ES2002b",
+      "time": "24:37",
+      "trigger": "into the diagram first",
+      "category": "On Screen Element",
+      "reason": "no flagged word in trigger"
+    },
+    {
+      "meeting": "ES2002c",
+      "time": "36:49",
+      "trigger": "somewhere",
+      "category": "Whiteboard: Element of Drawing",
+      "reason": "no flagged word in trigger"
+    }
+  ],
+  "matching_notes": [],
+  "flags": [
+    {
+      "meeting": "ES2002b",
+      "time": 14.65,
+      "word": "that",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 26.64,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 26.88,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 102.38,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 106.09,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 107.77,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 110.44,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 118.39,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 123.37,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 131.71,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 134.82,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 136.76,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 137.79,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 143.11,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 143.69,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 146.34,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 154.97,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 156.03,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 163.32,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 170.59,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 176.13,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 177.75,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 177.95,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 182.39,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 184.38,
+      "word": "those",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 200.56,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 218.79,
+      "word": "this",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 258.65,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 292.51,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 293.68,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 295.73,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 297.41,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 297.54,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 302.47,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 305.06,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 315.66,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 317.42,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 317.84,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 318.74,
+      "word": "this",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 318.88,
+      "word": "one",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 320.13,
+      "word": "that",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 320.23,
+      "word": "one",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 320.96,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 321.05,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 322.28,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 323.03,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 337.79,
+      "word": "that",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 339.46,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 340.03,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 340.2,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 342.89,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 346.71,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 348.25,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 355.17,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 357.33,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 357.72,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 365.29,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 366.17,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 368.71,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 378.78,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 398.29,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 406.84,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 413.65,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 414.84,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 415.13,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 415.95,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 416.27,
+      "word": "one",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 421.61,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 423.62,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 425.23,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 426.4,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 430.04,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 430.75,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 432.79,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 426.4,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 434.57,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 436.3,
+      "word": "one",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 439.87,
+      "word": "that",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 451.46,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 455.95,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 457.76,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 462.39,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 463.32,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 475.52,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 476.3,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 477.12,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 477.95,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 483.82,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 485.48,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 487.43,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 491.5,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 511.89,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 512.62,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 518.86,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 519.66,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 535.01,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 541.14,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 544.99,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 548.23,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 560.46,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 560.81,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 561.64,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 564.34,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 569.18,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 570.01,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 580.04,
+      "word": "those",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 607.28,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 609.07,
+      "word": "ones",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 609.29,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 612.3,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 615.53,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 616.89,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 619.45,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 619.61,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 624.42,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 629.99,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 630.8,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 635.34,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 637.47,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 639.76,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 642.36,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 652.83,
+      "word": "this",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 653.34,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 654.45,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 662.02,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 683.95,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 685.66,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 686.66,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 688.66,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 699.64,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 700.89,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 716.45,
+      "word": "here",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 719.81,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 736.32,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 736.49,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 739.39,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 710.42,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 710.75,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 756.74,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 765.19,
+      "word": "that",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 765.57,
+      "word": "that",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 766.07,
+      "word": "it",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 770.8,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 778.99,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 779.97,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 779.77,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 784.31,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 788.5,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 789.47,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 791.02,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 791.13,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 801.83,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 806.87,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 813.94,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 816.64,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 819.82,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 826.16,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 828.89,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 831.55,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 834.52,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 838.68,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 841.36,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 850.62,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 859.89,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 866.78,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 867.99,
+      "word": "here",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 869.62,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 884.37,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 894.42,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 902.69,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 903.62,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 914.87,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 919.89,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 920.26,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 921.3,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 922.42,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 926.38,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 927.93,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 937.1,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 941.55,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 944.94,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 946.8,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 952.02,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 957.14,
+      "word": "those",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 966.9,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 968.77,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 972.29,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 972.71,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 976.25,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 977.66,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 988.34,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 990.6,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 995.16,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1000.39,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1001.99,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1003.13,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1004.98,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1018.53,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1024.59,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1036.27,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1040.84,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1041.64,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1043.38,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1046.16,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1048.93,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1051.9,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1057.71,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1060.46,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1065.46,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1066.01,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1066.59,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1067.91,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1072.24,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1072.49,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1073.36,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1074.08,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1077.22,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1079.26,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1082.43,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1088.84,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1089.84,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1098.61,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1100.77,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1101.28,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1111.71,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1112.27,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1118.91,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1100.53,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1132.37,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1134.14,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1136.13,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1138.87,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1141.02,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1144.23,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1150.62,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1151.97,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1153.87,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1154.44,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1177.09,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1177.39,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1178.95,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1179.39,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1182.22,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1182.73,
+      "word": "this",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1213.22,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1214.29,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1217.38,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1219.88,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1220.33,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1221.54,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1225.87,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1227.39,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1230.61,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1233.91,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1237.11,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1242.6,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1246.68,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1249.17,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1252.68,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1254.33,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1264.31,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1265.62,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1267.33,
+      "word": "those",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1285.65,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1286.36,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1296.34,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1296.55,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1296.88,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1308.52,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1321.61,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1314.42,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1326.08,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1328.85,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1329.88,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1337.16,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1340.94,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1342.5,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1344.53,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1346.6,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1346.86,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1347.39,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1329.7,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1330.35,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1362.67,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1362.93,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1367.8,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1368.18,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1370.08,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1373.72,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1362.54,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1363.15,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1381.67,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1384.4,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1386.28,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1387.29,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1392.11,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1396.31,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1397.29,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1399.17,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1401.8,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1402.26,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1402.4,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1407.16,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1410.6,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1411.75,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1413.41,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1413.35,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1417.74,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1422.35,
+      "word": "this",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1426.0,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1428.41,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1436.68,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1437.67,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1438.49,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1453.33,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1455.95,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1457.17,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1466.9,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1467.08,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1470.49,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1475.42,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1475.91,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1479.26,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1483.34,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1488.62,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1491.21,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1497.12,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1499.01,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1500.72,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1505.34,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1513.71,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1516.58,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1517.85,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1521.27,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1521.46,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1522.82,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1527.48,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1531.17,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1532.35,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1535.64,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1553.21,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1556.96,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1558.63,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1559.5,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1562.87,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1566.02,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1573.23,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1577.18,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1578.4,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1579.37,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1580.67,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1587.96,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1592.0,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1601.13,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1602.43,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1603.35,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1610.25,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1616.3,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1620.79,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1621.85,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1622.73,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1623.59,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1613.14,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1624.79,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1625.22,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1626.7,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1627.27,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1631.79,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1645.27,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1645.67,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1650.35,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1658.23,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1660.49,
+      "word": "those",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1661.16,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1664.87,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1666.12,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1666.6,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1668.53,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1680.71,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1685.68,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1688.18,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1688.7,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1689.66,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1690.06,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1692.37,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1692.94,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1695.39,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1699.43,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1703.36,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1704.85,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1704.95,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1707.23,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1707.62,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1717.07,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1718.21,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1719.42,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1721.07,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1721.35,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1721.58,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1724.08,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1727.98,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1734.39,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1735.88,
+      "word": "here",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1736.8,
+      "word": "here",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1737.39,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1737.92,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1738.97,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1739.77,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1741.39,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1747.71,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1750.82,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1758.29,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1758.56,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1759.46,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1759.92,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1763.69,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1764.44,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1766.38,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1775.23,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1779.63,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1785.86,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1787.93,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1788.62,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1791.56,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1794.06,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1796.08,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1796.87,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1801.22,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1803.93,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1809.55,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1834.34,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1837.17,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1840.22,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1859.33,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1861.2,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1854.77,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1865.24,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1865.35,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1875.46,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1880.52,
+      "word": "those",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1883.71,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1888.57,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1888.89,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1889.28,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1889.78,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1890.76,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1895.15,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1905.46,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1905.74,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1912.0,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1913.29,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1914.59,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1917.05,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1925.02,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1926.94,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1928.93,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1930.46,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1935.09,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1946.63,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1948.59,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1949.2,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1954.42,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1955.06,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1955.37,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1956.64,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1957.31,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1958.15,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1959.76,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1961.99,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1959.85,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1981.67,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1983.09,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1989.81,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2033.47,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2034.35,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2036.29,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2041.28,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2042.4,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2038.48,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2048.14,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2074.62,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2077.77,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2085.32,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2093.08,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2095.88,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2100.43,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2106.23,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2111.88,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2119.34,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2119.88,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2121.42,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2123.19,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2125.62,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2126.98,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2127.27,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2127.8,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2130.86,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2138.58,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2141.96,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2145.95,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2149.47,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2153.64,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2153.9,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 2154.18,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 4.6,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 5.85,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 6.95,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 8.1,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 18.09,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 35.63,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 35.79,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 39.05,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 43.26,
+      "word": "those",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 59.46,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 61.06,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 64.08,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 64.06,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 70.58,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 73.45,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 75.18,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 76.03,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 83.04,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 85.72,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 93.23,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 92.19,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 109.09,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 113.84,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 115.32,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 118.36,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 121.2,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 128.21,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 136.34,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 146.74,
+      "word": "it",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 147.87,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 151.19,
+      "word": "this",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 164.26,
+      "word": "it",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 165.29,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 169.95,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 179.59,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 180.45,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 184.29,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 186.74,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 187.17,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 187.97,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 190.56,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 191.59,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 195.59,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 197.56,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 187.05,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 201.95,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 202.53,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 206.07,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 207.33,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 214.09,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 217.12,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 221.98,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 227.23,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 227.42,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 230.34,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 234.81,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 235.93,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 237.28,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 237.39,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 239.33,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 240.54,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 248.44,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 248.93,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 249.76,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 255.26,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 262.21,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 265.15,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 266.36,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 266.55,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 269.05,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 269.72,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 275.95,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 279.9,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 282.46,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 288.58,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 291.68,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 293.79,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 306.98,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 309.11,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 309.95,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 310.24,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 312.35,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 313.62,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 314.18,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 317.1,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 317.63,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 323.7,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 324.95,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 326.62,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 332.0,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 339.22,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 341.22,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 341.43,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 347.23,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 350.7,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 352.71,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 353.69,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 355.35,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 357.61,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 358.95,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 362.23,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 362.85,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 381.46,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 382.1,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 392.47,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 393.22,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 393.9,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 403.68,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 404.13,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 409.77,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 409.97,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 413.12,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 419.34,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 419.46,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 420.1,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 425.48,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 428.04,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 432.05,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 433.03,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 447.44,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 447.83,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 449.89,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 453.8,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 457.86,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 461.91,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 472.53,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 473.44,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 476.01,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 476.55,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 477.37,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 478.5,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 485.54,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 490.06,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 497.13,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 497.75,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 498.11,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 503.9,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 508.27,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 509.77,
+      "word": "those",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 514.28,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 515.81,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 516.58,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 521.08,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 524.73,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 527.9,
+      "word": "ones",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 528.4,
+      "word": "ones",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 531.51,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 534.78,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 542.01,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 546.78,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 550.61,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 556.73,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 561.82,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 567.04,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 571.28,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 572.12,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 577.27,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 581.6,
+      "word": "those",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 581.94,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 585.01,
+      "word": "those",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 583.06,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 591.25,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 640.78,
+      "word": "it",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 647.89,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 658.65,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 658.8,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 662.05,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 665.6,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 670.42,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 672.43,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 678.13,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 680.21,
+      "word": "ones",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 680.75,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 685.03,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 689.1,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 704.83,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 718.8,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 732.46,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 733.05,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 735.68,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 736.99,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 737.69,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 739.94,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 740.88,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 745.88,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 746.26,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 754.79,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 765.47,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 769.34,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 773.36,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 774.49,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 777.54,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 781.94,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 784.2,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 784.29,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 789.47,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 789.75,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 795.11,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 798.52,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 804.64,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 806.37,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 810.23,
+      "word": "ones",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 821.41,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 825.66,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 826.38,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 833.87,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 840.07,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 844.65,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 846.11,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 846.5,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 849.94,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 854.59,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 855.6,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 859.48,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 874.07,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 874.19,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 878.12,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 878.79,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 879.03,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 899.84,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 902.63,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 903.54,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 918.28,
+      "word": "this",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 920.23,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 925.44,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 925.55,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 947.2,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 948.21,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 954.27,
+      "word": "that",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 954.73,
+      "word": "it",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 967.89,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 969.59,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 979.05,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 991.36,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 993.64,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1003.07,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1015.56,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1019.28,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1026.91,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1027.81,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1030.36,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1032.64,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1033.5,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1038.14,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1041.89,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1042.4,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1043.54,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1045.87,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1047.69,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1051.08,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1064.32,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1067.64,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1072.47,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1072.59,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1078.54,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1081.15,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1082.63,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1086.21,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1116.56,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1116.7,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1124.23,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1127.25,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1138.92,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1142.12,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1157.5,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1159.56,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1163.15,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1170.53,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1170.88,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1172.71,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1176.13,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1166.99,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1167.16,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1169.61,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1179.95,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1183.31,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1185.01,
+      "word": "ones",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1189.6,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1198.61,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1200.59,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1201.16,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1204.05,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1206.62,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1206.83,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1208.08,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1208.98,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1209.92,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1210.71,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1211.08,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1214.09,
+      "word": "those",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1215.02,
+      "word": "those",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1217.64,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1217.86,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1218.47,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1219.33,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1225.61,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1234.56,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1242.6,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1264.55,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1275.35,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1291.62,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1298.99,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1301.24,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1303.77,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1305.51,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1318.49,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1318.67,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1302.79,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1322.57,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1330.24,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1340.03,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1340.49,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1349.08,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1351.3,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1352.02,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1353.32,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1355.56,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1356.2,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1358.86,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1360.27,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1361.94,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1362.67,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1365.65,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1371.89,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1374.61,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1373.6,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1382.08,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1382.72,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1388.25,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1389.17,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1389.57,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1404.59,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1408.44,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1412.24,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1414.01,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1416.4,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1419.39,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1420.17,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1422.84,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1423.88,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1424.19,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1442.27,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1443.9,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1455.92,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1464.46,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1466.14,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1468.66,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1481.43,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1487.03,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1496.24,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1500.06,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1500.32,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1504.5,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1502.38,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1502.01,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1520.04,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1526.09,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1527.78,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1530.97,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1532.49,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1547.3,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1548.5,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1548.97,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1524.83,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1568.38,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1571.84,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1572.91,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1578.78,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1581.33,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1585.95,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1587.08,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1591.1,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1598.88,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1604.42,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1605.48,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1606.96,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1597.25,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1611.66,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1616.1,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1620.77,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1627.02,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1631.08,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1632.09,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1636.26,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1638.32,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1639.22,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1640.15,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1657.6,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1658.82,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1659.6,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1663.4,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1670.51,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1672.73,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1691.14,
+      "word": "that",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1692.61,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1694.14,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1699.6,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1696.75,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1704.26,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1712.21,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1715.49,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1717.23,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1723.35,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1724.89,
+      "word": "this",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1725.31,
+      "word": "here",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1735.73,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1735.82,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1737.37,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1739.76,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1739.91,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1741.43,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1746.2,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1747.58,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1748.43,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1749.62,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1751.35,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1751.78,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1754.11,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1747.66,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1755.64,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1756.69,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1764.14,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1769.55,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1770.14,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1776.81,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1776.61,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1778.39,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1781.35,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1783.04,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1785.82,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1780.57,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1788.54,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1790.71,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1792.06,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1801.13,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1801.92,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1802.44,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1806.59,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1807.87,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1808.22,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1814.35,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1817.16,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1818.54,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1831.92,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1816.93,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1817.43,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1834.85,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1842.91,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1845.34,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1863.27,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1866.71,
+      "word": "ones",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1867.39,
+      "word": "ones",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1872.36,
+      "word": "ones",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1884.52,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1884.72,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1893.04,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1893.37,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1918.59,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1923.41,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1929.15,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1931.25,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1932.85,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1935.62,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1939.79,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1941.91,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1943.91,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1944.77,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1949.95,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1951.22,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1952.31,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1953.11,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1959.98,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1962.47,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1969.72,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1971.82,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1973.99,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1979.44,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1985.9,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1987.42,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1989.4,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1989.88,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1991.55,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1996.41,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1997.89,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1998.64,
+      "word": "here",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1999.34,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2002.5,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2011.46,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2022.01,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2025.08,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2025.46,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2029.38,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2034.37,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2034.5,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2037.3,
+      "word": "those",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2041.27,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2043.09,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2051.18,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2053.34,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2045.27,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2046.27,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2059.22,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2062.38,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2062.63,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2057.05,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2063.2,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2064.48,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2067.75,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2069.98,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2071.24,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2074.36,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2077.0,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2079.86,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2080.6,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2082.65,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2084.07,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2099.2,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2105.16,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2106.16,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2107.07,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2108.09,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2108.89,
+      "word": "it",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2109.17,
+      "word": "that",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2110.54,
+      "word": "it",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2110.81,
+      "word": "that",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2114.65,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2116.51,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2116.99,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2117.56,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2121.8,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2122.03,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2123.62,
+      "word": "that",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2125.28,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2126.41,
+      "word": "that",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2132.44,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2136.41,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2148.31,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2150.61,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2157.62,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2161.27,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2163.51,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2164.35,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2165.65,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2170.3,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2173.76,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2186.2,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2192.48,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2196.99,
+      "word": "this",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2197.53,
+      "word": "here",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2199.84,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2201.19,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2201.76,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2201.96,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2204.08,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2209.52,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2210.24,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2216.29,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2216.2,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2219.01,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2225.12,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2230.53,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2231.85,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2233.6,
+      "word": "here",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2235.31,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2235.54,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2236.1,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2238.05,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2238.79,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2243.74,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2244.75,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2248.74,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2251.78,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2258.62,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2261.48,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2263.72,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2250.78,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2266.26,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2266.91,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2273.97,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2279.32,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2281.75,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2284.92,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2285.7,
+      "word": "that",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2286.08,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2287.5,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2287.84,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2287.29,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2293.15,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2294.08,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2294.69,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2295.75,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2297.23,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2308.18,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2316.07,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2316.22,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2320.83,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2328.01,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2328.58,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2331.22,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2332.97,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2334.74,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2338.61,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2340.89,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2368.4,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2383.43,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2395.9,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2401.22,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 419.2,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 419.97,
+      "word": "here",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 431.12,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 432.56,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 435.23,
+      "word": "here",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 438.53,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 450.67,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 454.73,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 456.15,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 464.68,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 472.7,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 474.96,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 477.34,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 478.28,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 478.5,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 479.44,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 483.0,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 484.71,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 484.83,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 486.6,
+      "word": "there",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 487.22,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 507.11,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 507.68,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 508.15,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 508.42,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 511.51,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 515.64,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 515.8,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 529.03,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 529.41,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 535.27,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 535.91,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 539.9,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 557.09,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 574.58,
+      "word": "ones",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 575.17,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 576.87,
+      "word": "those",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 580.03,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 581.33,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 582.05,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 583.7,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 581.01,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 582.46,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 581.75,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 582.15,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 597.14,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 622.65,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 623.25,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 632.42,
+      "word": "that",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 632.86,
+      "word": "there",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 635.3,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 635.72,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 636.39,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 646.37,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 649.86,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 650.31,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 651.51,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 653.26,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 653.07,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 654.38,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 656.01,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 659.09,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 659.57,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 660.85,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 661.12,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 668.75,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 668.86,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 681.38,
+      "word": "here",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 682.38,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 683.62,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 688.54,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 692.45,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 695.27,
+      "word": "these",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 697.94,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 692.44,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 692.68,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 702.56,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 707.64,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 718.07,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 721.66,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 721.83,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 724.85,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 727.73,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 730.68,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 730.98,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 731.12,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 734.38,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 734.75,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 738.06,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 740.7,
+      "word": "this",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 745.65,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 748.9,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 749.52,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 750.17,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 759.38,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 759.51,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 766.73,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 770.77,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 773.86,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 778.02,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 778.23,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 802.82,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 804.09,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 804.22,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 809.38,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 810.08,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 814.5,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 816.05,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 822.49,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 828.17,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 838.3,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 838.6,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 839.06,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 840.61,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 840.73,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 844.34,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 844.77,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 846.44,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 848.61,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 852.17,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 852.53,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 857.32,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 858.55,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 858.77,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 859.32,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 863.47,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 865.96,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 866.23,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 866.58,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 867.13,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 876.24,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 876.36,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 876.83,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 877.93,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 881.45,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 900.02,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 909.11,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 933.54,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 937.08,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 940.86,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 942.56,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 944.3,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 947.18,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 951.0,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 952.87,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 956.87,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 958.01,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 958.42,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 962.69,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 963.91,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 973.27,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 974.86,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 979.98,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 985.42,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 995.43,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 996.88,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1001.93,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1005.92,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1006.53,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1007.65,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1007.78,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1011.06,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1015.71,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1026.66,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1028.19,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1028.38,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1035.18,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1035.51,
+      "word": "these",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1040.31,
+      "word": "this",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1048.75,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1052.98,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1056.23,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1062.44,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1062.68,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1064.12,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1077.9,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1081.56,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1081.78,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1084.17,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1089.14,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1089.81,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1090.56,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1090.93,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1096.13,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1103.33,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1111.31,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1127.61,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1136.03,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1138.04,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1152.47,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1154.07,
+      "word": "it",
+      "hit": true
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1154.67,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1155.17,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1158.26,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1159.25,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1159.04,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1165.41,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1168.16,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1170.11,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1175.13,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1177.56,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1177.91,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1184.31,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1185.15,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1187.1,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1187.9,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1191.61,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1191.78,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1194.21,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1195.38,
+      "word": "there",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1199.73,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1201.45,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1201.96,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1204.75,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1210.03,
+      "word": "here",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1227.67,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1243.87,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1247.81,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1249.41,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1251.05,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1251.03,
+      "word": "one",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1253.39,
+      "word": "that",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1253.82,
+      "word": "it",
+      "hit": false
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1259.28,
+      "word": "it",
+      "hit": false
+    }
+  ],
+  "labels_on_timeline": [
+    {
+      "meeting": "ES2002b",
+      "time": 14.6,
+      "category": "Recording Set-up",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 217.2,
+      "category": "Physical Object",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 315.7,
+      "category": "On Screen Element",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 315.7,
+      "category": "On Screen Element",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 334.4,
+      "category": "On Screen Element",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 415.5,
+      "category": "On Screen Element",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 434.1,
+      "category": "On Screen Element",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 434.1,
+      "category": "On Screen Element",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 652.6,
+      "category": "Physical Object",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 731.1,
+      "category": "On Screen Slide",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 764.7,
+      "category": "Recording Set-up",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 863.8,
+      "category": "On Screen Slide",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1176.0,
+      "category": "On Screen Element",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1417.4,
+      "category": "Physical Object",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1477.1,
+      "category": "On Screen Element",
+      "detected": false
+    },
+    {
+      "meeting": "ES2002b",
+      "time": 1707.2,
+      "category": "Physical Object",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 144.6,
+      "category": "Recording Set-up",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 148.6,
+      "category": "Recording Set-up",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 161.6,
+      "category": "Recording Set-up",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 161.6,
+      "category": "On Screen Slide",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 640.7,
+      "category": "Recording Set-up",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 916.1,
+      "category": "Physical Object",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 954.1,
+      "category": "Recording Set-up",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1690.8,
+      "category": "Whiteboard: Entire Drawing",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1722.7,
+      "category": "Whiteboard: Element of Drawing",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 1997.2,
+      "category": "Whiteboard: Element of Drawing",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2105.6,
+      "category": "Gesture / Action",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2121.2,
+      "category": "Gesture / Action",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2126.4,
+      "category": "Gesture / Action",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2193.2,
+      "category": "Whiteboard: Entire Drawing",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2209.5,
+      "category": "Whiteboard: Element of Drawing",
+      "detected": false
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2229.0,
+      "category": "Whiteboard: Element of Drawing",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002c",
+      "time": 2283.5,
+      "category": "Whiteboard: Element of Drawing",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 413.9,
+      "category": "On Screen Element",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 431.0,
+      "category": "On Screen Element",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 482.4,
+      "category": "Physical Object",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 573.9,
+      "category": "Physical Object",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 631.8,
+      "category": "Physical Object",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 679.5,
+      "category": "Physical Object",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 692.4,
+      "category": "Physical Object",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 735.5,
+      "category": "Gesture / Action",
+      "detected": true
+    },
+    {
+      "meeting": "ES2002d",
+      "time": 1152.0,
+      "category": "Physical Object",
+      "detected": true
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+meeting,time,category,trigger,truth,baseline,lag +10 s,lag +20 s,lag +30 s,lag +60 s,next update,"next update within 60 s, else current",text match W=10 s,text match W=30 s,text match W=60 s,router: whiteboard + text match,router: whiteboard + next update (60 s) + abstain,baseline_failure_reason
+ES2002b,0:14,Recording Set-up,that,none,abstain,abstain,abstain,abstain,abstain,G005,abstain,abstain,abstain,abstain,abstain,abstain,no data source (Recording Set-up)
+ES2002b,3:37,Physical Object,steal this,none,abstain,abstain,abstain,abstain,abstain,G005,abstain,abstain,abstain,abstain,abstain,abstain,no data source (Physical Object)
+ES2002b,5:15,On Screen Element,This one's prog,G008,G007,G007,G008 ✓,G008 ✓,G009,G008 ✓,G008 ✓,G007,G007,G007,G007,G008 ✓,capture late (right screen appears 19 s later)
+ES2002b,5:15,On Screen Element,That one's perg,G008,G007,G007,G008 ✓,G008 ✓,G009,G008 ✓,G008 ✓,G007,G007,G007,G007,G008 ✓,capture late (right screen appears 19 s later)
+ES2002b,5:34,On Screen Element,that example.,G008,G007,G008 ✓,G009,G009,G010,G008 ✓,G008 ✓,G007,G007,G007,G007,G008 ✓,capture late (right screen appears 1 s later)
+ES2002b,6:55,On Screen Element,One on the right,G008,G011,G012,G012,G012,G012,G012,G012,G011,G011,G011,G011,G012,wrong screen (right one shown earlier)
+ES2002b,7:14,On Screen Element,one on the left,G008,G012,G012,G012,G012,G012,abstain,G012,G012,G012,G012,G012,G012,wrong screen (right one shown earlier)
+ES2002b,7:14,On Screen Element,that P_R_T_ p P_R_O_T_ thing,G008,G012,G012,G012,G012,G012,abstain,G012,G012,G012,G012,G012,G012,wrong screen (right one shown earlier)
+ES2002b,10:52,Physical Object,can this,none,G012,G012,G012,abstain,abstain,abstain,G012,G012,G012,G012,G012,G012,no data source (Physical Object)
+ES2002b,12:11,On Screen Slide,slide in in my presentation here,not_captured,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,slide never captured
+ES2002b,12:44,Recording Set-up,I think that that's doing it now,none,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,no data source (Recording Set-up)
+ES2002b,14:23,On Screen Slide,"found here,",not_captured,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,slide never captured
+ES2002b,19:36,On Screen Element,this is a table,not_captured,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,slide never captured
+ES2002b,23:37,Physical Object,this is just the working design,none,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,no data source (Physical Object)
+ES2002b,24:37,On Screen Element,into the diagram first,not_captured,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,slide never captured
+ES2002b,28:27,Physical Object,I'm standing in front of here and the transmitter is here,none,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,abstain,no data source (Physical Object)
+ES2002c,2:24,Recording Set-up,it's,none,abstain,abstain,abstain,abstain,G013,G013,G013,abstain,abstain,abstain,abstain,G013,no data source (Recording Set-up)
+ES2002c,2:28,Recording Set-up,start this,none,abstain,abstain,abstain,G013,G014,G013,G013,abstain,abstain,abstain,abstain,G013,no data source (Recording Set-up)
+ES2002c,2:41,Recording Set-up,where'd it all,none,abstain,abstain,G013,G013,G014,G013,G013,abstain,abstain,abstain,abstain,G013,no data source (Recording Set-up)
+ES2002c,2:41,On Screen Slide,it,G013,abstain,abstain,G013 ✓,G013 ✓,G014,G013 ✓,G013 ✓,abstain,abstain,abstain,abstain,G013 ✓,capture late (right screen appears 14 s later)
+ES2002c,10:40,Recording Set-up,it,none,abstain,abstain,abstain,abstain,abstain,G019,abstain,abstain,abstain,abstain,abstain,abstain,no data source (Recording Set-up)
+ES2002c,15:16,Physical Object,line of sight of this,none,abstain,abstain,abstain,abstain,abstain,G024,abstain,abstain,abstain,abstain,abstain,abstain,no data source (Physical Object)
+ES2002c,15:54,Recording Set-up,that should be it,none,abstain,abstain,abstain,G024,G025,G024,G024,abstain,abstain,abstain,abstain,G024,no data source (Recording Set-up)
+ES2002c,28:10,Whiteboard: Entire Drawing,that,whiteboard,G034,G034,G034,G034,G034,G035,G034,G034,G034,G034,whiteboard ✓,whiteboard ✓,referent is the whiteboard
+ES2002c,28:42,Whiteboard: Element of Drawing,this here,whiteboard,G034,G034,G034,G034,G034,G035,G034,G034,G034,G034,whiteboard ✓,whiteboard ✓,referent is the whiteboard
+ES2002c,33:17,Whiteboard: Element of Drawing,size here,whiteboard,abstain,abstain,abstain,abstain,abstain,G035,abstain,abstain,abstain,abstain,whiteboard ✓,whiteboard ✓,referent is the whiteboard
+ES2002c,35:05,Gesture / Action,Do you want 'em to roll it like that? Do you want 'em to roll it like that?,none,abstain,abstain,abstain,abstain,abstain,G035,abstain,abstain,abstain,abstain,abstain,abstain,no data source (Gesture / Action)
+ES2002c,35:21,Gesture / Action,you could do that,none,abstain,abstain,abstain,abstain,abstain,G035,abstain,abstain,abstain,abstain,abstain,abstain,no data source (Gesture / Action)
+ES2002c,35:26,Gesture / Action,That's a very unnatural motion,none,abstain,abstain,abstain,abstain,abstain,G035,abstain,abstain,abstain,abstain,abstain,abstain,no data source (Gesture / Action)
+ES2002c,36:33,Whiteboard: Entire Drawing,this board here,whiteboard,abstain,abstain,abstain,abstain,abstain,G035,abstain,abstain,abstain,abstain,whiteboard ✓,whiteboard ✓,referent is the whiteboard
+ES2002c,36:49,Whiteboard: Element of Drawing,somewhere,whiteboard,abstain,abstain,abstain,abstain,abstain,G035,abstain,abstain,abstain,abstain,whiteboard ✓,whiteboard ✓,referent is the whiteboard
+ES2002c,37:09,Whiteboard: Element of Drawing,like here,whiteboard,abstain,abstain,abstain,abstain,abstain,G035,abstain,abstain,abstain,abstain,whiteboard ✓,whiteboard ✓,referent is the whiteboard
+ES2002c,38:03,Whiteboard: Element of Drawing,drew that,whiteboard,abstain,abstain,abstain,abstain,abstain,G035,abstain,abstain,abstain,abstain,whiteboard ✓,whiteboard ✓,referent is the whiteboard
+ES2002d,6:53,On Screen Element,first part here power-wise,G037,abstain,abstain,abstain,abstain,G037 ✓,G037 ✓,G037 ✓,abstain,abstain,G037 ✓,abstain,G037 ✓,capture late (right screen appears 37 s later)
+ES2002d,7:11,On Screen Element,electronics here,G037,abstain,abstain,abstain,G037 ✓,G037 ✓,G037 ✓,G037 ✓,abstain,G037 ✓,G037 ✓,G037 ✓,G037 ✓,capture late (right screen appears 20 s later)
+ES2002d,8:02,Physical Object,"third option we have, the two of them there?",none,G037,G037,G037,G037,G037,G038,G037,G037,G037,G037,G037,G037,no data source (Physical Object)
+ES2002d,9:33,Physical Object,just fill in those bits.,none,G037,G037,G037,G037,G037,G038,G037,G037,G037,G037,G037,G037,no data source (Physical Object)
+ES2002d,10:31,Physical Object,that you see there,none,G037,G037,G037,G037,G037,G038,G037,G037,G037,G037,G037,G037,no data source (Physical Object)
+ES2002d,11:19,Physical Object,differentiation here?,none,G037,G037,G037,G037,G037,G038,G037,G037,G037,G037,G037,G037,no data source (Physical Object)
+ES2002d,11:32,Physical Object,"then these just become normal coloured buttons,",none,G037,G037,G037,G037,G037,G038,G037,G037,G037,G037,G037,G037,no data source (Physical Object)
+ES2002d,12:15,Gesture / Action,just gonna have to redraw this now,none,G037,G037,G037,G037,G037,G038,G037,G037,G037,G037,G037,G037,no data source (Gesture / Action)
+ES2002d,19:12,Physical Object,looking isn't it,none,G040,G040,G040,G040,G040,G041,G040,G040,G040,G040,whiteboard,whiteboard,no data source (Physical Object)
