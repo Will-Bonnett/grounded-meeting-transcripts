@@ -1,0 +1,16 @@
+trainingservices@ami Project roles 13/12/2004 10:27
+personalcoach@ami Agenda presentation structure meeting B 13/12/2004 11:34
+personalcoach@ami Prepare meeting B 13/12/2004 11:34
+accountmanager@ami Prepare meeting B 13/12/2004 11:39
+personalcoach@ami Agenda presentation structure meeting C 13/12/2004 13:50
+personalcoach@ami Example presentation structure meeting C 13/12/2004 13:50
+accountmanager@ami criteria spread sheet 13/12/2004 15:10
+personalcoach@ami Example presentation structure meeting D 13/12/2004 15:10
+personalcoach@ami Prepare meeting D 13/12/2004 15:10
+Detailed Design
+How to manage the detailed design phase
+Remember from the explanation of the general design method:
+Look-and-feel design
+User interface design
+Product Evaluation
+In this phase you are asked to:

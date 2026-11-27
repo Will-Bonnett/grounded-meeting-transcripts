@@ -1,0 +1,6 @@
+Other Components
+Logic - simple, regular, advanced (all hav
+a built in transmitter)
+Power - battery, hand dynamo, kinetic,
+solar
+Real React

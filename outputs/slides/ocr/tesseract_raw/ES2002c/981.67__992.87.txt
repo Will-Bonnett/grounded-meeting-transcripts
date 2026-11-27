@@ -1,0 +1,9 @@
+Method
+e Specify a base “implementation” from
+which to kick start ideas and get the
+meeting talking
+e Collect feedback from the other team
+members
+e Incorporate into design or start from
+scratch if necessary
+Real React

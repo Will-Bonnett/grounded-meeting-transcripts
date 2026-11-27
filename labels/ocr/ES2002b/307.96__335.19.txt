@@ -1,0 +1,8 @@
+Findings
+Many controls too complicated
+Too many buttons can confuse user
+Confusing labelling is bad eg PROG/PRG
+Simplicity good
+but can lead to "clunky" design
+Hard to access advanced functions eg slow motion
+Real Reaction

@@ -1,0 +1,125 @@
+{
+  "model": "openai/clip-vit-base-patch32",
+  "n": 45,
+  "fine_accuracy": 0.733,
+  "coarse_accuracy": 0.978,
+  "majority_baseline_coarse": 0.689,
+  "coarse_confusion": {
+    "labels": [
+      "blank",
+      "screenshot",
+      "slide"
+    ],
+    "matrix (rows=true, cols=predicted)": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        13,
+        0
+      ],
+      [
+        0,
+        1,
+        30
+      ]
+    ]
+  },
+  "fine_confusion": {
+    "labels": [
+      "blank",
+      "document",
+      "email",
+      "slide",
+      "slide_diagram",
+      "slide_editor",
+      "spreadsheet",
+      "web_browser"
+    ],
+    "matrix (rows=true, cols=predicted)": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        25,
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ]
+    ]
+  }
+}

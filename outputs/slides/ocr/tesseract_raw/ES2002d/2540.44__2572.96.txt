@@ -1,0 +1,24 @@
+Report.doc - Microsoft Word
+dt View Insert Format Tools Table Window Help
+BS28 SRY SB o-|@& we -% 4 Noma + TimesNewRoman + 12 +| BF U
+meng Marlup = show €> > ~~ a- >
+> ee er ae Pate a2 3-1 a+ 1 15 ES TIERS
+Decisions made in Kick-Off Meeting:
+Product should control multiple devices, eg VCR, DVD, Stereo, ete
+Product should look goad/trendy
+Decisions made in Functional Design Meeting:
+Which requirements were essential, and which were “ideal”
+Target group = 15-35 age bracket
+Use of speech recognition - yes
+Product powered by conventional, non-rechargeable batteries
+Grouping products functions inta 3 categories - audio, video & other
+Decisions made in Conceptual Design Meeting:
+Product will be made of plastic & rubber
+"Snowman" shape
+Gimmicky backlighting and LEDs inside case
+No need for “talk back" or LCD
+Jog dial ta be incorporated
+Corporate colour (yellow) to feature heavily in design
+Corporate slogan to feature on product
+| Decisions made in Detailed Design Meeting:
+EN

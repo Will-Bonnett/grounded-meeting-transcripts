@@ -1,0 +1,13 @@
+group_id,meeting,image,start,end,n_images,type,path,truth_file
+G006,ES2002b,284.31__307.96.jpg,284.31,307.96,1,slide,data/ami/meetings/ES2002b/slidesBackUp/284.31__307.96.jpg,labels/ocr/ES2002b/284.31__307.96.txt
+G007,ES2002b,307.96__335.19.jpg,307.96,335.19,1,slide,data/ami/meetings/ES2002b/slidesBackUp/307.96__335.19.jpg,labels/ocr/ES2002b/307.96__335.19.txt
+G014,ES2002c,207.05__222.70.jpg,207.05,254.16,4,slide,data/ami/meetings/ES2002c/slidesBackUp/207.05__222.70.jpg,labels/ocr/ES2002c/207.05__222.70.txt
+G020,ES2002c,762.53__823.76.jpg,762.53,823.76,1,slide,data/ami/meetings/ES2002c/slidesBackUp/762.53__823.76.jpg,labels/ocr/ES2002c/762.53__823.76.txt
+G026,ES2002c,1051.25__1090.31.jpg,1051.25,1097.13,2,slide,data/ami/meetings/ES2002c/slidesBackUp/1051.25__1090.31.jpg,labels/ocr/ES2002c/1051.25__1090.31.txt
+G028,ES2002c,1149.76__1154.40.jpg,1149.76,1154.40,1,slide,data/ami/meetings/ES2002c/slidesBackUp/1149.76__1154.40.jpg,labels/ocr/ES2002c/1149.76__1154.40.txt
+G031,ES2002c,1250.19__1291.41.jpg,1250.19,1291.41,1,slide,data/ami/meetings/ES2002c/slidesBackUp/1250.19__1291.41.jpg,labels/ocr/ES2002c/1250.19__1291.41.txt
+G032,ES2002c,1291.41__1302.49.jpg,1291.41,1302.49,1,slide,data/ami/meetings/ES2002c/slidesBackUp/1291.41__1302.49.jpg,labels/ocr/ES2002c/1291.41__1302.49.txt
+G035,ES2002c,2401.04__2410.51.jpg,2401.04,2410.51,1,screenshot,data/ami/meetings/ES2002c/slidesBackUp/2401.04__2410.51.jpg,labels/ocr/ES2002c/2401.04__2410.51.txt
+G037,ES2002d,451.36__987.12.jpg,451.36,987.12,1,screenshot,data/ami/meetings/ES2002d/slidesBackUp/451.36__987.12.jpg,labels/ocr/ES2002d/451.36__987.12.txt
+G038,ES2002d,1009.37__1037.72.jpg,1009.37,1037.72,1,screenshot,data/ami/meetings/ES2002d/slidesBackUp/1009.37__1037.72.jpg,labels/ocr/ES2002d/1009.37__1037.72.txt
+G042,ES2002d,2402.53__2410.25.jpg,2402.53,2540.44,9,screenshot,data/ami/meetings/ES2002d/slidesBackUp/2402.53__2410.25.jpg,labels/ocr/ES2002d/2402.53__2410.25.txt

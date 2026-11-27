@@ -1,0 +1,14 @@
+accountmanager@ami Project announcement 13/12/2004 10:24
+personalcoach@ami Example presentation kick-off meeting 13/12/2004 10:27
+trainingservices@ami Project roles 13/12/2004 10:27
+personalcoach@ami Agenda presentation structure meeting B 13/12/2004 11:34
+personalcoach@ami Prepare meeting B 13/12/2004 11:34
+accountmanager@ami Prepare meeting B 13/12/2004 11:39
+personalcoach@ami Agenda presentation structure meeting C 13/12/2004 13:50
+personalcoach@ami Example presentation structure meeting C 13/12/2004 13:50
+Conceptual Design
+How to manage the conceptual design phase
+Remember from the explanation of the general design method:
+Conceptual specification of components, properties and materials
+Conceptual specification of user interface
+Trend watching
