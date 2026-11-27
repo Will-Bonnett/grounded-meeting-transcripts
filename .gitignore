@@ -4,6 +4,7 @@ AI_Aero_Technical_Exercise.docx
 
 # --- Data: large, and the brief asks us not to send it ---
 data/
+labelling/media/
 *.wav
 *.avi
 *.mp4
