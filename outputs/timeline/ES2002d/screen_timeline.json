@@ -1,0 +1,225 @@
+{
+ "meeting": "ES2002d",
+ "clock": "audio (seconds from start of Mix-Headset.wav)",
+ "slide_offset_s": 0.0,
+ "whiteboard_offset_s": -20.2,
+ "ocr_engine": "easyocr",
+ "type_source": "hand-checked labels",
+ "screens": [
+  {
+   "kind": "no_capture",
+   "start": 0.0,
+   "end": 451.36,
+   "screen_id": "ES2002d.S00"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G037",
+   "start": 451.36,
+   "end": 987.12,
+   "file_start": 451.36,
+   "file_end": 987.12,
+   "files": [
+    "451.36__987.12.jpg"
+   ],
+   "type": "screenshot",
+   "type_confidence": 1.0,
+   "app": "spreadsheet",
+   "text": "Microsoft Excel production_costs Xls\nEdit \"ew Insert Fomat Iools Qata Window Help iyme queston for Felp\n0 Ea 2 - 24 Arial\nhand dynamo and the total cost will be automatically calculated:\nbattert\nkinetic\nsolar cell:\nElectronics\nsimple chip on print\nreqular Chp on prin\nacvanced chip o _ print \nsample geneor sample_epeaker_\nCase\nuncuredilat\nsingle cuwe_\ndouble curved\ncase materal suppemen \n20) plastic _\nWuomg\n23 rubbe\ntitanium\n24 special colour\n26 Intenace\npush putton 05\nscroll whee 13\n29\nintegrated scroll wheel_pushbutton _ 25\nLC display_\npUton gpenenta\n33 special colour 02\nspecial torm 0.4\n35 special material (rupbervood ttanium\nTotal\nSheetl\nEnter\nstart Inbox = Oubjo, Agenda3 ppt PouerPoint Sli; . Final Report;d;\" projectdocume Microsoit Excel;, Ozdl 15,41",
+   "screen_id": "ES2002d.S01"
+  },
+  {
+   "kind": "no_capture",
+   "start": 987.12,
+   "end": 1009.37,
+   "screen_id": "ES2002d.S02"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G038",
+   "start": 1009.37,
+   "end": 1037.72,
+   "file_start": 1009.37,
+   "file_end": 1037.72,
+   "files": [
+    "1009.37__1037.72.jpg"
+   ],
+   "type": "screenshot",
+   "type_confidence": 1.0,
+   "app": "presentation_editor",
+   "text": "Microsoft PowerPoint [Evaluation (2)-ppt]\nEdit Yiew Insert Format Iools Slide Show Window Help Yde question For help\nTahoma 3i}a #=|A Design New Slide\nKatntin Dn Rating 1 is most true\nRemote control conforms to stylish look and\nEXp etdetntntn\nfeel?\nRemote control conforms to high-tech\ninnovation?\nFno-(artt Style reflects a fruit inspired colour?\nDesign is simple to use, simple in features\nConstruction is soft and spongy?\nProj Eetado Company logo is included?\nWithin budget?\nTeacton\n8\nClick to add notes\nDraw AutoShapes oAA#@Q 2-1-4.=9800\nSlide of 4 RealReaction English (U,K, )\nMicrosoft Excel\nDAL\nstart Home Microsoft Inte;, Microsoft PowerPoint Cdy 15,52",
+   "screen_id": "ES2002d.S03"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G039",
+   "start": 1037.72,
+   "end": 1053.47,
+   "file_start": 1037.72,
+   "file_end": 1053.47,
+   "files": [
+    "1037.72__1053.47.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Method of Evaluation\nProduct evaluation based on original\nmarket research\nBased on design goals (i.e. company logo)\nTogether lets rate ( 1 high 7 low)\nRR Real Reaction",
+   "screen_id": "ES2002d.S04"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G040",
+   "start": 1053.47,
+   "end": 1306.54,
+   "file_start": 1053.47,
+   "file_end": 1306.54,
+   "files": [
+    "1053.47__1085.13.jpg",
+    "1085.13__1106.78.jpg",
+    "1106.78__1139.27.jpg",
+    "1139.27__1152.48.jpg",
+    "1152.48__1306.54.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Rating 1 iS most true\nRemote control conforms to stylish look and\nfeel?\nRemote control conforms to high-tech\ninnovation?\nStyle reflects a fruit inspired colour?\nDesign is simple to use, simple in features\nConstruction is soft and spongy?\nCompany logo is included?\nWithin budget?\nRR Real Reaction",
+   "screen_id": "ES2002d.S05"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G041",
+   "start": 1306.54,
+   "end": 1448.95,
+   "file_start": 1306.54,
+   "file_end": 1448.95,
+   "files": [
+    "1306.54__1346.76.jpg",
+    "1346.76__1448.95.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Refining Design\nShould we be thinking more 3\ndimensional?\nCould our design involve a series of\ncolours available?\nShould we go with vibrant colour or earthy\ntones?\nRR Real Reaction",
+   "screen_id": "ES2002d.S06"
+  },
+  {
+   "kind": "no_capture",
+   "start": 1448.95,
+   "end": 2402.53,
+   "screen_id": "ES2002d.S07"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G042",
+   "start": 2402.53,
+   "end": 2540.44,
+   "file_start": 2402.53,
+   "file_end": 2540.44,
+   "files": [
+    "2402.53__2410.25.jpg",
+    "2410.25__2415.48.jpg",
+    "2415.48__2425.30.jpg",
+    "2425.30__2434.89.jpg",
+    "2434.89__2445.73.jpg",
+    "2445.73__2456.59.jpg",
+    "2456.59__2465.61.jpg",
+    "2465.61__2480.54.jpg",
+    "2480.54__2540.44.jpg"
+   ],
+   "type": "screenshot",
+   "type_confidence": 1.0,
+   "app": "email",
+   "text": "Outlook Express\nEnt Yiew Iools Message Help\nMal Reply Repty All Forward Print Delete Send Recv Addresses Find\nOX\nFrom Subject Received\nckExpress trainingservice: @ami Project roles 13/12/2004 10;27\nrcal Folders personalcoadhQami Agenda presentation structure meeting 13/12/2004 11,34\n7 Inbox personalcoadh Qami Prepare meetng 13/12/2004 11.34\nOutbox accountmanager@ami Prepare meeing 13/12/2004 11,39\n3 Sent Items personalcoach@ami Agenda presentation structure meeting \u20ac 13/12/2004 13,50\n} Deleted Items personalcoachQami Example presentation structure meeting 13/12/2004 13,50\nJ Drafts accountmanager@ami criteria spread sheet 13/12/2004 15.10\npersonalcoact @ami Example prezentation structure meeting 13/12/2004 15.10\npersonalcoachDami Prepare meeting 13/12/2004 15.10\nFrom: personalcoach@ami To: participantl@ami\nSubject: Prepare meeting\nXfDept@ami\nDetailed Desig\nHow to mnanage the detailed design phase\nRemember from the explanation ofthe general design - method:\nLook-and-feel design\nUser interface design\nProduct Evaluation\nInthis phase you are asked to:\njs} unread Working Online\nart Inbox Outlook Express Final Report doc (Re; projectdocuments on k5dl 16.14",
+   "screen_id": "ES2002d.S08"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G043",
+   "start": 2540.44,
+   "end": 2597.72,
+   "file_start": 2540.44,
+   "file_end": 2597.72,
+   "files": [
+    "2540.44__2572.96.jpg",
+    "2572.96__2587.87.jpg",
+    "2587.87__2597.72.jpg"
+   ],
+   "type": "screenshot",
+   "type_confidence": 1.0,
+   "app": "document",
+   "text": "Report.doc Microsoft Word\nYiew Insert Format Ipols Table Windom Help Type a question for help\n04 100% Normal Tes Nei Roman I W Eealneve\nMing Markup Show\n ' 2 '!'3 ' 5 , ! ' 6 71 ' 7 . | '8 ' | ' 'd ' 1 '12 . 1 43 . 214 ' 154 1 *7 '\nLlaZA\nDecisions Inade in Kick-Off Meeting:\nProduct should control multiple devices, eg VCR, DVD Stereo _ etc\nProduct should look good/trendy\nDecisions Inade in Functional Design Meeting:\nVVhich requirements were essential and which were \"ideal\"\nTarg et group 15-35 age bracket\nUse of speech recognition yes\nProduct powered by conventional_ non-E rechargeable batteries\nGrouping products functions into categories audio video & other\nDecisions Iade in Conceptual Design Meeting:\nProduct will  be made of plastic & rubber\nSnowman' shape\nGimmicky backlighting and LEDs inside case\nNo need for \"talk back\" or LCD\nJog dial to be incorporated\nCorporate colour (yellow) to feature heavily in design\nCorporate slogan to feature on product\nDecisions Inade in Detailed Design Meeting\nSec At 14,4cm Ln 28 Cdl 1 REC TRK EXT OVR English (U,K\nart Inbox - Outbok Express Final Report doc Mic, , projectdocuments on 65dl 16.16",
+   "screen_id": "ES2002d.S09"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G044",
+   "start": 2597.72,
+   "end": 2631.77,
+   "file_start": 2597.72,
+   "file_end": 2631.77,
+   "files": [
+    "2597.72__2610.82.jpg",
+    "2610.82__2625.87.jpg",
+    "2625.87__2631.77.jpg"
+   ],
+   "type": "screenshot",
+   "type_confidence": 1.0,
+   "app": "email",
+   "text": "Outlook Express\nEnt Yiew Iools Message Help\nMal Reply Reply All Forward Print Delete Send Recv Addresses Find\nOX\nFrom Subject Received\nokExpress trainingservices@ami Project roles 13/12/2004 10:27\nral Folders personalcoach@ami Agenda presentation structure meeting 13/12/2004 11.34\nInbox personalcoach @ami Prepare meetng 13/12/2004 11.34\noutbox accountmanager@ami Prepare Meetng 13/12/2004 11,39\n3 Sent Items personalcoachwami Agenda presentation structure meeting 13/12/2004 13.50\nDeleted Items personalcoachoami Example presentation structure meeting 13/12/2004 13,50\nJ Drafts accountmanager@ami criteria spread sheet 13/12/2004 15.10\npersonalcoach @ami Example presentation structure meeting 13/12/2004 15.10\npersonalcoach @ami Prepare meeting 13/12/2004 15:10\nFrom: personalcoachiami To: participantliami\nSubject: Prepare meeting\nXDept@ami\nDetailed Design\nHow to Inanage the detailed design phase\nRemember from the explanation ofthe general design method:\nLook-and-feel design\nUser interface design\nProduct Evaluation\nhnthis phase you are asked to:\nje(s}, unread Working Online\nart Inbox Outlook Expi Final Report doc lc projectdocuments on 65dl 16.17",
+   "screen_id": "ES2002d.S10"
+  }
+ ],
+ "whiteboard_sessions": [
+  {
+   "start": 1047.64,
+   "end": 1048.49,
+   "n_strokes": 2,
+   "colours": [
+    "blue"
+   ],
+   "kind": "whiteboard_drawing",
+   "wb_id": "WB00"
+  },
+  {
+   "start": 1079.25,
+   "end": 1098.52,
+   "n_strokes": 14,
+   "colours": [
+    "blue"
+   ],
+   "kind": "whiteboard_drawing",
+   "wb_id": "WB01"
+  },
+  {
+   "start": 1116.09,
+   "end": 1119.47,
+   "n_strokes": 3,
+   "colours": [
+    "blue"
+   ],
+   "kind": "whiteboard_drawing",
+   "wb_id": "WB02"
+  },
+  {
+   "start": 1143.31,
+   "end": 1176.06,
+   "n_strokes": 11,
+   "colours": [
+    "blue"
+   ],
+   "kind": "whiteboard_drawing",
+   "wb_id": "WB03"
+  },
+  {
+   "start": 1192.29,
+   "end": 1259.91,
+   "n_strokes": 46,
+   "colours": [
+    "blue"
+   ],
+   "kind": "whiteboard_drawing",
+   "wb_id": "WB04"
+  }
+ ]
+}

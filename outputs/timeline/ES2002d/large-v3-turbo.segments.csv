@@ -1,0 +1,674 @@
+segment_id,start,end,speaker,primary_screen,primary_type,app,n_screens,whiteboard_drawing,whiteboard_strokes_so_far,text
+ES2002d.asr.0,2.47,4.571,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,"OK, we're all set."
+ES2002d.asr.1,5.732,5.992,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Right.
+ES2002d.asr.2,6.793,9.215,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,"Well, this is the final detailed design meeting."
+ES2002d.asr.3,12.197,17.721,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,"We're going to discuss the look and feel design, user interface design, and we're going to evaluate the product."
+ES2002d.asr.4,18.461,25.106,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,"And the end result of this meeting has to be a decision on the details of this remote control, like absolute final decision."
+ES2002d.asr.5,26.006,30.347,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,And then I'm going to have to specify the final design in the final report.
+ES2002d.asr.6,31.107,42.53,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,"So just from last time, to recap, we said we were going to have a snowman-shaped remote control with no LCD display, no need for talk back."
+ES2002d.asr.7,42.57,52.573,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,"It was hopefully going to be kinetic power and battery with rubber buttons, maybe backlighting the buttons with some internal LEDs to shine through the casing."
+ES2002d.asr.8,53.454,57.418,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Hopefully a job dial and incorporating the slogan somewhere as well.
+ES2002d.asr.9,58.339,62.463,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Anything I've missed?
+ES2002d.asr.10,62.483,68.15,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,"Sue, if you want to present your prototype, go ahead."
+ES2002d.asr.11,71.139,73.361,SPEAKER_00,ES2002d.S00,no_capture,,1,,0,"Ninja Homer, made in Japan."
+ES2002d.asr.12,75.463,76.464,SPEAKER_00,ES2002d.S00,no_capture,,1,,0,There are a few changes we've made.
+ES2002d.asr.13,77.085,84.712,SPEAKER_00,ES2002d.S00,no_capture,,1,,0,"We had a look at the expense sheet, and it turned out to be quite a lot expensive to have it open up and have lots of buttons and stuff inside."
+ES2002d.asr.14,85.252,87.715,SPEAKER_00,ES2002d.S00,no_capture,,1,,0,"So instead of, this is going to be an LCD screen."
+ES2002d.asr.15,89.176,95.162,SPEAKER_00,ES2002d.S00,no_capture,,1,,0,"Just a very, very basic one, very small, with access to the menu through the scroll wheel and confirm."
+ES2002d.asr.16,101.98,105.565,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,And it doesn't open up to the advanced functions.
+ES2002d.asr.17,106.286,108.229,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,So the advanced functions are still hidden from you.
+ES2002d.asr.18,108.79,111.213,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,But they're hidden in the sense that they're not in use.
+ES2002d.asr.19,111.834,112.235,SPEAKER_01,ES2002d.S00,no_capture,,1,,0,Where are they?
+ES2002d.asr.20,113.159,116.121,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,They're in the LCD panel on the Zhongdao.
+ES2002d.asr.21,116.161,118.082,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,So what kind of thing is going to be?
+ES2002d.asr.22,118.122,121.283,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,The LCD panel just displays functionally what you're doing.
+ES2002d.asr.23,121.303,130.108,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"If you're using an advanced function, right, like brightness, contrast, whatever, it will just say, you know, it's like, it only has four columns."
+ES2002d.asr.24,130.168,136.731,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"It's a very simple LCD, like, whereas the minimum amount we need that the user will automatically know, like, this is brightness or this is contrast."
+ES2002d.asr.25,136.771,136.991,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,Right.
+ES2002d.asr.26,137.991,147.015,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"It might even be one a bit more complex LCD panel with pictures, like maybe the sun or the symbols of the various functions."
+ES2002d.asr.27,147.035,148.055,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,And what is this here?
+ES2002d.asr.28,148.856,149.696,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,That's a number pad.
+ES2002d.asr.29,149.756,156.679,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"Okay, so the number pad is... Where are we going to have the slogan?"
+ES2002d.asr.30,158.439,162.681,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"You have this space here, and then you have this thing on the side as well, or at the bottom."
+ES2002d.asr.31,164.347,165.669,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"Slogans are usually quite small, right?"
+ES2002d.asr.32,165.689,167.571,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,They're not huge.
+ES2002d.asr.33,171.776,173.298,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"Say a button's about this size, right?"
+ES2002d.asr.34,173.859,176.482,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,So you would still have plenty of space for a slogan?
+ES2002d.asr.35,176.522,181.247,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,"So if this isn't to scale, what kind of dimensions are you thinking about here?"
+ES2002d.asr.36,182.895,186.06,SPEAKER_00,ES2002d.S00,no_capture,,1,,0,"Well, we want the buttons to be big enough to push easily with a finger."
+ES2002d.asr.37,186.08,189.845,SPEAKER_00,ES2002d.S00,no_capture,,1,,0,So we reckon maybe that would be about the same size as the palm of your hand.
+ES2002d.asr.38,190.446,193.23,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"Yeah, so that would be about a centimeter for a button."
+ES2002d.asr.39,193.25,194.592,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"So one, two, three."
+ES2002d.asr.40,197.568,213.381,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,four centimeters plus maybe half five nine seven eight ten centimeters that would be good so 10 centimeters in height okay um
+ES2002d.asr.41,215.122,240.459,SPEAKER_01,ES2002d.S00,no_capture,,1,,0,that would be good in fact the pen is about 10 centimeters usually so that would be that sounds like a really good yeah you see it there that's great and it's very bright as well so um is it possible uh i'm just going to bring up the idea of colors is these are these the colors that of production is this just what we had available we're going to have again the sort of the foggy um yellow from last time that lit up when you reach the back right
+ES2002d.asr.42,240.979,246.442,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,"Okay, so could you list all the things that it does, so I can write them in the report?"
+ES2002d.asr.43,249.183,257.646,SPEAKER_00,ES2002d.S00,no_capture,,1,,0,"This button, because it's red, it's sort of very prominent, we're going to use it as, it's going to be the power button if you hold it for maybe two seconds, and it'll send it to the standby signal."
+ES2002d.asr.44,259.047,264.049,SPEAKER_00,ES2002d.S00,no_capture,,1,,0,"Apart from that, it's going to be used as a confirm button for the LCD screen, and you use this as a jog dial."
+ES2002d.asr.45,264.369,266.47,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,"Okay, so that's like an OK button."
+ES2002d.asr.46,268.163,270.765,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"Oh, we've discussed how high it is, but how wide is it?"
+ES2002d.asr.47,272.726,273.086,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.asr.48,273.106,273.747,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,How high is it?
+ES2002d.asr.49,274.147,275.087,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"No, as in the height."
+ES2002d.asr.50,275.308,275.528,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,Yeah.
+ES2002d.asr.51,275.908,276.949,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,But what about the width?
+ES2002d.asr.52,277.449,279.07,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"Oh, like depth of the actual width?"
+ES2002d.asr.53,279.11,279.71,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,Do we need five?
+ES2002d.asr.54,279.91,280.771,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,I don't think five is.
+ES2002d.asr.55,281.271,282.312,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,About three and a half.
+ES2002d.asr.56,283.153,283.473,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.asr.57,284.273,288.516,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,"Oh, it's just to get an idea of scale from your thing there."
+ES2002d.asr.58,288.536,288.916,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.asr.59,289.276,290.797,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,So you can power on and off.
+ES2002d.asr.60,290.817,291.558,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,What else can you do?
+ES2002d.asr.61,292.378,294.119,SPEAKER_00,ES2002d.S00,no_capture,,1,,0,You can skip straight to a channel using these buttons.
+ES2002d.asr.62,294.4,294.74,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.asr.63,294.76,294.9,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.asr.64,300.986,307.569,SPEAKER_00,ES2002d.S00,no_capture,,1,,0,"We're going to have the volume control here, but because we've got the LCD and the jog dial, we just thought we'd use that as the volume."
+ES2002d.asr.65,308.149,309.45,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,"OK, jog dial for volume."
+ES2002d.asr.66,312.011,313.372,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,And what else do you do with the jog dial?
+ES2002d.asr.67,314.513,317.914,SPEAKER_00,ES2002d.S00,no_capture,,1,,0,"You can use it for more advanced functions like contrast, color."
+ES2002d.asr.68,318.915,321.776,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,"Contrast, brightness."
+ES2002d.asr.69,322.136,322.376,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Yeah.
+ES2002d.asr.70,323.397,323.817,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Anything else?
+ES2002d.asr.71,323.897,328.479,SPEAKER_00,ES2002d.S00,no_capture,,1,,0,Just whatever else we wanted to include as the advanced functions.
+ES2002d.asr.72,328.499,329.6,SPEAKER_00,ES2002d.S00,no_capture,,1,,0,We didn't actually go through and specify
+ES2002d.asr.73,330.602,332.283,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,"Well, as the designers, what are they?"
+ES2002d.asr.74,333.624,334.445,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,What can a TV do?
+ES2002d.asr.75,335.886,339.629,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"Okay, things like brightness, contrast."
+ES2002d.asr.76,340.309,341.51,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,Maybe tuning the channels.
+ES2002d.asr.77,342.231,343.131,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,"Okay, channel tuning."
+ES2002d.asr.78,343.151,344.352,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,That's a good one.
+ES2002d.asr.79,345.073,345.653,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,What else?
+ES2002d.asr.80,345.673,346.354,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,The various inputs.
+ES2002d.asr.81,346.414,347.074,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,Are you having a VCR?
+ES2002d.asr.82,347.214,349.256,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"Are you having, you know, which input do you have?"
+ES2002d.asr.83,349.476,350.657,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.asr.84,350.677,352.018,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"Probably color, sharpness."
+ES2002d.asr.85,353.079,354.54,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"Yeah, color, sharpness."
+ES2002d.asr.86,354.76,355.481,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,Sharpness.
+ES2002d.asr.87,355.681,359.824,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,A lot of these things will have to be free and open for users to define them.
+ES2002d.asr.88,360.202,362.528,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,"Okay, what about sound settings?"
+ES2002d.asr.89,363.39,365.716,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Can you change any of those at all?
+ES2002d.asr.90,365.736,369.866,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"Audio, we have like your basic, your bass, your mid-range, your high-range."
+ES2002d.asr.91,371.538,372.618,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,You probably have the balance.
+ES2002d.asr.92,373.399,373.579,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,Yep.
+ES2002d.asr.93,374.339,376.04,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,Left-right balance.
+ES2002d.asr.94,376.42,378.22,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,Maybe even pre-programmed sound modes.
+ES2002d.asr.95,378.5,379.861,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.asr.96,380.541,388.264,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"The user could determine a series of sound modes, and then what could happen would be when you click on that, then it would go to that setting."
+ES2002d.asr.97,388.864,389.204,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.asr.98,390.164,391.625,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Is there anything else at all it can do?
+ES2002d.asr.99,393.478,394.659,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Because that's fine.
+ES2002d.asr.100,394.679,396.561,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,I just need to know so I can write it down.
+ES2002d.asr.101,397.202,399.003,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.asr.102,400.565,400.865,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Right.
+ES2002d.asr.103,401.085,402.066,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,I guess that's it.
+ES2002d.asr.104,402.106,407.431,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,So we can now have a little look at...
+ES2002d.asr.105,409.259,417.164,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,the Excel sheet and price this thing and see if we need to rethink anything at all.
+ES2002d.asr.106,417.664,422.887,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,"So for this first part here, power-wise, have we got battery?"
+ES2002d.asr.107,423.247,424.328,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Do we have kinetic as well?
+ES2002d.asr.108,424.508,424.688,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,No.
+ES2002d.asr.109,425.068,425.288,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,No?
+ES2002d.asr.110,425.689,426.089,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.asr.111,427.249,427.99,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Just battery.
+ES2002d.asr.112,430.598,432.72,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,"And that's because of cost restraints, is it?"
+ES2002d.asr.113,432.76,432.94,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Yeah.
+ES2002d.asr.114,433.1,433.44,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.asr.115,434.281,435.442,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,What about the electronics here?
+ES2002d.asr.116,435.963,437.264,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"We need an advanced chip, I think."
+ES2002d.asr.117,437.484,438.725,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,Let me just confirm that.
+ES2002d.asr.118,439.846,440.426,SPEAKER_02,ES2002d.S00,no_capture,,1,,0,"Yes, I think so."
+ES2002d.asr.119,446.632,449.994,SPEAKER_03,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.asr.120,450.074,453.137,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,2,,0,"The case, what does it mean by single and double, do you know?"
+ES2002d.asr.121,453.377,456.7,SPEAKER_00,ES2002d.S01,screenshot,spreadsheet,1,,0,"I think single would just be sort of one, sort of oval, whereas double is this sort of thing."
+ES2002d.asr.122,456.94,458.121,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,So we want double-carved?
+ES2002d.asr.123,458.161,458.341,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah.
+ES2002d.asr.124,458.622,459.002,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay.
+ES2002d.asr.125,461.721,462.241,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Plastic.
+ES2002d.asr.126,464.623,466.324,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Is there any rubber at all in the buttons?
+ES2002d.asr.127,466.344,467.585,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,I think we're going to have to skip the rubber.
+ES2002d.asr.128,467.605,469.447,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay.
+ES2002d.asr.129,469.707,471.768,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"And we want it special colours, don't we?"
+ES2002d.asr.130,472.009,472.869,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,So I'll have to pop that.
+ES2002d.asr.131,472.909,474.05,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"Oh, no, wait."
+ES2002d.asr.132,474.07,475.191,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,How many colours have we got there?
+ES2002d.asr.133,476.012,478.053,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"For the case itself, one colour."
+ES2002d.asr.134,478.393,479.374,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,It's one special colour.
+ES2002d.asr.135,479.394,480.315,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"Just one colour, okay."
+ES2002d.asr.136,480.515,482.537,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"Because the case unit itself, the rest of it is on top of it."
+ES2002d.asr.137,482.557,483.157,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay.
+ES2002d.asr.138,483.237,485.799,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"So interface-wise, is it this third option we have?"
+ES2002d.asr.139,485.819,486.019,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Yes.
+ES2002d.asr.140,486.039,486.96,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,The two of them there.
+ES2002d.asr.141,487.38,489.582,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,One and the LC display.
+ES2002d.asr.142,490.198,517.205,SPEAKER_00,ES2002d.S01,screenshot,spreadsheet,1,,0,okay and then buttons how many we have watched two colors as well we've got push buttons as well like oh it's a push button and integrated okay we've got one button for this thing because it's just one big sheet of rubber um not sure if that counts okay let's just be safe and put like say four buttons for that one okay
+ES2002d.asr.143,517.839,522.703,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"Okay, and maybe a special color for the month, so maybe four again."
+ES2002d.asr.144,523.684,524.324,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,Four?
+ES2002d.asr.145,524.344,526.826,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"Sorry, why are we arriving at the number four?"
+ES2002d.asr.146,527.526,528.647,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Where does the number four come from?
+ES2002d.asr.147,528.767,532.03,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"Because that's one button, but it's the complexity of 12 buttons."
+ES2002d.asr.148,532.65,533.611,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"Okay, right."
+ES2002d.asr.149,534.132,536.473,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,So we're just estimating that it would be less.
+ES2002d.asr.150,536.854,537.214,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay.
+ES2002d.asr.151,540.01,541.671,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Are we wanting them in?
+ES2002d.asr.152,542.411,542.631,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,No.
+ES2002d.asr.153,542.651,543.231,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,No?
+ES2002d.asr.154,543.392,544.592,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Is everything going to be plastic?
+ES2002d.asr.155,544.692,545.012,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay.
+ES2002d.asr.156,545.653,549.594,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,So we're quite far over.
+ES2002d.asr.157,549.614,550.755,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Something's going to have to go.
+ES2002d.asr.158,551.755,552.876,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,We're at 16.8.
+ES2002d.asr.159,553.156,558.318,SPEAKER_01,ES2002d.S01,screenshot,spreadsheet,1,,0,How are we going to achieve this high-end product?
+ES2002d.asr.160,560.277,565.32,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"Well, something has to go to the tune of 2.3 euro."
+ES2002d.asr.161,565.881,569.603,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"So, let me see, what are we... 2.3?"
+ES2002d.asr.162,569.623,570.303,SPEAKER_01,ES2002d.S01,screenshot,spreadsheet,1,,0,4.3?
+ES2002d.asr.163,571.184,571.964,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"Oh, yeah, sorry, 4.3."
+ES2002d.asr.164,572.004,577.308,SPEAKER_00,ES2002d.S01,screenshot,spreadsheet,1,,0,"Well, we could take it once by making it single-curved, just fill in those bits."
+ES2002d.asr.165,578.748,579.529,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah.
+ES2002d.asr.166,579.569,582.531,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,How much would that save us?
+ES2002d.asr.167,582.831,589.435,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"The other thing could be that you could take away the LCD panel and the advanced chip together, because when you..."
+ES2002d.asr.168,590.918,593.9,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"do something on the TV, the TV responds and reacts as well."
+ES2002d.asr.169,594.64,598.803,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"So the user could be looking at the TV and pushing his thing, so we may not need to."
+ES2002d.asr.170,599.563,605.287,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"So when we scroll, we need just some way to get the TV to respond, which I think is a technically doable thing."
+ES2002d.asr.171,605.627,608.489,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,So what's our reviewed suggestion?
+ES2002d.asr.172,608.749,610.73,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Take away the LC display.
+ES2002d.asr.173,612.811,614.312,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,And the advanced chip goes away as well.
+ES2002d.asr.174,614.793,617.234,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,To be replaced with a regular chip.
+ES2002d.asr.175,622.018,625.963,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,So what that means is that... And so we've got 0.3 to get rid of.
+ES2002d.asr.176,626.964,631.489,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,And where are the four push buttons are where exactly now?
+ES2002d.asr.177,631.789,633.131,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,The 12 buttons that you see there.
+ES2002d.asr.178,634.112,634.652,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,12 buttons.
+ES2002d.asr.179,635.393,638.196,SPEAKER_00,ES2002d.S01,screenshot,spreadsheet,1,,0,"It's one piece of rubber, but it's going to have 12 buttons underneath."
+ES2002d.asr.180,638.236,639.898,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"Functionally, you're going to have to intercept."
+ES2002d.asr.181,639.918,642.221,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,So four is a good estimate for... Do you think?
+ES2002d.asr.182,643.028,645.149,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"Yeah, so you can't actually cut."
+ES2002d.asr.183,646.409,648.61,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,It's like three times the number of buttons.
+ES2002d.asr.184,648.63,648.83,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,4812.
+ES2002d.asr.185,649.71,652.351,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Is that one big button or is it 12 buttons?
+ES2002d.asr.186,652.851,654.312,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,How can it be something in between?
+ES2002d.asr.187,654.452,660.814,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"It needs to be more than one big button because if you open up your phone underneath, there's actually one button underneath."
+ES2002d.asr.188,660.874,663.495,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,It's just that the panel itself is a single panel.
+ES2002d.asr.189,663.955,666.676,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"Okay, well, we have 0.3 to get rid of somewhere."
+ES2002d.asr.190,668.266,669.887,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,Just report that it has to be over budget.
+ES2002d.asr.191,671.409,672.089,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,Or the colors.
+ES2002d.asr.192,672.209,674.431,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,You could take away colors for the buttons.
+ES2002d.asr.193,674.832,677.514,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"Yeah, we could just go with... Normal colored buttons."
+ES2002d.asr.194,679.516,681.697,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"Well, do you want color differentiation here?"
+ES2002d.asr.195,682.278,684.079,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"No, that's not the button we're talking about."
+ES2002d.asr.196,684.24,686.041,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"The buttons only refer to the pads, so..."
+ES2002d.asr.197,686.742,688.984,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"Right, so... Take that off."
+ES2002d.asr.198,690.425,690.585,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Aw...
+ES2002d.asr.199,692.495,693.355,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,It's back to the original.
+ES2002d.asr.200,694.936,696.957,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,So then these just become normal clip buttons.
+ES2002d.asr.201,697.857,699.918,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,So that might be some way of cutting the cost.
+ES2002d.asr.202,701.579,704.58,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"OK. Oh, that's a shame."
+ES2002d.asr.203,705.68,705.961,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Right.
+ES2002d.asr.204,707.181,708.321,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,So take away that completely.
+ES2002d.asr.205,708.341,709.302,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Aw.
+ES2002d.asr.206,710.362,711.543,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,And now we're under budget.
+ES2002d.asr.207,711.963,714.804,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,So we do have 0.5 euro to play with if we wanted.
+ES2002d.asr.208,715.684,717.885,SPEAKER_01,ES2002d.S01,screenshot,spreadsheet,1,,0,How about with embossing the logo?
+ES2002d.asr.209,717.925,719.346,SPEAKER_01,ES2002d.S01,screenshot,spreadsheet,1,,0,Isn't that going to cost us some money?
+ES2002d.asr.210,720.009,720.69,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Doesn't say so.
+ES2002d.asr.211,721.691,724.013,SPEAKER_01,ES2002d.S01,screenshot,spreadsheet,1,,0,I think that probably counts as a special form for buttons.
+ES2002d.asr.212,724.413,725.795,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"Yeah, that's a good idea."
+ES2002d.asr.213,727.897,728.057,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,One?
+ES2002d.asr.214,730.579,732.641,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Does that mean that one button has a special form?
+ES2002d.asr.215,733.992,735.373,SPEAKER_00,ES2002d.S01,screenshot,spreadsheet,1,,0,I think at the moment there's just one button.
+ES2002d.asr.216,735.553,735.953,SPEAKER_00,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah.
+ES2002d.asr.217,736.694,737.034,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay.
+ES2002d.asr.218,737.754,738.695,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"Well, there we go."
+ES2002d.asr.219,738.715,741.276,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,So I'm just going to have to redraw this now.
+ES2002d.asr.220,741.296,743.058,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,So we're not going to have the LCD anymore.
+ES2002d.asr.221,743.478,745.639,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,We're just going to have it on the TV.
+ES2002d.asr.222,745.699,748.101,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"It'll show you what you're doing, which I think is fair enough."
+ES2002d.asr.223,748.721,750.402,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,And so this is going to be one big thing here.
+ES2002d.asr.224,755.618,761.381,SPEAKER_01,ES2002d.S01,screenshot,spreadsheet,1,,0,Was the goal in your prototype design that it be as low profile as possible?
+ES2002d.asr.225,762.301,763.442,SPEAKER_01,ES2002d.S01,screenshot,spreadsheet,1,,0,What do you mean by profile?
+ES2002d.asr.226,763.702,765.063,SPEAKER_01,ES2002d.S01,screenshot,spreadsheet,1,,0,Sort of flat as possible.
+ES2002d.asr.227,765.683,765.843,SPEAKER_00,ES2002d.S01,screenshot,spreadsheet,1,,0,No.
+ES2002d.asr.228,766.263,772.066,SPEAKER_00,ES2002d.S01,screenshot,spreadsheet,1,,0,"Yeah, but yeah, being quite deep, sort of deep enough to be comfy to hold in your hands rather than being wide and flat."
+ES2002d.asr.229,772.166,772.426,SPEAKER_00,ES2002d.S01,screenshot,spreadsheet,1,,0,Sure.
+ES2002d.asr.230,772.446,774.027,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,We didn't have enough Play-Doh to make it.
+ES2002d.asr.231,774.247,774.828,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"Yeah, all right."
+ES2002d.asr.232,776.128,776.969,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"Okay, just done it."
+ES2002d.asr.233,777.929,781.371,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,So there's one more dimension to the thing which we need to add in.
+ES2002d.asr.234,781.511,782.591,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,You might want to add in a report.
+ES2002d.asr.235,782.712,783.552,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"Length, width, and height."
+ES2002d.asr.236,784.096,784.756,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"Right, okay."
+ES2002d.asr.237,785.517,791.779,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"So just to, well, to be thorough then, width-wise we're looking at about, what, three centimetres or something?"
+ES2002d.asr.238,792.419,792.619,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah.
+ES2002d.asr.239,793.099,793.539,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay.
+ES2002d.asr.240,793.959,803.142,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"And then so height-wise, how tall do you envisage it being?"
+ES2002d.asr.241,803.883,804.283,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,About that?
+ES2002d.asr.242,804.323,804.643,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Or two.
+ES2002d.asr.243,805.083,806.624,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"About two centimetres, okay."
+ES2002d.asr.244,807.184,808.324,SPEAKER_01,ES2002d.S01,screenshot,spreadsheet,1,,0,"Two's not very high at all, though."
+ES2002d.asr.245,809.364,809.925,SPEAKER_01,ES2002d.S01,screenshot,spreadsheet,1,,0,This is about two.
+ES2002d.asr.246,813.02,813.66,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,We'll say 2.5.
+ES2002d.asr.247,813.68,816.102,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,So we have it within cost anyway.
+ES2002d.asr.248,816.122,818.743,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"So yeah, project evaluation is this point."
+ES2002d.asr.249,836.807,838.608,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"Okay, so can we close that?"
+ES2002d.asr.250,838.648,841.309,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,This is what the final spec is going to be.
+ES2002d.asr.251,841.77,845.551,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"So I'm just going to have to, yeah, that's fine, that's fine."
+ES2002d.asr.252,846.512,856.217,SPEAKER_01,ES2002d.S01,screenshot,spreadsheet,1,,0,"It's probably just, I don't know if it's worth getting into, but just in that we want this to be stylish, should we think a little bit more out of the box in terms of a button grid?"
+ES2002d.asr.253,856.657,866.122,SPEAKER_01,ES2002d.S01,screenshot,spreadsheet,1,,0,Because I've seen there's lots of devices out there that instead of taking your standard nine square grid and have it sort of stylized or in a different concept that
+ES2002d.asr.254,866.342,869.203,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,I think that's something that's very hard to catch.
+ES2002d.asr.255,869.604,873.385,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,So you restrict the number of people who want to try something.
+ES2002d.asr.256,873.425,875.446,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,The look and the color is something which is cool.
+ES2002d.asr.257,875.466,879.288,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,But I think there's also that factor of if it's too unfamiliar.
+ES2002d.asr.258,880.929,882.47,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,Because when you put it on the shelf... What about button shape?
+ES2002d.asr.259,882.49,882.97,SPEAKER_01,ES2002d.S01,screenshot,spreadsheet,1,,0,Square buttons?
+ES2002d.asr.260,883.37,888.512,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"Yeah, button shape might be a good idea to change rather than positioning."
+ES2002d.asr.261,888.532,892.614,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,Because I think positioning is... We're kind of ingrained into the telephone kind of...
+ES2002d.asr.262,894.748,897.69,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"Okay, right."
+ES2002d.asr.263,899.391,917.682,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"So at this point, we discuss how satisfied we all are with these four points, with the room for creativity and the project and leadership and teamwork and the stuff we had around us, I guess."
+ES2002d.asr.264,919.083,921.324,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,Let me see here.
+ES2002d.asr.265,923.437,930.958,SPEAKER_01,ES2002d.S01,screenshot,spreadsheet,1,,0,Do you want me to do my design evaluation last?
+ES2002d.asr.266,932.159,934.379,SPEAKER_01,ES2002d.S01,screenshot,spreadsheet,1,,0,Maybe you should do the design evaluation first.
+ES2002d.asr.267,935.519,937.68,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"Yeah, go for that first."
+ES2002d.asr.268,937.74,942.681,SPEAKER_03,ES2002d.S01,screenshot,spreadsheet,1,,0,"I wasn't entirely sure who was supposed to be doing that, but you go for it."
+ES2002d.asr.269,943.121,946.741,SPEAKER_01,ES2002d.S01,screenshot,spreadsheet,1,,0,"All right, so the way this works, I'm going to need to plug into PowerPoint."
+ES2002d.asr.270,946.781,948.102,SPEAKER_01,ES2002d.S01,screenshot,spreadsheet,1,,0,I'll try and do it as quick as possible.
+ES2002d.asr.271,951.946,953.868,SPEAKER_01,ES2002d.S01,screenshot,spreadsheet,1,,0,I'll just go over your head if that's okay.
+ES2002d.asr.272,954.909,956.07,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,I don't think you need the power.
+ES2002d.asr.273,956.75,957.05,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,What's that?
+ES2002d.asr.274,957.971,958.912,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"No, it's okay."
+ES2002d.asr.275,958.992,959.773,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,I don't need the PowerPoint?
+ES2002d.asr.276,960.133,961.715,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"No, the power cord itself."
+ES2002d.asr.277,961.895,962.676,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"Oh, of course."
+ES2002d.asr.278,962.696,971.864,SPEAKER_02,ES2002d.S01,screenshot,spreadsheet,1,,0,"So what this is, is this for us to use kind of like a..."
+ES2002d.asr.279,979.625,995.648,SPEAKER_01,ES2002d.S02,no_capture,,2,,0,"The ideas that I've set up, I've reviewed all of the points of discussion from the beginning and used that as a criteria of evaluation for the current design or the plan so we can review that."
+ES2002d.asr.280,996.709,1002.77,SPEAKER_01,ES2002d.S02,no_capture,,1,,0,I think it's going to end up being sort of elementary because we're not going to probably use it to change anything.
+ES2002d.asr.281,1005.48,1006.641,SPEAKER_02,ES2002d.S02,no_capture,,1,,0,"Doesn't seem like it's going, is it?"
+ES2002d.asr.282,1007.582,1007.983,SPEAKER_00,ES2002d.S02,no_capture,,1,,0,"Oh, there it is."
+ES2002d.asr.283,1008.003,1008.543,SPEAKER_01,ES2002d.S02,no_capture,,1,,0,"Yeah, okay, great."
+ES2002d.asr.284,1009.244,1015.81,SPEAKER_01,ES2002d.S03,screenshot,presentation_editor,2,,0,"And I'm going to write up our results on the board, so this will be a way for us to go through and decide if we're going to review where we stand with it."
+ES2002d.asr.285,1017.572,1019.975,SPEAKER_01,ES2002d.S03,screenshot,presentation_editor,1,,0,"Okay, so..."
+ES2002d.asr.286,1022.311,1027.134,SPEAKER_01,ES2002d.S03,screenshot,presentation_editor,1,,0,"So sort of bringing together two things, sort of design goals and also the market research that we had."
+ES2002d.asr.287,1027.634,1033.618,SPEAKER_01,ES2002d.S03,screenshot,presentation_editor,1,,0,"When we rate this, one is high in succeeding or fitting to our original aim and seven is low."
+ES2002d.asr.288,1033.998,1034.559,SPEAKER_01,ES2002d.S03,screenshot,presentation_editor,1,,0,Okay.
+ES2002d.asr.289,1035.079,1043.644,SPEAKER_01,ES2002d.S04,slide,,2,,0,"So these are the, and we've been asked to collectively rate this so what we can do is try and just work on a consensus system."
+ES2002d.asr.290,1045.463,1046.624,SPEAKER_01,ES2002d.S04,slide,,1,,0,We just come to an agreement.
+ES2002d.asr.291,1046.784,1047.144,SPEAKER_03,ES2002d.S04,slide,,1,,0,Okay.
+ES2002d.asr.292,1047.304,1047.564,SPEAKER_01,ES2002d.S04,slide,,1,,0,Okay.
+ES2002d.asr.293,1047.964,1051.706,SPEAKER_01,ES2002d.S04,slide,,1,yes,1,"So the first one, stylish look and feel."
+ES2002d.asr.294,1052.767,1053.707,SPEAKER_01,ES2002d.S04,slide,,2,,2,I rate that pretty highly.
+ES2002d.asr.295,1053.807,1054.188,SPEAKER_03,ES2002d.S05,slide,,1,,2,"Well, yeah."
+ES2002d.asr.296,1054.208,1057.069,SPEAKER_03,ES2002d.S05,slide,,1,,2,"I mean, compared to most remote controllers you see, that's pretty good."
+ES2002d.asr.297,1057.709,1059.23,SPEAKER_03,ES2002d.S05,slide,,1,,2,"I don't know, like a six or something."
+ES2002d.asr.298,1059.911,1060.111,SPEAKER_03,ES2002d.S05,slide,,1,,2,Yeah.
+ES2002d.asr.299,1060.291,1061.171,SPEAKER_03,ES2002d.S05,slide,,1,,2,What does anybody else think?
+ES2002d.asr.300,1061.191,1061.471,SPEAKER_01,ES2002d.S05,slide,,1,,2,Yeah.
+ES2002d.asr.301,1061.491,1065.193,SPEAKER_01,ES2002d.S05,slide,,1,,2,My only reservation with it was that we basically went with yellow because it's the company's color.
+ES2002d.asr.302,1065.714,1067.475,SPEAKER_01,ES2002d.S05,slide,,1,,2,And I don't know if yellow is going to really be a hit.
+ES2002d.asr.303,1070.796,1071.257,SPEAKER_03,ES2002d.S05,slide,,1,,2,Okay.
+ES2002d.asr.304,1071.497,1072.257,SPEAKER_01,ES2002d.S05,slide,,1,,2,Let me simplify that.
+ES2002d.asr.305,1073.138,1073.818,SPEAKER_01,ES2002d.S05,slide,,1,,2,What do you guys think?
+ES2002d.asr.306,1074.103,1075.345,SPEAKER_03,ES2002d.S05,slide,,1,,2,I would say five or six.
+ES2002d.asr.307,1075.786,1076.087,SPEAKER_01,ES2002d.S05,slide,,1,,2,Okay.
+ES2002d.asr.308,1076.728,1077.048,SPEAKER_03,ES2002d.S05,slide,,1,,2,David?
+ES2002d.asr.309,1077.088,1078.09,SPEAKER_01,ES2002d.S05,slide,,1,,2,"Yep, I'm fine with that."
+ES2002d.asr.310,1078.17,1079.232,SPEAKER_01,ES2002d.S05,slide,,1,,2,"Okay, let's go with five then."
+ES2002d.asr.311,1079.973,1081.376,SPEAKER_01,ES2002d.S05,slide,,1,yes,3,Okay.
+ES2002d.asr.312,1081.656,1083.139,SPEAKER_01,ES2002d.S05,slide,,1,yes,3,"It's one to seven, right?"
+ES2002d.asr.313,1083.5,1083.88,SPEAKER_01,ES2002d.S05,slide,,1,yes,3,"Oh, yes."
+ES2002d.asr.314,1084.101,1086.104,SPEAKER_03,ES2002d.S05,slide,,1,yes,3,"Sorry, then I would say two or three."
+ES2002d.asr.315,1086.265,1086.525,SPEAKER_01,ES2002d.S05,slide,,1,yes,3,Okay.
+ES2002d.asr.316,1088.37,1089.15,SPEAKER_02,ES2002d.S05,slide,,1,yes,3,"Wait, what's the scale?"
+ES2002d.asr.317,1089.23,1089.81,SPEAKER_02,ES2002d.S05,slide,,1,yes,3,One is seven.
+ES2002d.asr.318,1089.911,1090.671,SPEAKER_02,ES2002d.S05,slide,,1,yes,3,"One is five, isn't it?"
+ES2002d.asr.319,1091.071,1092.271,SPEAKER_01,ES2002d.S05,slide,,1,yes,4,One is high.
+ES2002d.asr.320,1093.032,1093.852,SPEAKER_00,ES2002d.S05,slide,,1,yes,9,"I guess, yeah, two or three."
+ES2002d.asr.321,1095.672,1095.932,SPEAKER_01,ES2002d.S05,slide,,1,yes,10,Okay.
+ES2002d.asr.322,1096.413,1098.013,SPEAKER_01,ES2002d.S05,slide,,1,yes,11,Two point five then.
+ES2002d.asr.323,1098.413,1099.474,SPEAKER_01,ES2002d.S05,slide,,1,yes,15,Okay.
+ES2002d.asr.324,1100.754,1102.114,SPEAKER_01,ES2002d.S05,slide,,1,,16,Control high-tech innovation.
+ES2002d.asr.325,1103.155,1105.336,SPEAKER_03,ES2002d.S05,slide,,1,,16,"Well, possibly we jog dial, but..."
+ES2002d.asr.326,1106.096,1109.737,SPEAKER_01,ES2002d.S05,slide,,1,,16,"So we've had to remove a few of our features we wanted, but jog dial..."
+ES2002d.asr.327,1111.1,1113.045,SPEAKER_01,ES2002d.S05,slide,,1,,16,"I'd say it's more 3 or 4, maybe 3."
+ES2002d.asr.328,1113.065,1116.334,SPEAKER_02,ES2002d.S05,slide,,1,yes,16,"Medium, but going towards a little bit higher than medium."
+ES2002d.asr.329,1116.354,1117.417,SPEAKER_02,ES2002d.S05,slide,,1,yes,17,"Yeah, that's right."
+ES2002d.asr.330,1117.437,1117.737,SPEAKER_02,ES2002d.S05,slide,,1,yes,17,Okay.
+ES2002d.asr.331,1117.798,1118.118,SPEAKER_02,ES2002d.S05,slide,,1,yes,17,Okay.
+ES2002d.asr.332,1122.616,1125.498,SPEAKER_01,ES2002d.S05,slide,,1,,19,The style reflects a fruit-inspired color design.
+ES2002d.asr.333,1125.518,1128.52,SPEAKER_01,ES2002d.S05,slide,,1,,19,"I shouldn't have said color, but just..."
+ES2002d.asr.334,1128.54,1134.725,SPEAKER_02,ES2002d.S05,slide,,1,,19,"Okay, the blue colors don't actually represent the color, except for the red button."
+ES2002d.asr.335,1135.145,1137.707,SPEAKER_03,ES2002d.S05,slide,,1,,19,"But the yellow, I mean, it could be a lemon-yellow color."
+ES2002d.asr.336,1137.747,1142.01,SPEAKER_02,ES2002d.S05,slide,,1,,19,"Yeah, the yellow is more representative of the color, but the button itself, the blue, can be anything else."
+ES2002d.asr.337,1142.15,1143.551,SPEAKER_02,ES2002d.S05,slide,,1,yes,19,"Okay, so two."
+ES2002d.asr.338,1146.894,1151.317,SPEAKER_01,ES2002d.S05,slide,,1,yes,23,"Okay, and design is simple to use, simple in features."
+ES2002d.asr.339,1151.975,1154.377,SPEAKER_03,ES2002d.S05,slide,,1,yes,23,"Yeah, it's really basic looking, isn't it?"
+ES2002d.asr.340,1154.417,1155.557,SPEAKER_03,ES2002d.S05,slide,,1,yes,23,I'd give that nearly a one.
+ES2002d.asr.341,1155.757,1157.639,SPEAKER_01,ES2002d.S05,slide,,1,yes,23,What do you guys think?
+ES2002d.asr.342,1158.119,1158.519,SPEAKER_01,ES2002d.S05,slide,,1,yes,23,"Yeah, one."
+ES2002d.asr.343,1158.539,1159.26,SPEAKER_01,ES2002d.S05,slide,,1,yes,23,"Yeah, one."
+ES2002d.asr.344,1159.28,1162.301,SPEAKER_01,ES2002d.S05,slide,,1,yes,24,That's fine.
+ES2002d.asr.345,1163.943,1165.724,SPEAKER_01,ES2002d.S05,slide,,1,yes,27,"Soft and spongy, we achieved that."
+ES2002d.asr.346,1165.984,1167.805,SPEAKER_01,ES2002d.S05,slide,,1,yes,27,We've used mostly plastic in the end.
+ES2002d.asr.347,1167.825,1171.447,SPEAKER_01,ES2002d.S05,slide,,1,yes,27,It's going to be quite a bit of a compromise for price.
+ES2002d.asr.348,1172.168,1172.428,SPEAKER_01,ES2002d.S05,slide,,1,yes,27,Five?
+ES2002d.asr.349,1174.089,1174.489,SPEAKER_03,ES2002d.S05,slide,,1,yes,28,Five?
+ES2002d.asr.350,1175.13,1175.89,SPEAKER_03,ES2002d.S05,slide,,1,yes,29,That's really low.
+ES2002d.asr.351,1176.27,1177.571,SPEAKER_00,ES2002d.S05,slide,,1,,30,We'll have to use plastic.
+ES2002d.asr.352,1177.691,1178.532,SPEAKER_03,ES2002d.S05,slide,,1,,30,"Yeah, I suppose."
+ES2002d.asr.353,1179.092,1179.392,SPEAKER_03,ES2002d.S05,slide,,1,,30,Okay.
+ES2002d.asr.354,1181.628,1181.848,SPEAKER_02,ES2002d.S05,slide,,1,,30,Yeah.
+ES2002d.asr.355,1182.028,1184.489,SPEAKER_01,ES2002d.S05,slide,,1,,30,Could we have used an entirely rubber frame to it?
+ES2002d.asr.356,1185.069,1186.709,SPEAKER_01,ES2002d.S05,slide,,1,,30,Is that an option?
+ES2002d.asr.357,1186.749,1188.309,SPEAKER_01,ES2002d.S05,slide,,1,,30,I think it would probably increase the cost.
+ES2002d.asr.358,1188.349,1190.23,SPEAKER_01,ES2002d.S05,slide,,1,,30,It would cost more than plastic.
+ES2002d.asr.359,1190.25,1190.91,SPEAKER_01,ES2002d.S05,slide,,1,,30,10 cents left.
+ES2002d.asr.360,1190.97,1192.29,SPEAKER_01,ES2002d.S05,slide,,1,,30,"Logo, we've got it in there, haven't we?"
+ES2002d.asr.361,1192.49,1192.67,SPEAKER_01,ES2002d.S05,slide,,1,yes,31,Yep.
+ES2002d.asr.362,1192.89,1198.971,SPEAKER_03,ES2002d.S05,slide,,1,yes,31,"We're going to have that on the side, aren't we, like there or something."
+ES2002d.asr.363,1199.231,1200.591,SPEAKER_01,ES2002d.S05,slide,,1,yes,35,And it's within budget.
+ES2002d.asr.364,1200.611,1200.771,SPEAKER_01,ES2002d.S05,slide,,1,yes,35,Yep.
+ES2002d.asr.365,1201.491,1202.052,SPEAKER_01,ES2002d.S05,slide,,1,yes,36,"It is, isn't it?"
+ES2002d.asr.366,1202.072,1202.332,SPEAKER_01,ES2002d.S05,slide,,1,yes,36,Yeah.
+ES2002d.asr.367,1203.312,1210.293,SPEAKER_01,ES2002d.S05,slide,,1,yes,37,"Okay, so we can say then that out of a possible, or what would be our goal here?"
+ES2002d.asr.368,1210.723,1211.584,SPEAKER_03,ES2002d.S05,slide,,1,yes,38,"Out of 49, I guess."
+ES2002d.asr.369,1211.844,1215.107,SPEAKER_01,ES2002d.S05,slide,,1,yes,38,"Yeah, out of 49, with zero being the highest."
+ES2002d.asr.370,1217.789,1223.173,SPEAKER_01,ES2002d.S05,slide,,1,yes,42,"We are at 278, 10, 15.5."
+ES2002d.asr.371,1226.856,1227.497,SPEAKER_01,ES2002d.S05,slide,,1,yes,49,Pretty good.
+ES2002d.asr.372,1227.937,1228.338,SPEAKER_01,ES2002d.S05,slide,,1,yes,49,Pretty good.
+ES2002d.asr.373,1230.359,1239.727,SPEAKER_01,ES2002d.S05,slide,,1,yes,49,Translate to something like about approximately 72% efficacy of our original goal.
+ES2002d.asr.374,1240.991,1241.191,SPEAKER_01,ES2002d.S05,slide,,1,yes,64,Right?
+ES2002d.asr.375,1242.851,1250.493,SPEAKER_01,ES2002d.S05,slide,,1,yes,67,"I think, because if you turn that into 100, it would be about... Twice that."
+ES2002d.asr.376,1250.833,1251.434,SPEAKER_03,ES2002d.S05,slide,,1,yes,72,About 31.
+ES2002d.asr.377,1252.494,1253.694,SPEAKER_01,ES2002d.S05,slide,,1,yes,73,And then invert that.
+ES2002d.asr.378,1254.134,1256.015,SPEAKER_03,ES2002d.S05,slide,,1,yes,73,"So, yeah, well, you have a 69, 70 percent."
+ES2002d.asr.379,1256.055,1257.195,SPEAKER_01,ES2002d.S05,slide,,1,yes,73,"Oh, right, about 70."
+ES2002d.asr.380,1257.875,1260.016,SPEAKER_03,ES2002d.S05,slide,,1,yes,74,That's pretty good.
+ES2002d.asr.381,1260.836,1261.656,SPEAKER_01,ES2002d.S05,slide,,1,,76,"Okay, good."
+ES2002d.asr.382,1261.936,1264.597,SPEAKER_01,ES2002d.S05,slide,,1,,76,That was just a little formality for us to go through.
+ES2002d.asr.383,1264.977,1265.958,SPEAKER_03,ES2002d.S05,slide,,1,,76,Okay.
+ES2002d.asr.384,1266.619,1267.941,SPEAKER_01,ES2002d.S05,slide,,1,,76,"Oh, 100-pound pen."
+ES2002d.asr.385,1270.504,1272.647,SPEAKER_03,ES2002d.S05,slide,,1,,76,Sorry.
+ES2002d.asr.386,1272.967,1274.229,SPEAKER_03,ES2002d.S05,slide,,1,,76,"Nobody saw it, honestly."
+ES2002d.asr.387,1275.951,1276.612,SPEAKER_01,ES2002d.S05,slide,,1,,76,The cameras did.
+ES2002d.asr.388,1277.981,1279.501,SPEAKER_03,ES2002d.S05,slide,,1,,76,Is that your finished?
+ES2002d.asr.389,1279.541,1280.562,SPEAKER_01,ES2002d.S05,slide,,1,,76,"Yeah, that's that's me."
+ES2002d.asr.390,1280.622,1283.042,SPEAKER_01,ES2002d.S05,slide,,1,,76,I did have one other one other frame.
+ES2002d.asr.391,1283.062,1292.684,SPEAKER_01,ES2002d.S05,slide,,1,,76,"I thought, I mean, not knowing how we would deal with this information, I thought, OK, in theory, this kind of process would be about refining our design, revisiting our original goals."
+ES2002d.asr.392,1293.224,1303.127,SPEAKER_01,ES2002d.S05,slide,,1,,76,"It's not something I need to push through, but I thought we're thinking more about the dimensions, sort of like more of a three dimensional shapes as well as opposed to just that flat."
+ES2002d.asr.393,1304.507,1311.609,SPEAKER_01,ES2002d.S06,slide,,2,,76,"Could our design involve a series of colors that it's more of like a line where we have like sort of the, I don't know, like the harvest line or the vibrant, I don't know."
+ES2002d.asr.394,1312.789,1317.13,SPEAKER_01,ES2002d.S06,slide,,1,,76,"Whatever, just some theme and then we have different tones, lime, green, lemon."
+ES2002d.asr.395,1317.91,1318.31,SPEAKER_01,ES2002d.S06,slide,,1,,76,Okay.
+ES2002d.asr.396,1318.37,1320.671,SPEAKER_01,ES2002d.S06,slide,,1,,76,"It's just discussion, I mean obviously we can just abandon this, it's fine."
+ES2002d.asr.397,1321.711,1323.551,SPEAKER_01,ES2002d.S06,slide,,1,,76,Just thinking about what we originally set out to do.
+ES2002d.asr.398,1325.132,1325.472,SPEAKER_01,ES2002d.S06,slide,,1,,76,Right.
+ES2002d.asr.399,1326.072,1326.952,SPEAKER_01,ES2002d.S06,slide,,1,,76,Yep.
+ES2002d.asr.400,1327.672,1329.333,SPEAKER_03,ES2002d.S06,slide,,1,,76,"Okay, great."
+ES2002d.asr.401,1329.713,1330.833,SPEAKER_03,ES2002d.S06,slide,,1,,76,"Are you submitting the,"
+ES2002d.asr.402,1332.963,1335.866,SPEAKER_03,ES2002d.S06,slide,,1,,76,"The evaluation criteria, where am I?"
+ES2002d.asr.403,1335.886,1337.187,SPEAKER_03,ES2002d.S06,slide,,1,,76,I don't know what your instructions have been.
+ES2002d.asr.404,1339.689,1342.772,SPEAKER_01,ES2002d.S06,slide,,1,,76,"I think to record it, and I haven't been asked to submit it yet."
+ES2002d.asr.405,1343.473,1344.834,SPEAKER_03,ES2002d.S06,slide,,1,,76,Okay.
+ES2002d.asr.406,1345.595,1348.597,SPEAKER_03,ES2002d.S06,slide,,1,,76,"Just wondering if I need to include it in the minutes, because if you're submitting it anyway."
+ES2002d.asr.407,1348.637,1349.058,SPEAKER_03,ES2002d.S06,slide,,1,,76,"I will, yeah."
+ES2002d.asr.408,1349.378,1350.339,SPEAKER_03,ES2002d.S06,slide,,1,,76,"Okay, great."
+ES2002d.asr.409,1350.379,1352.681,SPEAKER_03,ES2002d.S06,slide,,1,,76,Cool.
+ES2002d.asr.410,1353.081,1353.362,SPEAKER_03,ES2002d.S06,slide,,1,,76,Right.
+ES2002d.asr.411,1354.243,1359.007,SPEAKER_03,ES2002d.S06,slide,,1,,76,"Well, next up then, because we've done finance, is the project evaluation."
+ES2002d.asr.412,1360.863,1361.544,SPEAKER_02,ES2002d.S06,slide,,1,,76,"Okay, I'm listening."
+ES2002d.asr.413,1361.584,1366.068,SPEAKER_02,ES2002d.S06,slide,,1,,76,"I'm just trying to incorporate the logo into the thing, so I'm playing with the Play-Doh as well."
+ES2002d.asr.414,1367.429,1368.47,SPEAKER_02,ES2002d.S06,slide,,1,,76,Just in case you're wondering.
+ES2002d.asr.415,1368.831,1369.972,SPEAKER_01,ES2002d.S06,slide,,1,,76,Are you still playing with the Play-Doh?
+ES2002d.asr.416,1388.017,1389.918,SPEAKER_02,ES2002d.S06,slide,,1,,76,"Right, okay."
+ES2002d.asr.417,1390.859,1410.33,SPEAKER_03,ES2002d.S06,slide,,1,,76,Do you want to just individually say what you think about these four points?
+ES2002d.asr.418,1411.01,1412.891,SPEAKER_03,ES2002d.S06,slide,,1,,76,"Not those four points, my four points, sorry."
+ES2002d.asr.419,1417.118,1418.179,SPEAKER_03,ES2002d.S06,slide,,1,,76,Got a different...
+ES2002d.asr.420,1434.607,1437.168,SPEAKER_01,ES2002d.S06,slide,,1,,76,I like those printer cables that just have the two little butterfly clips.
+ES2002d.asr.421,1438.228,1440.329,SPEAKER_03,ES2002d.S06,slide,,1,,76,It's really quick.
+ES2002d.asr.422,1440.549,1442.13,SPEAKER_03,ES2002d.S06,slide,,1,,76,"Right, okay."
+ES2002d.asr.423,1442.17,1442.79,SPEAKER_03,ES2002d.S06,slide,,1,,76,"Yeah, here we are."
+ES2002d.asr.424,1442.81,1445.532,SPEAKER_03,ES2002d.S06,slide,,1,,76,"As I know, we'll do this."
+ES2002d.asr.425,1447.351,1448.151,SPEAKER_03,ES2002d.S06,slide,,1,,76,alphabetically.
+ES2002d.asr.426,1448.892,1450.193,SPEAKER_03,ES2002d.S07,no_capture,,2,,76,"Do you want to start, Andrew?"
+ES2002d.asr.427,1451.413,1451.573,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,Sure.
+ES2002d.asr.428,1451.613,1453.314,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,So what is it you're asking of me now?
+ES2002d.asr.429,1453.434,1454.375,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,I don't know.
+ES2002d.asr.430,1454.415,1458.077,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"Your opinion on those four points, really, and how we use them."
+ES2002d.asr.431,1458.097,1459.737,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Sort of our work on setting this up.
+ES2002d.asr.432,1459.798,1460.578,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.asr.433,1461.358,1464.2,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"Well, I'll just go through your system."
+ES2002d.asr.434,1464.24,1472.264,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"The room is fairly institutional, but the main thing is, I think,"
+ES2002d.asr.435,1474.773,1502.011,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,our use of the space is more just to report on things as opposed to be creative and constructive and would probably help to have sort of a cumulative effect of we have ideas and we come back and then the ideas are still in discussion you know as in other words this room is sort of a centre point of creativity whereas in reality as we've gone through this it's not really a centre point of creativity it's more just a do you feel that you were able to have quite a lot of creative input into the
+ES2002d.asr.436,1502.442,1513.375,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"Yeah, yeah, but that's just the thing in terms of the first point there, the room, it feels as though the creativity goes on and we leave and then we come here and then we kind of put out our ideas and then, you know."
+ES2002d.asr.437,1513.575,1515.437,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,I don't think it means the room as in this room.
+ES2002d.asr.438,1515.457,1516.939,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"I think it means like, you know."
+ES2002d.asr.439,1517.059,1517.98,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"Oh, right, right, oh, right."
+ES2002d.asr.440,1518.181,1518.521,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.asr.441,1519.702,1522.383,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"I just looked up and said, okay, whiteboard, digital pens, the room."
+ES2002d.asr.442,1523.243,1523.983,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"No, of course, yeah."
+ES2002d.asr.443,1524.003,1524.624,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"Well, I don't know."
+ES2002d.asr.444,1524.644,1529.145,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,I think it means did you feel you were able to give creative input?
+ES2002d.asr.445,1529.165,1530.365,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"Yeah, okay."
+ES2002d.asr.446,1531.806,1544.77,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"Answering the question in those terms, I'd say that actually there's sort of a tease of creativity because we're asked to work through this, but actually the guidelines are fairly contrived in terms of"
+ES2002d.asr.447,1546.271,1552.677,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"Okay, fashion trends, say fruit and vegetable color scheme, but then we're told, okay, use the company colors."
+ES2002d.asr.448,1553.097,1553.677,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,So what do we do?
+ES2002d.asr.449,1554.058,1560.543,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"We're told, okay, think in terms of style and look and feel and technology, but build something for 12 and a half pounds."
+ES2002d.asr.450,1560.903,1561.204,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.asr.451,1561.224,1568.37,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"So actually, the creativity was more of like a sort of a formality than..."
+ES2002d.asr.452,1568.67,1570.852,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,You feel like caged within whatever.
+ES2002d.asr.453,1570.872,1571.653,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"Yeah, within the constraints."
+ES2002d.asr.454,1571.733,1572.814,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,It's like a balloon in a cage.
+ES2002d.asr.455,1572.874,1574.635,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,It can only go so big if not hit the side.
+ES2002d.asr.456,1574.856,1576.097,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,The constraints do come in very fast.
+ES2002d.asr.457,1576.117,1579.279,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"Actually, let's take each point and everybody discuss it, I think, yeah."
+ES2002d.asr.458,1579.58,1581.662,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,So still on the topic of room for creativity.
+ES2002d.asr.459,1583.143,1584.884,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Next up is Craig.
+ES2002d.asr.460,1585.605,1586.826,SPEAKER_00,ES2002d.S07,no_capture,,1,,76,I agree with his points.
+ES2002d.asr.461,1587.547,1592.851,SPEAKER_00,ES2002d.S07,no_capture,,1,,76,"It's quite a lot of fun to go through and then you have to sort of hit the end and go, right, got to cut everything out because we don't have enough money."
+ES2002d.asr.462,1593.252,1593.692,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.asr.463,1593.852,1594.033,SPEAKER_00,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.asr.464,1595.514,1595.674,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.asr.465,1596.317,1601.14,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,I think another point is that the meetings are more brainstorming sessions than meetings.
+ES2002d.asr.466,1601.2,1605.383,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,So time is also a very strong factor and structure.
+ES2002d.asr.467,1606.263,1615.67,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"Because for a brainstorming meeting, you want a structure that allows ideas to get tossed, to be evaluated and to be reviewed and to get feedback and come back."
+ES2002d.asr.468,1616.03,1622.074,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"And I guess that point about the room not being very friendly to that, I think that's a very big thing."
+ES2002d.asr.469,1622.114,1623.935,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,And I think the fact that we're wearing these things
+ES2002d.asr.470,1625.396,1627.077,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,I feel it because I wear my glasses.
+ES2002d.asr.471,1627.777,1629.419,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,But that irritates me.
+ES2002d.asr.472,1630.179,1635.162,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,It does actually affect whether you feel comfortable to communicate.
+ES2002d.asr.473,1635.182,1639.485,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,I feel like I'm hiding behind the equipment rather than the equipment is helping me.
+ES2002d.asr.474,1639.705,1642.808,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,So you think a more relaxed atmosphere would be more conducive?
+ES2002d.asr.475,1642.868,1643.728,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Not so much an atmosphere.
+ES2002d.asr.476,1643.748,1649.972,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"The atmosphere is very relaxed, but the gear creates boundaries to that."
+ES2002d.asr.477,1650.113,1653.075,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,And the time given also restricts.
+ES2002d.asr.478,1654.49,1655.83,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Very good.
+ES2002d.asr.479,1655.971,1657.511,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,What about leadership?
+ES2002d.asr.480,1659.172,1662.533,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"I don't know if that means, like, if I did a good job or something."
+ES2002d.asr.481,1662.573,1663.213,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,I don't really know.
+ES2002d.asr.482,1663.233,1669.635,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"Yeah, well, I mean, my sense on that is sort of what kind of guidance and direction and encouragement."
+ES2002d.asr.483,1669.655,1672.036,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"From, like, your personal coach person and stuff like that?"
+ES2002d.asr.484,1672.817,1674.697,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"Yeah, from you as well, I think."
+ES2002d.asr.485,1675.197,1676.618,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,Just sort of acting as a team leader.
+ES2002d.asr.486,1679.08,1680.562,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"Yeah, I think it's good."
+ES2002d.asr.487,1680.602,1691.893,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"I mean, my personal views on leadership is that effective leadership sort of gives people a certain room for freedom and delegation, but then to come back to something that they take great ownership and..."
+ES2002d.asr.488,1693.094,1694.936,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,innovative thought with.
+ES2002d.asr.489,1695.076,1710.55,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"In reality, I think here the different elements of leadership, such as the original briefing, and then the personal coach, and then having you with the meeting agenda is actually quite a confining framework to work within."
+ES2002d.asr.490,1711.051,1717.517,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,And so it is leadership almost to the point of sort of disempowering the team member.
+ES2002d.asr.491,1719.46,1722.804,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"But it's not bad leadership, it's just sort of fairly strong."
+ES2002d.asr.492,1723.866,1730.035,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,It turns the individual into more of like a sort of a predetermined mechanism as opposed to...
+ES2002d.asr.493,1730.376,1733.28,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,So you think maybe A2 controlling or...?
+ES2002d.asr.494,1734.781,1736.582,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,I think controlling is not the right word.
+ES2002d.asr.495,1737.142,1738.563,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,The interactions are very structured.
+ES2002d.asr.496,1738.583,1744.686,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"I think structure is probably what you're saying, that each individual is structured to one particular task."
+ES2002d.asr.497,1744.866,1750.769,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"Rather than controlling, I don't think there's a sense of control, because decisions have been made in terms of a consensus, right?"
+ES2002d.asr.498,1750.889,1757.653,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"We go around and we think about it, but that process actually says you have to do it in a certain way."
+ES2002d.asr.499,1757.673,1761.535,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"It doesn't tell you, you know, sometimes you might want to be a bit more creative in terms of..."
+ES2002d.asr.500,1762.055,1779.524,SPEAKER_00,ES2002d.S07,no_capture,,1,,76,the process yeah not the okay uh what about teamwork um that was a bit hard because we could only discuss things in the meeting yeah if we could just go up to somebody outside the meeting and have a quick talk with them it would have made it a lot easier
+ES2002d.asr.501,1781.433,1790.801,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"I think you tried to use the common shared folder to communicate, but it just comes back to us so slow in the email."
+ES2002d.asr.502,1792.262,1795.064,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,It doesn't have a messenger.
+ES2002d.asr.503,1796.394,1798.035,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Did you guys get the email I sent you?
+ES2002d.asr.504,1798.175,1798.295,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.asr.505,1798.315,1798.855,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"Oh, that's all right."
+ES2002d.asr.506,1798.875,1800.495,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"I was wondering if that got there, okay."
+ES2002d.asr.507,1801.256,1801.696,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.asr.508,1803.076,1814.0,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"So to summarize the teamwork issue, saying that if we could communicate outside the meeting, you know, just like quick questions, quick thoughts, whatever, it probably would be easier."
+ES2002d.asr.509,1814.04,1819.381,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"I think the tools that they were given, the tool set they were given to us are fancy, but they don't support collaboration."
+ES2002d.asr.510,1819.401,1820.221,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,I think that's the word.
+ES2002d.asr.511,1820.402,1822.342,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,They don't support the team working together.
+ES2002d.asr.512,1822.982,1823.402,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.asr.513,1823.442,1824.923,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,They're still very individual tools.
+ES2002d.asr.514,1825.263,1825.483,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.asr.515,1825.944,1846.501,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"I mean, sort of taking upon that idea, the way I see this is that it's the structure in which we've approached this whole task is quite contrary to the principle of teamwork because the tasks were sort of divided and then the work went on in isolation."
+ES2002d.asr.516,1846.521,1848.883,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,I don't know what you guys did while you were together.
+ES2002d.asr.517,1849.023,1849.924,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,Maybe that was a bit different.
+ES2002d.asr.518,1850.484,1867.656,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"But actually, if you imagine the entirely, completely same task given to us, but us said, okay, first thing we have to do is come up with, let's say, a design concept, and we sit here together and do it."
+ES2002d.asr.519,1867.936,1872.079,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"Well, that's what teamwork is, to say, okay, go off and don't talk to each other."
+ES2002d.asr.520,1872.099,1876.982,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,It actually sort of predisposes you to quite the contrary of teamwork.
+ES2002d.asr.521,1878.002,1880.043,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"Not that we haven't done, I think, the best we could have done."
+ES2002d.asr.522,1880.523,1882.143,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,I'm not dissatisfied with it.
+ES2002d.asr.523,1882.823,1883.124,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Right.
+ES2002d.asr.524,1884.284,1886.184,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Anything else to say on teamwork at all?
+ES2002d.asr.525,1886.564,1887.245,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"No, not really."
+ES2002d.asr.526,1887.385,1888.365,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.asr.527,1888.445,1895.147,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"What about the, you know, how we use the whiteboard, the digital pens, the projector, stuff like that?"
+ES2002d.asr.528,1896.567,1899.588,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"Did anybody think anything was, like, really useful, anything was pretty unfair?"
+ES2002d.asr.529,1901.997,1918.743,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,I think the whiteboard for me is the kind of thing I would use all the time but it's not quite as useful to us as it could have been maybe just in the way that we use it in the sense that once we have an idea out there or while work was going on in between meetings that could have been
+ES2002d.asr.530,1920.003,1925.087,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"up on a board, you know, as opposed to in, like, in text."
+ES2002d.asr.531,1925.687,1928.549,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,And then we could then keep our ideas sort of building on that.
+ES2002d.asr.532,1928.61,1942.44,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"I know that people who design cars and, you know, in aviation, they quite often just have a simple, like, fiberglass prototype, and it's completely, you know, abstract from the final product, but they use it as a kind of a context to sort of walk around and puzzle."
+ES2002d.asr.533,1942.72,1943.24,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,And point that.
+ES2002d.asr.534,1943.26,1944.38,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,And point and discuss.
+ES2002d.asr.535,1944.52,1953.362,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"And in a way, everybody's, as we discuss things theoretically and out of our notebooks, we're just, we're actually just each of us discussing something that's in each of our own minds."
+ES2002d.asr.536,1953.662,1956.443,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"It wasn't until we had this here, you know."
+ES2002d.asr.537,1956.523,1961.644,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"Like at one point I peeked across and looked at Craig's paper and I'm like, now I know what he's thinking because I saw his book."
+ES2002d.asr.538,1962.264,1965.365,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,But the whiteboard could have actually been this kind of continuing.
+ES2002d.asr.539,1966.725,1970.506,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,So do you think producing a prototype earlier in the process would have been a good idea?
+ES2002d.asr.540,1972.184,1982.47,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"I think the focus of it a lot was the PowerPoint as opposed to the whiteboard, and I think that that also does hinder certain things."
+ES2002d.asr.541,1982.51,1990.375,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"I think it would be cooler to have the whiteboard rather than the PowerPoint, or maybe the whiteboard and the PowerPoint in the same place."
+ES2002d.asr.542,1991.175,1995.077,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"Yeah, because the PowerPoint was provided to us while we had time to prepare."
+ES2002d.asr.543,1996.018,2004.252,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"Whereas I can imagine if I had been encouraged to use paintbrush, for example, or whatever, I would have actually used it."
+ES2002d.asr.544,2005.915,2009.541,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,Just because that's sort of what we were set up to use while we had our time.
+ES2002d.asr.545,2009.745,2009.885,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.asr.546,2009.905,2014.449,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,I think that there were too many PowerPoints in the meetings.
+ES2002d.asr.547,2014.509,2016.971,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"The plug-in and the plug-in spent, we spent a lot of time doing that."
+ES2002d.asr.548,2017.031,2025.837,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"And a lot of information on the PowerPoints, I don't think, you know, we needed to actually, it could have, we could have gone through them very verbally, especially my slides, I felt that."
+ES2002d.asr.549,2025.917,2026.298,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.asr.550,2026.318,2028.139,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"You know, as opposed to having to present them."
+ES2002d.asr.551,2028.299,2029.74,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,What about the digital pens?
+ES2002d.asr.552,2029.78,2033.123,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Did you find them easy enough to use?
+ES2002d.asr.553,2033.183,2034.524,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Clunky.
+ES2002d.asr.554,2035.285,2035.445,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Yep.
+ES2002d.asr.555,2035.765,2036.145,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Clunky.
+ES2002d.asr.556,2036.906,2037.206,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Agreed.
+ES2002d.asr.557,2037.226,2038.347,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.asr.558,2040.853,2043.077,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.asr.559,2043.498,2049.467,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Having to tick it before you go off was a bit hindering as well because you're halfway through a thought and then you run out of paper and then you have to jump.
+ES2002d.asr.560,2049.779,2060.63,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"I know, I think at the very start of today, I wrote a whole load of stuff, didn't click note on one, then went back and wrote one tiny thing on another page, but then did click note."
+ES2002d.asr.561,2060.91,2063.673,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,And so I'm quite worried that I've just written over the top of it or something.
+ES2002d.asr.562,2063.933,2065.234,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,But they'll have my paper anyway.
+ES2002d.asr.563,2065.995,2067.156,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,And I haven't done that since.
+ES2002d.asr.564,2067.176,2068.698,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,But I think the pen is very intuitive.
+ES2002d.asr.565,2068.798,2069.839,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Everybody knows how to use it.
+ES2002d.asr.566,2069.859,2070.74,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,We don't even have to worry.
+ES2002d.asr.567,2071.16,2072.341,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,So I think pen's good.
+ES2002d.asr.568,2073.142,2073.863,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,It's not the best thing.
+ES2002d.asr.569,2074.903,2081.445,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"On the topic of the technology, it just occurred to me that we actually didn't need to move our computers because each computer has all of the files."
+ES2002d.asr.570,2082.265,2082.605,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.asr.571,2082.625,2084.945,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"It just occurred to me that... Yeah, we only needed one computer."
+ES2002d.asr.572,2084.965,2086.206,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,We only actually needed one computer.
+ES2002d.asr.573,2086.286,2086.646,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.asr.574,2087.306,2090.127,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"If there had been a fifth, it could have just been sitting there ready to go the whole time."
+ES2002d.asr.575,2090.147,2099.429,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,And the computer may not be conducive to a meeting because you tend to look at your computer and want to have the urge to check something.
+ES2002d.asr.576,2099.469,2100.409,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.asr.577,2100.529,2104.17,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"It's useful, but... Do you think the computers just provide distraction in the meeting?"
+ES2002d.asr.578,2104.55,2106.932,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,I think too many computers are just distracting.
+ES2002d.asr.579,2110.376,2112.477,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"I like to have things written down in front of me, actually."
+ES2002d.asr.580,2113.098,2120.905,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"A lot of the stuff that was emailed to me, I ended up writing down there or something, so I could look at it really quickly and not have the distraction of all of that."
+ES2002d.asr.581,2121.626,2122.847,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,I don't know about anybody else.
+ES2002d.asr.582,2126.33,2128.872,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,What else?
+ES2002d.asr.583,2129.813,2132.555,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,I'm not really sure what they're looking for in the same new ideas find.
+ES2002d.asr.584,2135.097,2135.557,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,I don't know.
+ES2002d.asr.585,2135.577,2139.801,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Could you think of anything else that would have been helpful today at all?
+ES2002d.asr.586,2144.103,2159.959,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"Well, the main one for me is that the process in a natural context would not have been interrupted by this necessity to discommunicate ourselves from each other."
+ES2002d.asr.587,2160.779,2162.62,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,That's kind of a new idea for me.
+ES2002d.asr.588,2162.7,2175.044,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,It's kind of hard to keep working forward on a team-based project when you're told you must now work away from your team.
+ES2002d.asr.589,2175.144,2175.564,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.asr.590,2176.484,2176.984,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,I don't know.
+ES2002d.asr.591,2177.044,2181.485,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,I think it was quite good that we had time limits on the meetings because they really could have run on.
+ES2002d.asr.592,2181.525,2183.786,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,And my experience of meetings is that they really do.
+ES2002d.asr.593,2184.286,2185.866,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,And you can spend a lot of time talking about it.
+ES2002d.asr.594,2185.886,2192.288,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"The only thing is, though, when we had our meeting about the conceptual design, I thought maybe another 15 minutes would have been useful there."
+ES2002d.asr.595,2196.509,2216.884,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,yeah i think maybe if we like all been working in the one room and they just said you know like every hour or something everybody make sure you you know just have it have a short meeting and then just just to have like something written down just like you know a milestone if you like um rather than having meetings but
+ES2002d.asr.596,2218.402,2219.543,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,There you go.
+ES2002d.asr.597,2220.763,2223.725,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"So in closing, I haven't got my five minutes to go."
+ES2002d.asr.598,2223.745,2224.586,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"Oh, there it is."
+ES2002d.asr.599,2225.186,2225.866,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Five minutes to go.
+ES2002d.asr.600,2226.547,2227.968,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Wonderful.
+ES2002d.asr.601,2228.028,2229.168,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Are the courses in the budget?
+ES2002d.asr.602,2229.228,2229.809,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"Yes, they are."
+ES2002d.asr.603,2230.849,2232.09,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,And is the project evaluated?
+ES2002d.asr.604,2232.15,2232.691,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"Yes, it is."
+ES2002d.asr.605,2233.411,2234.211,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,So now you celebrate.
+ES2002d.asr.606,2234.272,2237.974,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,We have Ninja Homer.
+ES2002d.asr.607,2238.874,2240.815,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"Well, apparently now I write the final report."
+ES2002d.asr.608,2240.835,2241.876,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,What are you guys doing now?
+ES2002d.asr.609,2242.456,2243.137,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,I don't know.
+ES2002d.asr.610,2243.197,2243.697,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"Oh, wow."
+ES2002d.asr.611,2245.725,2246.466,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,That is lovely.
+ES2002d.asr.612,2246.486,2249.388,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,I said Ninja Homer.
+ES2002d.asr.613,2249.968,2250.629,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,What did you call it?
+ES2002d.asr.614,2251.069,2251.729,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Ninja Homer.
+ES2002d.asr.615,2252.73,2256.032,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"See, it looks like Homer Simpson."
+ES2002d.asr.616,2256.052,2259.255,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Is that just a logo or is it doing a thing?
+ES2002d.asr.617,2259.275,2260.696,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"Yeah, it's just a logo."
+ES2002d.asr.618,2260.836,2263.838,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Ninja Homer.
+ES2002d.asr.619,2265.9,2271.524,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,The red is supposed to represent whatever else you want to print on the side of it.
+ES2002d.asr.620,2271.564,2273.205,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,Fashion and technology or something.
+ES2002d.asr.621,2274.067,2275.028,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,You can wear Homer.
+ES2002d.asr.622,2275.128,2276.789,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,You can throw Homer when you're frustrated.
+ES2002d.asr.623,2276.889,2277.229,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Duh.
+ES2002d.asr.624,2279.811,2281.171,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,It's cool.
+ES2002d.asr.625,2281.532,2283.953,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,I'm slightly gutted that we couldn't get plastic and rubber.
+ES2002d.asr.626,2283.973,2284.914,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,I think that would have been nice.
+ES2002d.asr.627,2284.974,2285.194,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.asr.628,2286.375,2286.875,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"Oh, well."
+ES2002d.asr.629,2287.996,2290.177,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Maybe from our own real reaction should give us more money.
+ES2002d.asr.630,2290.417,2291.558,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"Oh, I did learn something new."
+ES2002d.asr.631,2291.658,2292.719,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Play-Doh is useful.
+ES2002d.asr.632,2293.939,2294.62,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"No, it is."
+ES2002d.asr.633,2294.68,2299.823,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"It is useful in conceptualizing, in being creative."
+ES2002d.asr.634,2300.283,2304.325,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"It's like you say, it's something you can put your hands on and feel and touch and get a sense for."
+ES2002d.asr.635,2304.365,2307.347,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Like we were playing with the Play-Doh and the ideas came with the Play-Doh.
+ES2002d.asr.636,2307.607,2307.987,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Did they?
+ES2002d.asr.637,2308.007,2309.248,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Rather than with everything else.
+ES2002d.asr.638,2309.268,2311.089,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,You might want to write that down.
+ES2002d.asr.639,2311.109,2312.67,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,I'm just filling with the Play-Doh.
+ES2002d.asr.640,2312.71,2313.93,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Play-Doh.
+ES2002d.asr.641,2314.831,2316.152,SPEAKER_00,ES2002d.S07,no_capture,,1,,76,I forgot how good the Play-Doh smells.
+ES2002d.asr.642,2316.972,2318.073,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"Yeah, it smells funny, doesn't it?"
+ES2002d.asr.643,2318.693,2321.514,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,"Some Play-Dohs are actually edible, aren't they?"
+ES2002d.asr.644,2321.554,2322.475,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"No, all Play-Dohs."
+ES2002d.asr.645,2322.535,2323.375,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,I think it has to be.
+ES2002d.asr.646,2323.455,2324.056,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,It's just wheat.
+ES2002d.asr.647,2324.116,2326.057,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,It's the stuff that your mom could make with preservatives.
+ES2002d.asr.648,2327.604,2330.22,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,So what are your summarizing words about Play-Doh?
+ES2002d.asr.649,2331.418,2332.979,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,It's helpful to the creative process.
+ES2002d.asr.650,2333.599,2342.844,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"It engages all your senses, not just your sight, but your sense of feel, your sense of touch, and it helps you to understand dimension as well."
+ES2002d.asr.651,2343.024,2353.209,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"I think that's very helpful because it starts to pop up, whereas on a piece of paper, on a computer, on a board, even with a 3D graphic thing, it still requires a lot of... Tangible."
+ES2002d.asr.652,2353.47,2353.69,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.asr.653,2354.37,2354.79,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Tangible.
+ES2002d.asr.654,2354.93,2355.571,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,That's a nice word.
+ES2002d.asr.655,2355.671,2357.091,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,It becomes tangible.
+ES2002d.asr.656,2358.572,2359.873,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,Tangible.
+ES2002d.asr.657,2362.989,2375.526,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,I don't know if there's anything else we need to discuss.
+ES2002d.asr.658,2377.068,2378.27,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"That's about it, really."
+ES2002d.asr.659,2381.626,2383.527,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"Just sit still, I guess, for a while."
+ES2002d.asr.660,2383.567,2386.648,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,Do we retreat to continue our...
+ES2002d.asr.661,2387.168,2388.929,SPEAKER_01,ES2002d.S07,no_capture,,1,,76,I think we could probably do it here.
+ES2002d.asr.662,2388.969,2390.63,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,"Well, I don't know."
+ES2002d.asr.663,2390.93,2395.172,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,I'm sure a little thing will pop up any minute now.
+ES2002d.asr.664,2395.892,2396.912,SPEAKER_02,ES2002d.S07,no_capture,,1,,76,Can we turn off the microphones?
+ES2002d.asr.665,2398.353,2399.053,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"Yeah, yeah."
+ES2002d.asr.666,2399.073,2400.514,SPEAKER_03,ES2002d.S07,no_capture,,1,,76,"If the meeting's over, then, yeah."
+ES2002d.asr.667,2401.434,2403.015,SPEAKER_02,ES2002d.S07,no_capture,,2,,76,And my microphone has no signal.
+ES2002d.asr.668,2419.022,2422.025,SPEAKER_01,ES2002d.S08,screenshot,email,1,,76,I think the time has to run out for us to get any more instructions.
+ES2002d.asr.669,2448.377,2449.059,SPEAKER_01,ES2002d.S08,screenshot,email,1,,76,That's really cool.
+ES2002d.asr.670,2449.079,2451.685,SPEAKER_01,ES2002d.S08,screenshot,email,1,,76,I can see my talk.
+ES2002d.asr.671,2451.705,2452.588,SPEAKER_01,ES2002d.S08,screenshot,email,1,,76,I can see my own voice.
+ES2002d.asr.672,2456.176,2456.678,SPEAKER_01,ES2002d.S08,screenshot,email,1,,76,You ready to watch?
