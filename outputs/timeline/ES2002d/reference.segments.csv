@@ -1,0 +1,775 @@
+segment_id,start,end,speaker,primary_screen,primary_type,app,n_screens,whiteboard_drawing,whiteboard_strokes_so_far,text
+ES2002d.sync.326,2.41,30.51,FEE005,ES2002d.S00,no_capture,,1,,0,"Okay we all all set? Right. Well this is the uh final detailed design meeting. Um we're gonna discuss the look and feel design, the user interface design, and we're gonna evaluate the product. And the end result of this meeting has to be a decision on the details of this remote control, like absolute final decision, um and then I'm gonna have to specify the final design in the final report."
+ES2002d.sync.327,31.0,68.34,FEE005,ES2002d.S00,no_capture,,1,,0,"So um just from from last time to recap, we said we were gonna have a snowman shaped remote control with no L_C_D_ display, no need for talk-back, it was hopefully gonna be kinetic power and battery uh with rubber buttons, maybe backlighting the buttons with some internal L_E_D_s to shine through the casing, um hopefully a jog-dial, and incorporating the slogan somewhere as well. Anything I've missed? Okay um so uh if you want to present your prototype go ahead."
+ES2002d.sync.3,59.26,59.39,MEE006,ES2002d.S00,no_capture,,1,,0,No.
+ES2002d.sync.1455,70.11,95.42,MEE007,ES2002d.S00,no_capture,,1,,0,"Uh-oh. This is it? Um, there are a few changes we've made. Um, well look at the expense sheet, and uh it turned to be quite a lot expensive to have open up and have lots of buttons and stuff inside, so instead we've um this is gonna be an L_C_D_ screen, um just a a very very basic one, very small um with access to the menu through the the scroll wheel and uh confirm"
+ES2002d.sync.5,71.75,73.91,MEE006,ES2002d.S00,no_capture,,1,,0,"Ninja Homer, made in Japan."
+ES2002d.sync.329,76.93,77.46,FEE005,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.sync.331,79.57,80.19,FEE005,ES2002d.S00,no_capture,,1,,0,Mm.
+ES2002d.sync.333,84.93,85.28,FEE005,ES2002d.S00,no_capture,,1,,0,Mm-hmm.
+ES2002d.sync.1457,96.64,101.71,MEE007,ES2002d.S00,no_capture,,1,,0,"um button. Uh, apart from that, it's just pretty much the same as we discussed last time."
+ES2002d.sync.845,98.46,98.75,MEE008,ES2002d.S00,no_capture,,1,,0,Mm 'kay.
+ES2002d.sync.7,101.92,111.34,MEE006,ES2002d.S00,no_capture,,1,,0,"And there isn't uh d it doesn't open up to the advanced functions? So the advanced functions are still hidden from you, but they're hidden in the sense that um they're not in use."
+ES2002d.sync.847,111.8,112.25,MEE008,ES2002d.S00,no_capture,,1,,0,Where are they?
+ES2002d.sync.9,112.76,116.39,MEE006,ES2002d.S00,no_capture,,1,,0,Um they're in the L_C_D_ panel and the jog-dial? Okay 'cause
+ES2002d.sync.849,114.85,116.18,MEE008,ES2002d.S00,no_capture,,1,,0,"Ah, right. Great."
+ES2002d.sync.335,116.08,118.13,FEE005,ES2002d.S00,no_capture,,1,,0,So w what kind of thing uh is gonna be
+ES2002d.sync.11,118.1,136.6,MEE006,ES2002d.S00,no_capture,,1,,0,"The L_C_D_ panel just displays um functionally what you're doing. If you're using an advanced function right, like um c brightness, contrast, whatever, it will just say You know it's like it only has four columns, it's a very simple L_C_D_ like, whereas many the minimum amount we need that the user will automatically know like this is brightness or this is contrast."
+ES2002d.sync.851,121.54,121.77,MEE008,ES2002d.S00,no_capture,,1,,0,Right.
+ES2002d.sync.853,125.94,126.23,MEE008,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.sync.855,131.4,131.67,MEE008,ES2002d.S00,no_capture,,1,,0,Right.
+ES2002d.sync.337,136.58,138.22,FEE005,ES2002d.S00,no_capture,,1,,0,Mm-hmm. Okay cool.
+ES2002d.sync.857,136.76,138.6,MEE008,ES2002d.S00,no_capture,,1,,0,"Right, 'kay."
+ES2002d.sync.13,137.92,146.65,MEE006,ES2002d.S00,no_capture,,1,,0,"It might even be one, a bit more complex L_C_D_ panel with pictures like maybe the sun or the, you know, the the symbols of the various functions."
+ES2002d.sync.859,140.72,141.11,MEE008,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.sync.861,145.77,148.12,MEE008,ES2002d.S00,no_capture,,1,,0,"Mm-hmm, and what is this here?"
+ES2002d.sync.339,146.11,147.82,FEE005,ES2002d.S00,no_capture,,1,,0,Oh right okay. Cool.
+ES2002d.sync.15,148.82,149.72,MEE006,ES2002d.S00,no_capture,,1,,0,That's a number pad.
+ES2002d.sync.863,149.7,152.42,MEE008,ES2002d.S00,no_capture,,1,,0,"Okay so the number pad is 'Kay, great."
+ES2002d.sync.341,151.6,153.45,FEE005,ES2002d.S00,no_capture,,1,,0,Where are we gonna have the slogan?
+ES2002d.sync.17,154.18,156.79,MEE006,ES2002d.S00,no_capture,,1,,0,Um they're al along this Yeah.
+ES2002d.sync.1461,154.79,156.65,MEE007,ES2002d.S00,no_capture,,1,,0,"You know, just like right inside there."
+ES2002d.sync.343,157.49,158.43,FEE005,ES2002d.S00,no_capture,,1,,0,Okay cool.
+ES2002d.sync.19,158.4,162.78,MEE006,ES2002d.S00,no_capture,,1,,0,"You have this space here, and then you have this thing on the side as well, or at the bottom."
+ES2002d.sync.347,164.1,164.75,FEE005,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.sync.21,164.2,169.25,MEE006,ES2002d.S00,no_capture,,1,,0,"'Cause slogans are usually quite small, right, they're not like huge so they're s"
+ES2002d.sync.865,166.39,166.53,MEE008,ES2002d.S00,no_capture,,1,,0,Mm.
+ES2002d.sync.867,168.79,168.97,MEE008,ES2002d.S00,no_capture,,1,,0,Yep.
+ES2002d.sync.23,170.71,176.85,MEE006,ES2002d.S00,no_capture,,1,,0,"Say a button's about say a button's about this size, right, so you would still have plenty of space for a slogan, say even for that."
+ES2002d.sync.349,170.93,171.71,FEE005,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.sync.869,171.02,171.74,MEE008,ES2002d.S00,no_capture,,1,,0,Looks good.
+ES2002d.sync.871,173.65,173.87,MEE008,ES2002d.S00,no_capture,,1,,0,Yep.
+ES2002d.sync.873,175.07,176.54,MEE008,ES2002d.S00,no_capture,,1,,0,Mm-hmm.
+ES2002d.sync.351,176.44,178.51,FEE005,ES2002d.S00,no_capture,,1,,0,"So if this isn't to scale, what kind of"
+ES2002d.sync.353,179.6,181.76,FEE005,ES2002d.S00,no_capture,,1,,0,dimensions are you thinking about here?
+ES2002d.sync.1463,182.85,190.84,MEE007,ES2002d.S00,no_capture,,1,,0,Well we want the other buttons to be big enough to push easily with a finger so we reckon maybe that'll be about the same size as the palm of your hand.
+ES2002d.sync.355,185.42,186.12,FEE005,ES2002d.S00,no_capture,,1,,0,Mm-hmm.
+ES2002d.sync.875,189.4,189.77,MEE008,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.sync.25,190.39,195.09,MEE006,ES2002d.S00,no_capture,,1,,0,"Yep so that would be about a centimetre for a button, so one two three"
+ES2002d.sync.27,197.42,201.96,MEE006,ES2002d.S00,no_capture,,1,,0,four centimetres. Plus maybe half o five
+ES2002d.sync.877,200.85,201.24,MEE008,ES2002d.S00,no_capture,,1,,0,Mm-hmm.
+ES2002d.sync.879,202.44,203.52,MEE008,ES2002d.S00,no_capture,,1,,0,About nine in total.
+ES2002d.sync.29,202.92,206.43,MEE006,ES2002d.S00,no_capture,,1,,0,"six seven eight, about yeah nine total."
+ES2002d.sync.357,203.12,204.89,FEE005,ES2002d.S00,no_capture,,1,,0,"Six, seven, eight, nine, ten."
+ES2002d.sync.358,205.42,215.01,FEE005,ES2002d.S00,no_capture,,1,,0,So we're talking about ten centimetres. That would be good. So ten centimetres in height. Okay um.
+ES2002d.sync.881,205.99,207.3,MEE008,ES2002d.S00,no_capture,,1,,0,That sounds good. Yeah.
+ES2002d.sync.883,208.76,208.89,MEE008,ES2002d.S00,no_capture,,1,,0,Yep.
+ES2002d.sync.31,209.73,210.43,MEE006,ES2002d.S00,no_capture,,1,,0,"Nine, ten."
+ES2002d.sync.33,211.12,211.71,MEE006,ES2002d.S00,no_capture,,1,,0,Yep.
+ES2002d.sync.885,215.19,222.09,MEE008,ES2002d.S00,no_capture,,1,,0,"That'd be good, in fact a pen is about ten centimetres usually, so that would be that sounds like a really good size, if you see it there."
+ES2002d.sync.360,220.61,221.12,FEE005,ES2002d.S00,no_capture,,1,,0,Yeah.
+ES2002d.sync.362,222.23,226.35,FEE005,ES2002d.S00,no_capture,,1,,0,That's great and it's very bright as well. So um okay.
+ES2002d.sync.887,224.24,224.45,MEE008,ES2002d.S00,no_capture,,1,,0,Mm.
+ES2002d.sync.889,225.98,234.3,MEE008,ES2002d.S00,no_capture,,1,,0,"Is it possible uh I'm just gonna bring up the idea of colours. Is these are these the colours that of production, or is this just what we had available?"
+ES2002d.sync.1465,232.43,233.24,MEE007,ES2002d.S00,no_capture,,1,,0,Well I'm
+ES2002d.sync.1467,234.44,240.07,MEE007,ES2002d.S00,no_capture,,1,,0,We're gonna have again the the sort of the foggy um yellow from last time that lit up when you pushed the button.
+ES2002d.sync.891,240.24,240.47,MEE008,ES2002d.S00,no_capture,,1,,0,Right.
+ES2002d.sync.1469,240.86,242.6,MEE007,ES2002d.S00,no_capture,,1,,0,Um
+ES2002d.sync.364,240.91,246.4,FEE005,ES2002d.S00,no_capture,,1,,0,Okay so just could you just list all the things that it does s so I can write them in the report.
+ES2002d.sync.1471,245.88,264.13,MEE007,ES2002d.S00,no_capture,,1,,0,"But um this button um, because it's red it's sort of very prominent, we're gonna use it as uh it can be the power button if you hold it for maybe two seconds it'll send a stand-by signal. Um apart from that it's gonna be used as a confirm button for the L_C_D_ screen and you use this as a jog-dial."
+ES2002d.sync.366,256.26,256.62,FEE005,ES2002d.S00,no_capture,,1,,0,Mm-hmm.
+ES2002d.sync.35,259.32,259.83,MEE006,ES2002d.S00,no_capture,,1,,0,Excuse me.
+ES2002d.sync.36,259.89,260.12,MEE006,ES2002d.S00,no_capture,,1,,0,Sure.
+ES2002d.sync.368,262.0,262.32,FEE005,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.sync.370,264.3,267.02,FEE005,ES2002d.S00,no_capture,,1,,0,"Okay so that's like an okay button, right."
+ES2002d.sync.893,267.49,267.75,MEE008,ES2002d.S00,no_capture,,1,,0,Mm-hmm.
+ES2002d.sync.38,268.09,270.92,MEE006,ES2002d.S00,no_capture,,1,,0,"Oh we've discussed how h high it is, but how wide is it?"
+ES2002d.sync.1473,268.67,269.26,MEE007,ES2002d.S00,no_capture,,1,,0,I don't know.
+ES2002d.sync.372,272.68,273.96,FEE005,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.sync.895,273.12,273.83,MEE008,ES2002d.S00,no_capture,,1,,0,How high is it?
+ES2002d.sync.40,274.02,276.91,MEE006,ES2002d.S00,no_capture,,1,,0,"No as in the height, but what about the width?"
+ES2002d.sync.897,275.28,275.54,MEE008,ES2002d.S00,no_capture,,1,,0,Yeah.
+ES2002d.sync.1477,277.25,278.72,MEE007,ES2002d.S00,no_capture,,1,,0,Didn't put five centimetres.
+ES2002d.sync.374,277.35,279.61,FEE005,ES2002d.S00,no_capture,,1,,0,Oh oh like depth of the actual thing.
+ES2002d.sync.42,279.14,282.33,MEE006,ES2002d.S00,no_capture,,1,,0,Do we need five? I don't think five is be about th three and a half.
+ES2002d.sync.1479,280.24,280.87,MEE007,ES2002d.S00,no_capture,,1,,0,Um.
+ES2002d.sync.899,283.11,283.45,MEE008,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.sync.1481,284.26,284.83,MEE007,ES2002d.S00,no_capture,,1,,0,Something by there.
+ES2002d.sync.376,284.28,291.49,FEE005,ES2002d.S00,no_capture,,1,,0,"Oh is this k to get an idea of scale from your from your thing there okay. So you can power on and off, what else can you do?"
+ES2002d.sync.44,285.93,287.92,MEE006,ES2002d.S00,no_capture,,1,,0,"Yeah, yeah."
+ES2002d.sync.901,286.77,287.17,MEE008,ES2002d.S00,no_capture,,1,,0,Sure.
+ES2002d.sync.903,290.57,291.09,MEE008,ES2002d.S00,no_capture,,1,,0,Three and a half.
+ES2002d.sync.1483,291.94,294.51,MEE007,ES2002d.S00,no_capture,,1,,0,Um you can skip straight to a channel using these buttons.
+ES2002d.sync.378,294.34,295.19,FEE005,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.sync.1485,300.99,307.61,MEE007,ES2002d.S00,no_capture,,1,,0,"Um, were gonna have the volume control here, but um because we've got the the L_C_D_ and the jog-dial we just thought we'd um use that as the volume."
+ES2002d.sync.380,308.08,309.76,FEE005,ES2002d.S00,no_capture,,1,,0,Okay jog-dial for volume.
+ES2002d.sync.382,312.01,313.57,FEE005,ES2002d.S00,no_capture,,1,,0,And what else do you do with the jog-dial?
+ES2002d.sync.905,312.12,312.69,MEE008,ES2002d.S00,no_capture,,1,,0,Mm-hmm.
+ES2002d.sync.1487,314.2,318.23,MEE007,ES2002d.S00,no_capture,,1,,0,"Um you can use it for um more advanced functions like contrast, colour and"
+ES2002d.sync.384,318.84,324.19,FEE005,ES2002d.S00,no_capture,,1,,0,"Contrast, brightness, yeah, and anything else?"
+ES2002d.sync.1489,320.89,321.85,MEE007,ES2002d.S00,no_capture,,1,,0,Um yeah.
+ES2002d.sync.1491,324.79,329.95,MEE007,ES2002d.S00,no_capture,,1,,0,"Um just whatever else we wanted to include as the advanced functions, um we didn't actually go through and specify the"
+ES2002d.sync.386,330.57,332.89,FEE005,ES2002d.S00,no_capture,,1,,0,Well of the designers what are they?
+ES2002d.sync.1493,332.96,334.97,MEE007,ES2002d.S00,no_capture,,1,,0,Uh what can a T_V_ do?
+ES2002d.sync.46,335.83,341.61,MEE006,ES2002d.S00,no_capture,,1,,0,"Okay things like um brightness, contrast, um maybe tuning the channels."
+ES2002d.sync.388,338.31,338.66,FEE005,ES2002d.S00,no_capture,,1,,0,Uh-huh.
+ES2002d.sync.390,342.18,344.4,FEE005,ES2002d.S00,no_capture,,1,,0,Okay channel tuning. That's a good one.
+ES2002d.sync.48,342.9,343.98,MEE006,ES2002d.S00,no_capture,,1,,0,Um.
+ES2002d.sync.50,345.08,349.36,MEE006,ES2002d.S00,no_capture,,1,,0,"What else? Um the various inputs. Are you having a V_C_R_, are you having you know which input do you have?"
+ES2002d.sync.907,347.41,348.29,MEE008,ES2002d.S00,no_capture,,1,,0,"Mm-hmm, mm-hmm."
+ES2002d.sync.392,349.43,351.43,FEE005,ES2002d.S00,no_capture,,1,,0,Okay auxiliary inputs.
+ES2002d.sync.909,350.26,352.13,MEE008,ES2002d.S00,no_capture,,1,,0,"Mm-hmm, probably colour or sharpness."
+ES2002d.sync.52,350.88,351.33,MEE006,ES2002d.S00,no_capture,,1,,0,Um.
+ES2002d.sync.54,353.06,359.87,MEE006,ES2002d.S00,no_capture,,1,,0,"Yep, colour, sharpness. Um a lot of these things will have to be um free and open for users to define them."
+ES2002d.sync.394,354.57,355.66,FEE005,ES2002d.S00,no_capture,,1,,0,Sharpness.
+ES2002d.sync.911,360.06,360.3,MEE008,ES2002d.S00,no_capture,,1,,0,Mm-hmm.
+ES2002d.sync.396,360.15,364.65,FEE005,ES2002d.S00,no_capture,,1,,0,Okay what about uh sound settings? Uh d can you change any of those at all?
+ES2002d.sync.913,364.63,365.02,MEE008,ES2002d.S00,no_capture,,1,,0,Audio.
+ES2002d.sync.56,365.19,370.05,MEE006,ES2002d.S00,no_capture,,1,,0,"Audio, we have like your basic y your base, your mid-range, your high range."
+ES2002d.sync.1495,366.83,367.56,MEE007,ES2002d.S00,no_capture,,1,,0,Um.
+ES2002d.sync.58,371.3,371.9,MEE006,ES2002d.S00,no_capture,,1,,0,Um.
+ES2002d.sync.1497,371.92,373.22,MEE007,ES2002d.S00,no_capture,,1,,0,the the balance hmm.
+ES2002d.sync.60,373.4,388.33,MEE006,ES2002d.S00,no_capture,,1,,0,"Yep, left-right balance, um maybe even pre-programmed sound modes, like um the user could determine like a series of sound modes, and then what could happen would be um when you click on that then it would go to that setting."
+ES2002d.sync.398,378.48,379.08,FEE005,ES2002d.S00,no_capture,,1,,0,Okay.
+ES2002d.sync.915,383.86,384.11,MEE008,ES2002d.S00,no_capture,,1,,0,Mm-hmm.
+ES2002d.sync.400,388.79,391.75,FEE005,ES2002d.S00,no_capture,,1,,0,"Okay, is there anything else at all it can do?"
+ES2002d.sync.917,388.95,389.27,MEE008,ES2002d.S00,no_capture,,1,,0,Mm 'kay.
+ES2002d.sync.62,389.74,389.96,MEE006,ES2002d.S00,no_capture,,1,,0,Yeah.
+ES2002d.sync.402,393.44,404.42,FEE005,ES2002d.S00,no_capture,,1,,0,"That 'cause that's that's fine. Just need to know so I can write it down. Okay um right I g I guess that's it, so we can now um"
+ES2002d.sync.404,405.74,408.04,FEE005,ES2002d.S00,no_capture,,1,,0,We can now have a little look at the
+ES2002d.sync.406,409.24,412.35,FEE005,ES2002d.S00,no_capture,,1,,0,"the Excel sheet and price listing, and see if we need to"
+ES2002d.sync.1499,413.42,413.82,MEE007,ES2002d.S00,no_capture,,1,,0,Mm-hmm.
+ES2002d.sync.408,413.89,427.91,FEE005,ES2002d.S00,no_capture,,1,,0,"um if we need to rethink anything at all. So um for this first part here power-wise, have we got battery? Do we have kinetic as well? No. Okay, just battery."
+ES2002d.sync.64,421.58,422.14,MEE006,ES2002d.S00,no_capture,,1,,0,The battery.
+ES2002d.sync.66,424.42,424.78,MEE006,ES2002d.S00,no_capture,,1,,0,No.
+ES2002d.sync.68,426.39,426.87,MEE006,ES2002d.S00,no_capture,,1,,0,Um.
+ES2002d.sync.70,430.48,431.37,MEE006,ES2002d.S00,no_capture,,1,,0,We need an
+ES2002d.sync.410,431.02,436.74,FEE005,ES2002d.S00,no_capture,,1,,0,And that's because of cost restraints is it? Okay um what about the electronics here? Advanced chip.
+ES2002d.sync.72,432.42,432.75,MEE006,ES2002d.S00,no_capture,,1,,0,Yep.
+ES2002d.sync.1501,432.69,433.07,MEE007,ES2002d.S00,no_capture,,1,,0,Yeah.
+ES2002d.sync.74,433.96,440.48,MEE006,ES2002d.S00,no_capture,,1,,0,"Yeah advanced chip. We need an advanced chip I think, yep. Let me just confirm that. Yes I think so."
+ES2002d.sync.76,446.55,446.86,MEE006,ES2002d.S00,no_capture,,1,,0,Yep.
+ES2002d.sync.412,449.08,452.31,FEE005,ES2002d.S00,no_capture,,2,,0,"Okay um the case, what does it mean by single and double, do you know?"
+ES2002d.sync.1503,452.96,456.68,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,Um I think single would just be sort of one sort of oval whereas double is this sort of thing.
+ES2002d.sync.78,456.85,457.2,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah.
+ES2002d.sync.414,456.85,459.05,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,So we want double-curved? Okay.
+ES2002d.sync.80,458.07,458.32,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Yep.
+ES2002d.sync.416,460.87,463.41,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Um.
+ES2002d.sync.82,461.72,462.32,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Plastic.
+ES2002d.sync.418,464.6,467.65,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Is there any rubber at all in the buttons or any
+ES2002d.sync.84,466.19,467.65,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,I think we're gonna have to skip the rubber.
+ES2002d.sync.419,467.78,475.2,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,"Okay, um and we wanted special colours didn't we? So I'll have to put that Oh no wait we ho how many colours have we got there?"
+ES2002d.sync.86,468.84,469.78,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Um.
+ES2002d.sync.88,471.53,471.75,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Yep.
+ES2002d.sync.90,475.97,479.28,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,"For the case itself, one colour. It's one special colour."
+ES2002d.sync.421,479.25,480.32,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,"Just one colour, okay."
+ES2002d.sync.92,480.56,483.12,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,"'Cause the case unit itself, the rest of our components go on top of it."
+ES2002d.sync.423,482.4,486.96,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,"Okay so interface-wise, is it this third option we have, the two of them there?"
+ES2002d.sync.919,482.76,483.03,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Mm.
+ES2002d.sync.94,485.65,486.08,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Yes.
+ES2002d.sync.96,487.22,489.59,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,One and the L_C_ display.
+ES2002d.sync.425,490.15,496.28,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,"Okay and then buttons, we have what, two colours?"
+ES2002d.sync.98,493.68,494.3,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,How many
+ES2002d.sync.1505,494.84,498.38,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,Um we have um got some push buttons as well.
+ES2002d.sync.921,497.15,497.87,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Or even clear.
+ES2002d.sync.100,498.69,499.9,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,We've got push buttons as well.
+ES2002d.sync.427,503.04,506.51,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Like uh oh wait so push button and integrated scroll wheel push okay.
+ES2002d.sync.1507,503.47,503.67,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,'Kay.
+ES2002d.sync.1509,506.6,509.18,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,So I reckon we've got one button for this thing 'cause it's just one big sheet of rubber.
+ES2002d.sync.429,509.59,509.93,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Uh-huh.
+ES2002d.sync.1511,510.63,512.43,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,I'm not sure if that counts but
+ES2002d.sync.431,512.87,513.26,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay.
+ES2002d.sync.102,513.03,516.02,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay let's just be safe and put like say four buttons for that one.
+ES2002d.sync.433,516.74,517.32,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay.
+ES2002d.sync.104,517.76,522.75,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,"Okay um and maybe a special colour for the buttons, so maybe four again."
+ES2002d.sync.435,523.59,528.69,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Four. So w why are we arriving at the number four? Where does the number four come from?
+ES2002d.sync.1513,523.66,525.53,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,You can see we're we're all very far beyond the
+ES2002d.sync.106,528.82,532.14,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,'Cause that's one button by its the complexity of twelve buttons.
+ES2002d.sync.437,532.53,535.21,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,"Okay right, so we're writing down four."
+ES2002d.sync.108,534.09,536.65,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,So we're just estimating that yeah it would be less.
+ES2002d.sync.439,536.76,537.22,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay.
+ES2002d.sync.441,539.58,555.06,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,How about these? Are we wanting them in no they're just is everything gonna be plastic? Okay. So we're w w quite far over. Now we're gonna something's gonna have to go. Um we're at sixteen point eight and
+ES2002d.sync.110,541.33,541.77,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,No.
+ES2002d.sync.112,543.48,544.59,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Yep. Yep.
+ES2002d.sync.923,554.17,558.84,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Uh how mm-hmm how are we going to achieve this high-end product if
+ES2002d.sync.443,560.01,573.77,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,"Well we h something has to go to the tune of two point t three Euro, so let me see, what are we I mean oh yes sorry, four point three. My maths is all out."
+ES2002d.sync.925,561.03,562.89,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,We only have very sparse
+ES2002d.sync.927,568.96,570.64,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Two point three? Four point three no?
+ES2002d.sync.1517,573.89,577.36,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,"Well we could take out ones by making it single curved, just fill in those bits."
+ES2002d.sync.445,578.66,579.24,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah.
+ES2002d.sync.929,579.33,580.05,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,And then where is the
+ES2002d.sync.116,579.67,589.43,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,"How much would that save us? That will only save you one. The other thing could be that um you could take away the L_C_D_ panel and the advanced chip together, um because when you"
+ES2002d.sync.447,580.6,583.02,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,How much would that save us? One.
+ES2002d.sync.1519,581.75,582.63,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,That is one.
+ES2002d.sync.118,590.86,605.36,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,"do something on the T_V_, the T_V_ responds and reacts as well, so the user could be looking at the T_V_ and pushing his thing so we may not need to so when we scroll we need just some way to get the T_V_ to respond, which I think is a technically doable thing so"
+ES2002d.sync.931,591.97,592.29,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Mm-hmm.
+ES2002d.sync.1521,597.14,598.11,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,"That's fair enough, yeah."
+ES2002d.sync.933,599.15,599.43,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Mm-hmm.
+ES2002d.sync.935,601.34,601.67,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Mm-hmm.
+ES2002d.sync.449,602.97,603.74,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay so
+ES2002d.sync.937,603.13,603.4,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Mm-hmm.
+ES2002d.sync.939,605.22,605.5,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Mm-hmm.
+ES2002d.sync.451,605.56,610.56,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,So w what's our reviewed suggestion? Um take away the L_C_ display?
+ES2002d.sync.122,610.5,610.69,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Yep.
+ES2002d.sync.124,612.69,614.31,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,And the advanced chip goes away as well.
+ES2002d.sync.941,612.81,613.06,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Mm-hmm.
+ES2002d.sync.453,614.74,617.93,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,To be replaced with a regular chip.
+ES2002d.sync.126,616.6,617.1,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Regular chip.
+ES2002d.sync.128,618.46,618.75,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Yep.
+ES2002d.sync.943,621.84,622.14,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Mm-hmm.
+ES2002d.sync.455,621.85,622.38,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay.
+ES2002d.sync.130,622.12,624.08,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,So what that means is that um
+ES2002d.sync.457,623.66,631.48,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,And so we've got point three to get rid of. Um and we ha where are the four the four push buttons are where exactly now?
+ES2002d.sync.132,631.76,634.74,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,The twelve buttons that you see there.
+ES2002d.sync.459,633.87,634.73,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Twelve buttons.
+ES2002d.sync.1523,635.3,638.92,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,That's um one piece of rubber but it's gonna have twelve button things underneath so
+ES2002d.sync.461,637.6,638.28,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah.
+ES2002d.sync.134,638.2,641.4,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Functionally you're gonna have to intercept So four is a good estimate for
+ES2002d.sync.463,641.84,642.35,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Do you think?
+ES2002d.sync.136,642.98,648.93,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,"Yeah, so you can't actually cut It's like three times the number of buttons, four, eight, twelve."
+ES2002d.sync.465,647.71,654.39,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,"Like is is that one big button or is it twelve buttons, how can it be something in between?"
+ES2002d.sync.138,653.07,663.49,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,"It It needs to be more than one big button because if you open up your phone, underneath there's actually one button underneath, it's just that the panel itself is a single panel."
+ES2002d.sync.945,658.82,659.13,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Mm-hmm.
+ES2002d.sync.467,659.54,660.12,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Mm.
+ES2002d.sync.947,663.67,664.03,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Mm-hmm.
+ES2002d.sync.469,663.86,666.81,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay well we have point three to get rid of somewhere.
+ES2002d.sync.140,668.08,674.57,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,"We just report that it has to be over budget, or the colours, you could take away s colours for th for the buttons."
+ES2002d.sync.471,668.19,668.78,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Mm.
+ES2002d.sync.473,672.26,673.13,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,No can do.
+ES2002d.sync.951,674.83,676.63,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah we could just go with um
+ES2002d.sync.1525,675.73,676.3,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah w
+ES2002d.sync.142,676.45,677.76,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Normal coloured buttons.
+ES2002d.sync.475,679.46,681.76,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Well do you want colour differentiation here?
+ES2002d.sync.144,682.2,686.05,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,No that's not the button we're talking about. That's the buttons only refer to the pad so
+ES2002d.sync.1527,682.24,682.85,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,Um
+ES2002d.sync.477,683.24,684.14,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Oh yeah sorry yeah then.
+ES2002d.sync.479,686.65,687.77,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Right so
+ES2002d.sync.146,688.13,689.79,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Should we take that off uh?
+ES2002d.sync.481,690.06,690.74,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Ah.
+ES2002d.sync.148,692.39,700.16,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,"Hey it's back to the original. Um so then these just become normal coloured buttons, so that might be some some way of cutting the cost."
+ES2002d.sync.483,692.44,692.85,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,That's it.
+ES2002d.sync.953,693.61,693.78,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Hmm.
+ES2002d.sync.955,697.36,697.6,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Mm-hmm.
+ES2002d.sync.957,700.48,700.75,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Mm.
+ES2002d.sync.485,701.56,716.27,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,"Okay, ach that's a shame. Um right, so take away that completely? Ah. And now we're under budget. So we do have point five Euro to play with if we wanted. Um"
+ES2002d.sync.1531,716.1,716.59,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,So I reckon
+ES2002d.sync.961,716.26,719.38,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,"How about with embossing the logo, isn't that going to cost us some money?"
+ES2002d.sync.487,719.99,721.44,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Doesn't say so.
+ES2002d.sync.963,721.06,721.38,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah.
+ES2002d.sync.964,721.66,722.38,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,That's a freebie.
+ES2002d.sync.1533,721.67,724.14,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,Reckon that probably counts as a special form for the buttons.
+ES2002d.sync.150,724.36,724.62,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah.
+ES2002d.sync.489,724.66,725.83,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah that's a good idea.
+ES2002d.sync.491,727.43,728.12,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Just one?
+ES2002d.sync.493,730.58,733.12,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Does that mean that one button has a special form or
+ES2002d.sync.1535,734.0,737.8,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,I think there's just one button so handy.
+ES2002d.sync.495,735.52,750.51,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,"Yeah okay. Well well there we go. So I'm just gonna have to redraw this now. So we're not gonna have the L_C_D_ anymore, and we'll just gonna have an on t on the T_V_ it'll show you what you're doing, which I think is fair enough, and so this is gonna be one big thing here."
+ES2002d.sync.497,753.01,754.67,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Um.
+ES2002d.sync.966,755.56,761.43,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Was the goal in your in your prototype design that it be as low profile as possible?
+ES2002d.sync.154,762.26,763.45,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,What do you mean by profile?
+ES2002d.sync.1537,762.65,763.2,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah.
+ES2002d.sync.968,763.62,765.14,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Sort of flat as possible.
+ES2002d.sync.156,765.62,765.87,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,No.
+ES2002d.sync.1539,766.17,772.07,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,You see I envision it as being um quite deep sort of deep enough to be comfy to hold in your hands rather than being wide and flat.
+ES2002d.sync.970,768.84,769.1,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah.
+ES2002d.sync.972,770.55,773.49,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,"Yeah that's what I was thinking, to Sure, okay."
+ES2002d.sync.158,772.42,776.42,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,We didn't have enough Play-Doh to make it three D_.
+ES2002d.sync.973,774.2,777.05,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,"Yeah alright yeah fair enough. Okay, just thought I'd ask."
+ES2002d.sync.160,777.91,783.5,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,"So there's one more dimension to the thing which we need to to add, and you might want to add in the report, length, width, and height."
+ES2002d.sync.975,779.7,779.95,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Mm-hmm.
+ES2002d.sync.499,784.01,791.85,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,"Right okay. So just to well to be thorough then, width-wise we're looking at about what three centimetres or something?"
+ES2002d.sync.162,785.24,785.44,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah.
+ES2002d.sync.164,792.36,792.62,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah.
+ES2002d.sync.501,793.04,796.64,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay and then so height-wise
+ES2002d.sync.977,794.83,795.36,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Hmm.
+ES2002d.sync.503,801.25,806.87,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,"How how tall do you envisage it being? About that big? About two centimetres, okay."
+ES2002d.sync.1543,804.05,805.0,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,"Yeah it works, yeah."
+ES2002d.sync.166,804.4,804.57,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Two.
+ES2002d.sync.979,807.14,810.03,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Two's not very high at all though. Maybe a bit higher?
+ES2002d.sync.168,809.38,810.86,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,This is about this is about two.
+ES2002d.sync.170,812.92,814.39,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,"Slightly more than two, so"
+ES2002d.sync.1545,813.63,815.4,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,"See, about that thick."
+ES2002d.sync.981,813.93,814.27,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah.
+ES2002d.sync.505,815.37,824.11,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,"Okay. Ach, that is Yeah. Okay we'll s we'll say two point five. Okay um so we have it within cost anyway."
+ES2002d.sync.983,815.59,817.92,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Maybe closer to three even or two and a half.
+ES2002d.sync.172,816.92,817.4,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay.
+ES2002d.sync.507,825.65,828.83,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Um so yeah project evaluation is this point.
+ES2002d.sync.509,830.21,830.73,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Um.
+ES2002d.sync.985,831.55,831.81,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Mm-hmm.
+ES2002d.sync.511,832.83,834.78,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Right uh.
+ES2002d.sync.513,836.72,845.16,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay so can we close that? This is what it's the final spec that it's gonna be. Someone is gonna have to yeah that's fine that's fine.
+ES2002d.sync.987,841.48,841.76,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Mm-hmm.
+ES2002d.sync.989,845.12,867.02,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,"Um it's probably just I dunno if it's worth getting into, but um just in in that we want this to be stylish, should we think a little bit more out of the box in terms of a button grid, because I've seen there's lots of devices out there that that instead of taking your standard nine nine square grid, and they have it sort of stylized or in different concept that that"
+ES2002d.sync.174,866.32,882.28,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,"I think that's something that's very hard to catch, so you you restrict the number of people who wanna try something. The the look and the colour is something which is cool, but I think that there's also that factor of if it's too unfamiliar then um because when you put it on the shelf"
+ES2002d.sync.991,868.95,869.4,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah.
+ES2002d.sync.993,872.38,873.13,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,"Sure, okay."
+ES2002d.sync.995,875.4,876.13,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,"Yeah, alright."
+ES2002d.sync.997,878.95,880.14,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,"Okay, sure."
+ES2002d.sync.999,881.32,883.29,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,What about button shape? Square buttons?
+ES2002d.sync.176,883.33,893.52,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,"Yeah button shape might be a good idea to change, rather than rather than positioning, 'cause I think positioning is we're kinda engrained into the the telephone kind of"
+ES2002d.sync.1001,885.65,885.99,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay.
+ES2002d.sync.1003,888.03,888.34,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah.
+ES2002d.sync.1005,889.91,890.31,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Sure.
+ES2002d.sync.1547,892.25,892.59,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah.
+ES2002d.sync.1007,893.23,893.51,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah.
+ES2002d.sync.515,894.68,895.22,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay.
+ES2002d.sync.178,895.12,895.66,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,pad.
+ES2002d.sync.517,896.33,897.8,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Right um.
+ES2002d.sync.519,899.3,907.36,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,"So at this point we uh, let me see, discuss uh how satisfied we all are with um"
+ES2002d.sync.521,908.93,921.94,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,"with these four points, with the room for creativity in the project, and leadership and teamwork, and the stuff we had around us I guess. Um, let me see uh"
+ES2002d.sync.1009,917.01,917.26,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Mm 'kay.
+ES2002d.sync.1011,923.41,924.81,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Do you want me to d um
+ES2002d.sync.1013,927.83,931.04,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Do you want me to do my um design evaluation last?
+ES2002d.sync.180,932.13,934.47,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,Maybe we should do the design evaluation first.
+ES2002d.sync.523,932.13,935.28,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah I wasn't really sure what that was
+ES2002d.sync.1015,932.5,932.69,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Or
+ES2002d.sync.524,935.5,942.65,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,"Yeah, yeah go for that first. I wasn't entirely sure what uh who was supposed to be doing that, but y you go for it."
+ES2002d.sync.1017,935.91,936.59,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Evaluation.
+ES2002d.sync.1019,939.93,940.49,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay.
+ES2002d.sync.1021,941.3,941.64,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,Sure.
+ES2002d.sync.1023,942.91,953.8,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,"Um, alright so the way this works, I'm gonna need to plug into PowerPoint, I'll try and do it as quick as possible. Um, this is um I'll just go over your head if that's okay."
+ES2002d.sync.528,946.32,946.76,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay.
+ES2002d.sync.530,948.49,949.04,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Okay.
+ES2002d.sync.532,953.61,953.81,FEE005,ES2002d.S01,screenshot,spreadsheet,1,,0,Yeah.
+ES2002d.sync.182,954.85,956.58,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,"I don't think you need the power, so"
+ES2002d.sync.1027,956.75,957.21,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,What's that?
+ES2002d.sync.184,957.89,958.78,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,"No, that's okay that's okay."
+ES2002d.sync.1029,958.95,959.77,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,I don't need the PowerPoint?
+ES2002d.sync.186,960.1,964.93,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,"No, the power cord itself. Yeah, so then you have a bit more freedom to"
+ES2002d.sync.1031,961.8,964.01,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,"Oh course, yeah that's true. Let me get that."
+ES2002d.sync.1033,964.9,965.72,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,A bit more.
+ES2002d.sync.1035,970.37,978.18,MEE008,ES2002d.S01,screenshot,spreadsheet,1,,0,"Okay, so what this is is a set-up for us to um uh use a kind of a like a"
+ES2002d.sync.188,970.96,972.29,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,You you still have your blue fingers.
+ES2002d.sync.1551,974.77,975.26,MEE007,ES2002d.S01,screenshot,spreadsheet,1,,0,Is it?
+ES2002d.sync.190,976.06,977.7,MEE006,ES2002d.S01,screenshot,spreadsheet,1,,0,You killed a monster.
+ES2002d.sync.1037,979.64,1002.95,MEE008,ES2002d.S02,no_capture,,2,,0,"The idea is that I've set up I've reviewed all of the um the points of discussion from the beginning, and used that as a criteria of evaluation for the um uh for the current design uh th or the plan, and uh so we can review that. Uh I think it's gonna end up being sort of elementary because we're sort we're in n we're not gonna probably use it to change anything but"
+ES2002d.sync.1039,1005.48,1006.72,MEE008,ES2002d.S02,no_capture,,1,,0,"Doesn't seem like it's going, does it?"
+ES2002d.sync.536,1007.53,1008.5,FEE005,ES2002d.S02,no_capture,,1,,0,Oh there it is.
+ES2002d.sync.1041,1007.89,1015.79,MEE008,ES2002d.S03,screenshot,presentation_editor,2,,0,"Yeah, okay great. Uh and I'm gonna write up our results on the board, so this'll be a way for us to go through and decide if we're um sort of review where we stand with it."
+ES2002d.sync.1043,1017.49,1020.33,MEE008,ES2002d.S03,screenshot,presentation_editor,1,,0,"Okay, so um"
+ES2002d.sync.1045,1021.99,1044.11,MEE008,ES2002d.S03,screenshot,presentation_editor,2,,0,"So to sort of b bring together two things, sort of design goals and also the market research that we had, uh when we rate this, one is v high in in succeeding or fitting to our original aim and seven is low, okay. So these i these i th are the and um we've been asked to uh to collectively rate this, so what we can do is try and just y work on a consensus system so"
+ES2002d.sync.538,1034.12,1034.98,FEE005,ES2002d.S03,screenshot,presentation_editor,1,,0,Mm 'kay.
+ES2002d.sync.1047,1045.42,1051.93,MEE008,ES2002d.S04,slide,,1,yes,0,"we just come to an agreement. Okay? So the first one uh, stylish look and feel."
+ES2002d.sync.540,1046.7,1047.16,FEE005,ES2002d.S04,slide,,1,,0,Okay.
+ES2002d.sync.192,1052.71,1053.72,MEE006,ES2002d.S04,slide,,2,,2,I rate that pretty highly.
+ES2002d.sync.542,1053.81,1061.17,FEE005,ES2002d.S05,slide,,1,,2,"Well yeah, I mean compared to most remote controls you see that's pretty good. I dunno like a six or something. What does anybody else think?"
+ES2002d.sync.1555,1053.91,1054.43,MEE007,ES2002d.S05,slide,,1,,2,Yeah.
+ES2002d.sync.1049,1055.15,1055.4,MEE008,ES2002d.S05,slide,,1,,2,Yeah.
+ES2002d.sync.1051,1057.73,1057.96,MEE008,ES2002d.S05,slide,,1,,2,Yeah.
+ES2002d.sync.1053,1059.88,1067.44,MEE008,ES2002d.S05,slide,,1,,2,"Yeah um me uh my only reservation with it was that we basically went with yellow because it's the company's colour, and I don't know if yellow's gonna really be a hit."
+ES2002d.sync.544,1065.47,1066.0,FEE005,ES2002d.S05,slide,,1,,2,Mm.
+ES2002d.sync.546,1068.53,1069.45,FEE005,ES2002d.S05,slide,,1,,2,Mm.
+ES2002d.sync.1055,1068.72,1070.26,MEE008,ES2002d.S05,slide,,1,,2,But
+ES2002d.sync.548,1070.71,1071.29,FEE005,ES2002d.S05,slide,,1,,2,Okay.
+ES2002d.sync.1557,1071.49,1073.08,MEE007,ES2002d.S05,slide,,1,,2,I'm seeing five then.
+ES2002d.sync.1057,1073.14,1073.85,MEE008,ES2002d.S05,slide,,1,,2,What do you guys think?
+ES2002d.sync.550,1074.03,1077.08,FEE005,ES2002d.S05,slide,,1,,2,I would say five or six. David?
+ES2002d.sync.1059,1075.75,1076.07,MEE008,ES2002d.S05,slide,,1,,2,Okay.
+ES2002d.sync.194,1077.06,1078.09,MEE006,ES2002d.S05,slide,,1,,2,Yep I'm fine with that.
+ES2002d.sync.1061,1078.11,1079.22,MEE008,ES2002d.S05,slide,,1,,2,Okay let's go with five then.
+ES2002d.sync.552,1079.86,1080.41,FEE005,ES2002d.S05,slide,,1,yes,3,Okay.
+ES2002d.sync.1063,1080.5,1082.44,MEE008,ES2002d.S05,slide,,1,yes,3,Fi oh uh just actually the opposite.
+ES2002d.sync.196,1081.56,1083.06,MEE006,ES2002d.S05,slide,,1,yes,3,"It's one to seven, right?"
+ES2002d.sync.1065,1083.14,1086.49,MEE008,ES2002d.S05,slide,,1,yes,3,"The So it meant three, okay."
+ES2002d.sync.554,1083.4,1086.13,FEE005,ES2002d.S05,slide,,1,yes,3,"Oh yes sorry then, then I would say two or three."
+ES2002d.sync.198,1088.36,1090.15,MEE006,ES2002d.S05,slide,,1,yes,3,"Wait, what's the scale, one to seven, right?"
+ES2002d.sync.1559,1089.81,1090.68,MEE007,ES2002d.S05,slide,,1,yes,3,One's high-ish isn't it?
+ES2002d.sync.556,1090.05,1090.31,FEE005,ES2002d.S05,slide,,1,yes,3,Yeah.
+ES2002d.sync.1067,1090.29,1091.82,MEE008,ES2002d.S05,slide,,1,yes,3,"Yeah, one is high."
+ES2002d.sync.1561,1092.03,1094.93,MEE007,ES2002d.S05,slide,,1,yes,7,"Ah, okay so yeah, two or three."
+ES2002d.sync.1069,1095.01,1095.94,MEE008,ES2002d.S05,slide,,1,yes,10,'Kay
+ES2002d.sync.200,1095.65,1096.69,MEE006,ES2002d.S05,slide,,1,yes,10,"Okay, it's upside-down."
+ES2002d.sync.1070,1096.14,1102.17,MEE008,ES2002d.S05,slide,,1,yes,10,"Let's go with two point five then. Okay, um control high tech innovation."
+ES2002d.sync.560,1103.1,1104.9,FEE005,ES2002d.S05,slide,,1,,16,Well it has the wee jog-dial but
+ES2002d.sync.1072,1103.37,1104.79,MEE008,ES2002d.S05,slide,,1,,16,We had to remove
+ES2002d.sync.1073,1105.16,1109.85,MEE008,ES2002d.S05,slide,,1,,16,"Yeah, so we've had to remove a few of our features we wanted, but jog-dial"
+ES2002d.sync.562,1108.07,1108.62,FEE005,ES2002d.S05,slide,,1,,16,Mm.
+ES2002d.sync.1075,1111.01,1111.84,MEE008,ES2002d.S05,slide,,1,,16,'s good.
+ES2002d.sync.564,1111.03,1113.87,FEE005,ES2002d.S05,slide,,1,,16,"I'd go with three or four, maybe three."
+ES2002d.sync.204,1111.14,1111.76,MEE006,ES2002d.S05,slide,,1,,16,Say it's more
+ES2002d.sync.1565,1112.05,1113.01,MEE007,ES2002d.S05,slide,,1,,16,Eight three.
+ES2002d.sync.206,1112.86,1118.05,MEE006,ES2002d.S05,slide,,1,yes,16,"medium, but going towards a little bit higher than medium kind of thing. Yep."
+ES2002d.sync.1077,1116.23,1117.44,MEE008,ES2002d.S05,slide,,1,yes,17,"Okay, three?"
+ES2002d.sync.566,1116.9,1118.11,FEE005,ES2002d.S05,slide,,1,yes,17,"Yeah about three, okay."
+ES2002d.sync.1079,1118.63,1119.9,MEE008,ES2002d.S05,slide,,1,yes,17,"Okay, um"
+ES2002d.sync.1081,1122.31,1127.19,MEE008,ES2002d.S05,slide,,1,,19,"Style reflects a fruit inspired colour, design. I shouldn't have said colour, but just"
+ES2002d.sync.210,1126.03,1126.46,MEE006,ES2002d.S05,slide,,1,,19,Lemon.
+ES2002d.sync.568,1127.49,1128.19,FEE005,ES2002d.S05,slide,,1,,19,Well that's kind of
+ES2002d.sync.212,1127.75,1134.77,MEE006,ES2002d.S05,slide,,1,,19,"Okay, the blue the blue colours and don't re don't actually represent the colour, except for the b the the red button, they because for want of a"
+ES2002d.sync.1567,1128.52,1129.11,MEE007,ES2002d.S05,slide,,1,,19,Yeah.
+ES2002d.sync.1083,1128.73,1129.12,MEE008,ES2002d.S05,slide,,1,,19,Sorta.
+ES2002d.sync.1085,1131.62,1131.85,MEE008,ES2002d.S05,slide,,1,,19,Yeah.
+ES2002d.sync.1087,1133.57,1133.87,MEE008,ES2002d.S05,slide,,1,,19,Okay.
+ES2002d.sync.570,1135.13,1138.25,FEE005,ES2002d.S05,slide,,1,,19,"But the yellow, I mean it could be a lemon yellow colour, couldn't it?"
+ES2002d.sync.1089,1135.21,1137.51,MEE008,ES2002d.S05,slide,,1,,19,"Right. Yeah, could be. Yeah."
+ES2002d.sync.214,1137.41,1141.94,MEE006,ES2002d.S05,slide,,1,,19,"Yeah, the the yellow is more representative of the colour, but the button itself, the blue can be anything else."
+ES2002d.sync.1091,1139.89,1140.24,MEE008,ES2002d.S05,slide,,1,,19,Okay.
+ES2002d.sync.572,1140.24,1140.57,FEE005,ES2002d.S05,slide,,1,,19,Yeah.
+ES2002d.sync.1093,1142.07,1143.53,MEE008,ES2002d.S05,slide,,1,yes,19,Okay so we'll go two.
+ES2002d.sync.574,1144.93,1145.39,FEE005,ES2002d.S05,slide,,1,yes,20,Mm-hmm.
+ES2002d.sync.1095,1145.46,1145.6,MEE008,ES2002d.S05,slide,,1,yes,20,Yeah?
+ES2002d.sync.1097,1146.8,1151.5,MEE008,ES2002d.S05,slide,,1,yes,23,"Okay, and um design is simple to use, simple in features."
+ES2002d.sync.576,1151.95,1155.61,FEE005,ES2002d.S05,slide,,1,yes,23,"Well yeah, I mean it's really basic looking isn't it? I mean I'd give that nearly a one."
+ES2002d.sync.1099,1153.44,1157.69,MEE008,ES2002d.S05,slide,,1,yes,23,"F f yeah f fairly basic, you guys think?"
+ES2002d.sync.1571,1157.86,1158.73,MEE007,ES2002d.S05,slide,,1,yes,23,Yeah one.
+ES2002d.sync.216,1158.52,1159.69,MEE006,ES2002d.S05,slide,,1,yes,23,"Yep, that's fine."
+ES2002d.sync.1101,1158.84,1160.83,MEE008,ES2002d.S05,slide,,1,yes,23,"Yeah, one? Okay."
+ES2002d.sync.1103,1161.86,1172.45,MEE008,ES2002d.S05,slide,,1,yes,27,"Um, soft and spongy, have we achieved that? We've used mostly plastic in the end so it's going to be quite a bit of a compromise for price. Five?"
+ES2002d.sync.1573,1169.41,1170.74,MEE007,ES2002d.S05,slide,,1,yes,27,Yeah I think it's about five.
+ES2002d.sync.578,1174.07,1176.62,FEE005,ES2002d.S05,slide,,1,yes,28,Five? That's really low. Well
+ES2002d.sync.1575,1175.22,1178.33,MEE007,ES2002d.S05,slide,,1,yes,29,Yeah well we have to use uh plastic so it's probably gonna be
+ES2002d.sync.580,1177.65,1179.52,FEE005,ES2002d.S05,slide,,1,,30,Yeah I suppose mm 'kay.
+ES2002d.sync.1105,1177.91,1178.4,MEE008,ES2002d.S05,slide,,1,,30,That's
+ES2002d.sync.1107,1180.05,1180.65,MEE008,ES2002d.S05,slide,,1,,30,Um
+ES2002d.sync.218,1181.6,1182.73,MEE006,ES2002d.S05,slide,,1,,30,"Yeah, company logo."
+ES2002d.sync.1109,1182.02,1185.85,MEE008,ES2002d.S05,slide,,1,,30,could we have used an entirely rubber frame to it? Was that an option?
+ES2002d.sync.1577,1186.45,1191.17,MEE007,ES2002d.S05,slide,,1,,30,"I think I'd probably increase the cost. We've only got like what, ten cents left so"
+ES2002d.sync.220,1186.78,1190.0,MEE006,ES2002d.S05,slide,,1,,30,"I think it'll be cost prohibitive, yeah."
+ES2002d.sync.1111,1187.9,1189.1,MEE008,ES2002d.S05,slide,,1,,30,It would cost more than plastic.
+ES2002d.sync.1113,1190.15,1192.28,MEE008,ES2002d.S05,slide,,1,,30,"Okay, logo, we've got it in there, haven't we?"
+ES2002d.sync.222,1192.47,1192.85,MEE006,ES2002d.S05,slide,,1,yes,31,Yep.
+ES2002d.sync.582,1192.83,1196.16,FEE005,ES2002d.S05,slide,,1,yes,31,"Yep. Gonna have that on the side, aren't we, like there or something?"
+ES2002d.sync.1115,1198.09,1202.02,MEE008,ES2002d.S05,slide,,1,yes,35,"Huh. And um it's within budget, yep. It is, isn't it?"
+ES2002d.sync.1579,1202.02,1202.3,MEE007,ES2002d.S05,slide,,1,yes,36,Yeah.
+ES2002d.sync.1117,1203.26,1210.32,MEE008,ES2002d.S05,slide,,1,yes,37,"Okay, so we can say then that uh out of a possible or what would be our goal here?"
+ES2002d.sync.584,1210.67,1212.12,FEE005,ES2002d.S05,slide,,1,yes,38,"Out of forty nine, I guess."
+ES2002d.sync.1119,1212.1,1215.23,MEE008,ES2002d.S05,slide,,1,yes,38,"Yeah, out of forty nine with with zero being the highest."
+ES2002d.sync.1121,1217.75,1223.32,MEE008,ES2002d.S05,slide,,1,yes,42,"We are at uh two, seven, eight, ten, fifteen point five."
+ES2002d.sync.586,1226.68,1227.47,FEE005,ES2002d.S05,slide,,1,yes,49,'S pretty good.
+ES2002d.sync.1123,1227.03,1228.29,MEE008,ES2002d.S05,slide,,1,yes,49,So it's pretty good.
+ES2002d.sync.1125,1230.31,1237.53,MEE008,ES2002d.S05,slide,,1,yes,49,Translates to something like about approximately seventy two percent efficacy
+ES2002d.sync.1127,1238.69,1239.81,MEE008,ES2002d.S05,slide,,1,yes,59,of our original goal.
+ES2002d.sync.1129,1240.96,1241.19,MEE008,ES2002d.S05,slide,,1,yes,64,Right?
+ES2002d.sync.588,1242.24,1243.31,FEE005,ES2002d.S05,slide,,1,yes,66,Uh yeah.
+ES2002d.sync.1131,1242.82,1244.57,MEE008,ES2002d.S05,slide,,1,yes,67,I think 'cause if you turn that into
+ES2002d.sync.1133,1245.84,1246.41,MEE008,ES2002d.S05,slide,,1,yes,67,a hundred
+ES2002d.sync.1135,1247.81,1248.53,MEE008,ES2002d.S05,slide,,1,yes,71,it would be about
+ES2002d.sync.590,1248.96,1251.49,FEE005,ES2002d.S05,slide,,1,yes,71,"Twice that, about thirty one."
+ES2002d.sync.1137,1249.75,1254.29,MEE008,ES2002d.S05,slide,,1,yes,72,"about thirty one, and then invert that, it's"
+ES2002d.sync.592,1254.04,1256.69,FEE005,ES2002d.S05,slide,,1,yes,73,"So yeah ab well yeah about sixty nine, seventy percent yeah."
+ES2002d.sync.1139,1256.12,1258.56,MEE008,ES2002d.S05,slide,,1,yes,73,"Oh right, about seventy, yeah seventy percent."
+ES2002d.sync.594,1259.28,1260.1,FEE005,ES2002d.S05,slide,,1,yes,75,It's pretty good.
+ES2002d.sync.1141,1260.77,1264.59,MEE008,ES2002d.S05,slide,,1,,76,"Okay, good. That was just a little formality for us to go through."
+ES2002d.sync.596,1264.89,1265.36,FEE005,ES2002d.S05,slide,,1,,76,Okay.
+ES2002d.sync.1143,1265.75,1275.65,MEE008,ES2002d.S05,slide,,1,,76,"Yep, oh hundred pound pen. Sorry alright. No."
+ES2002d.sync.600,1272.88,1275.5,FEE005,ES2002d.S05,slide,,1,,76,"Nobody saw it, honestly."
+ES2002d.sync.224,1275.9,1276.91,MEE006,ES2002d.S05,slide,,1,,76,The cameras did.
+ES2002d.sync.1145,1276.91,1277.73,MEE008,ES2002d.S05,slide,,1,,76,Hmm.
+ES2002d.sync.602,1277.96,1279.52,FEE005,ES2002d.S05,slide,,1,,76,"Is that you all have all finished, or"
+ES2002d.sync.1147,1279.48,1304.03,MEE008,ES2002d.S05,slide,,1,,76,"Yeah that's that's me. I did have one other um one other frame I thought, I mean I I d not knowing how we would deal with this information, I thought okay in theory this kind of a process would be about refining our design, revisiting our original goals. It's not something I need to p push through, but I thought should we thinking more about the dimensions, um sort of like more of a three dimensional shapes as well as opposed to just that flat um"
+ES2002d.sync.604,1291.52,1292.15,FEE005,ES2002d.S05,slide,,1,,76,Uh-huh.
+ES2002d.sync.606,1303.67,1304.05,FEE005,ES2002d.S05,slide,,1,,76,Mm-hmm.
+ES2002d.sync.1148,1304.47,1323.55,MEE008,ES2002d.S06,slide,,2,,76,"Could our design involve a series of colours so that it's more of like a line where we have like sort of the, I don't know like the harvest line or the vibrant, I dunno the Whatever just some theme and then we have different tones, lime green, lemon. It's just discussion. I mean obviously we can just abandon this, it's fine. I'm just thinking about what we originally set out to do."
+ES2002d.sync.226,1308.21,1308.35,MEE006,ES2002d.S06,slide,,1,,76,Yep.
+ES2002d.sync.608,1317.83,1318.31,FEE005,ES2002d.S06,slide,,1,,76,Okay.
+ES2002d.sync.1150,1324.79,1327.47,MEE008,ES2002d.S06,slide,,1,,76,"Um, yep so there. That's all."
+ES2002d.sync.610,1325.12,1325.45,FEE005,ES2002d.S06,slide,,1,,76,Right.
+ES2002d.sync.612,1327.59,1331.53,FEE005,ES2002d.S06,slide,,1,,76,"Okay, great um are you submitting the"
+ES2002d.sync.614,1332.9,1337.22,FEE005,ES2002d.S06,slide,,1,,76,the um evaluation criteria or am I? I don't know what your instructions have been.
+ES2002d.sync.1152,1337.2,1343.3,MEE008,ES2002d.S06,slide,,1,,76,"Um, I think to record it and uh I haven't been asked to submit it yet. Yeah."
+ES2002d.sync.616,1343.41,1349.84,FEE005,ES2002d.S06,slide,,1,,76,"Okay, uh just wondering if I need to include it in the minutes, because if you're submitting it anyway then Okay great."
+ES2002d.sync.1154,1348.56,1349.03,MEE008,ES2002d.S06,slide,,1,,76,"I will, yeah."
+ES2002d.sync.228,1349.83,1350.75,MEE006,ES2002d.S06,slide,,1,,76,It keeps getting too big.
+ES2002d.sync.618,1351.2,1359.09,FEE005,ES2002d.S06,slide,,1,,76,"Cool. Um right, uh well next up then, because we've done finance, is the project evaluation."
+ES2002d.sync.230,1360.78,1366.16,MEE006,ES2002d.S06,slide,,1,,76,"'Kay I'm I'm listening I'm just trying to incorporate the logo into the the thing, so I'm playing with the Play-Doh as well."
+ES2002d.sync.620,1363.83,1364.64,FEE005,ES2002d.S06,slide,,1,,76,"Oh right, okay."
+ES2002d.sync.232,1367.38,1370.3,MEE006,ES2002d.S06,slide,,1,,76,"Just in case you're wondering, why is he still playing with the Play-Doh?"
+ES2002d.sync.1156,1368.76,1368.92,MEE008,ES2002d.S06,slide,,1,,76,Huh.
+ES2002d.sync.234,1387.48,1394.51,MEE006,ES2002d.S06,slide,,1,,76,Just about right L_E_G_O_ Lego.
+ES2002d.sync.1591,1390.63,1392.2,MEE007,ES2002d.S06,slide,,1,,76,My leg.
+ES2002d.sync.622,1400.52,1414.3,FEE005,ES2002d.S06,slide,,1,,76,"Right, okay. Um well do you wanna um just individually say what you think about about these four points and or not those four points, my four points, sorry, forgotten that."
+ES2002d.sync.624,1416.99,1417.99,FEE005,ES2002d.S06,slide,,1,,76,You got a different uh
+ES2002d.sync.1160,1430.12,1430.25,MEE008,ES2002d.S06,slide,,1,,76,Yep.
+ES2002d.sync.1162,1434.58,1438.96,MEE008,ES2002d.S06,slide,,1,,76,I like those printer cables that just have the two little butterfly clips like that. It's really quick.
+ES2002d.sync.628,1437.48,1445.78,FEE005,ES2002d.S06,slide,,1,,76,"Oh yeah, they're good aren't they, yeah. Right okay, um yeah here we are. Uh as a note we'll do this"
+ES2002d.sync.1164,1440.43,1441.15,MEE008,ES2002d.S06,slide,,1,,76,To use.
+ES2002d.sync.630,1447.28,1450.99,FEE005,ES2002d.S07,no_capture,,2,,76,alphabetically. Um do you wanna start Andrew?
+ES2002d.sync.1166,1449.8,1453.34,MEE008,ES2002d.S07,no_capture,,1,,76,"Sure, um so what is it you're asking of me now?"
+ES2002d.sync.632,1453.37,1460.32,FEE005,ES2002d.S07,no_capture,,1,,76,"I don't know, just um your opinion on those four those four points really and how we used them. Yeah."
+ES2002d.sync.1168,1457.97,1465.71,MEE008,ES2002d.S07,no_capture,,1,,76,"Or sort of our work on setting this up. Yeah. Well, is it uh okay I'll just go through your system then. The the room uh"
+ES2002d.sync.1170,1466.84,1472.33,MEE008,ES2002d.S07,no_capture,,1,,76,"is fairly institutional, but um the main thing is, I think"
+ES2002d.sync.1172,1473.48,1496.66,MEE008,ES2002d.S07,no_capture,,1,,76,"um our use of this space is more just to report on things as opposed to be creative and constructive and it would probably help to um have l sort of a cumulative effect of we have ideas and we come back and then the ideas are still in discussion, you know, as in other words this this room is sort of a centre point of creativity, whereas in reality as we've gone through this, it's not really the centre point of creativity, it's more just a"
+ES2002d.sync.634,1489.3,1489.66,FEE005,ES2002d.S07,no_capture,,1,,76,Uh-huh.
+ES2002d.sync.636,1497.14,1502.86,FEE005,ES2002d.S07,no_capture,,1,,76,Well d do you feel though that that you were able to have quite a lot of creative input into the thing?
+ES2002d.sync.1174,1497.66,1498.36,MEE008,ES2002d.S07,no_capture,,1,,76,d debating
+ES2002d.sync.1176,1502.37,1513.12,MEE008,ES2002d.S07,no_capture,,1,,76,"Yeah, yeah but that's just the thing is the quest in terms of the the first point there, the room, it feels as though the creativity goes on when we leave, and then we come here and then we kind of put out our ideas and then, you know."
+ES2002d.sync.638,1512.88,1517.97,FEE005,ES2002d.S07,no_capture,,1,,76,But I don't I don't think it means the room as in this room. I think it means like you know
+ES2002d.sync.1178,1515.96,1524.01,MEE008,ES2002d.S07,no_capture,,1,,76,"Oh, oh right right, oh right okay room for creativ Oh right I just looked up and saw okay whiteboard, digital pens, the room. No, of course, yeah."
+ES2002d.sync.639,1518.13,1519.06,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.641,1521.04,1521.27,FEE005,ES2002d.S07,no_capture,,1,,76,Room.
+ES2002d.sync.643,1522.42,1529.57,FEE005,ES2002d.S07,no_capture,,1,,76,Oh yeah. Well I dunno do you th I think it means um I think it means did you feel you were able to give creative input so
+ES2002d.sync.1180,1524.7,1525.05,MEE008,ES2002d.S07,no_capture,,1,,76,Sorry.
+ES2002d.sync.1182,1525.97,1526.13,MEE008,ES2002d.S07,no_capture,,1,,76,Huh.
+ES2002d.sync.1184,1527.22,1527.62,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1186,1529.11,1552.81,MEE008,ES2002d.S07,no_capture,,1,,76,"Yeah I th okay on th um yeah dif answering the question uh in those terms I'd say that actually there's sort of a tease of creativity because we're asked to work through this, but actually the guidelines are fairly contrived in terms of um okay fashion trends, say fruit and vegetable colour scheme, but then i then we're told okay use the co company company colours."
+ES2002d.sync.645,1544.91,1545.45,FEE005,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.647,1551.94,1552.26,FEE005,ES2002d.S07,no_capture,,1,,76,Mm.
+ES2002d.sync.1187,1553.05,1568.9,MEE008,ES2002d.S07,no_capture,,1,,76,"So what do we do. We're told okay um think in terms of style and look and feel and technology, but build something for twelve and a half pounds, so actually the creativity was more more of like a um a f sort of a f formality then an actual"
+ES2002d.sync.649,1560.79,1561.21,FEE005,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.sync.238,1568.64,1576.25,MEE006,ES2002d.S07,no_capture,,1,,76,"You feel like you're caged within whatever y It's like a balloon in a cage, it can only go so big and not hit the side. The constraints do come in very fast."
+ES2002d.sync.651,1568.68,1569.14,FEE005,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.sync.1189,1570.54,1572.65,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah within the constraints the
+ES2002d.sync.1190,1572.91,1573.28,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1192,1574.87,1575.9,MEE008,ES2002d.S07,no_capture,,1,,76,"Yeah, yeah. So"
+ES2002d.sync.655,1574.94,1583.92,FEE005,ES2002d.S07,no_capture,,1,,76,"Okay uh do you know what, actually let's take each point and everybody discuss it, I think. Yeah. So still on the topic of room for creativity uh next up is Craig."
+ES2002d.sync.1194,1578.93,1579.12,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1593,1584.55,1592.87,MEE007,ES2002d.S07,no_capture,,1,,76,"Um I agree with his point it's um it is quite a lot of fun t to go and then you have sort of hit the end then go right, gotta cut everything out 'cause we don't have enough money."
+ES2002d.sync.657,1593.16,1593.73,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.240,1593.79,1594.01,MEE006,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1196,1595.43,1595.7,MEE008,ES2002d.S07,no_capture,,1,,76,Yep.
+ES2002d.sync.242,1596.28,1615.66,MEE006,ES2002d.S07,no_capture,,1,,76,"I think another point is that the meetings um are more brainstorming sessions than meetings, so time is also a very s um strong factor, and structure. Because for a brainstorming meeting you want a structure that allows you to allows ideas to get tossed, um to be evaluated, and to be reviewed, and to get feedback and come back."
+ES2002d.sync.1198,1600.43,1600.73,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.659,1605.33,1605.68,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1200,1605.67,1606.09,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1202,1611.56,1612.83,MEE008,ES2002d.S07,no_capture,,1,,76,"Mm-hmm, mm-hmm."
+ES2002d.sync.661,1611.8,1612.24,FEE005,ES2002d.S07,no_capture,,1,,76,Mm.
+ES2002d.sync.1204,1615.13,1616.38,MEE008,ES2002d.S07,no_capture,,1,,76,"Yeah, yeah."
+ES2002d.sync.243,1615.91,1640.59,MEE006,ES2002d.S07,no_capture,,1,,76,"And I guess that point about the room not being r very friendly to that, I think that's a very big thing, and I think the fact that we're wearing these things restricts I feel it 'cause I wear m my glasses, right, and that but that irritates me right it it it does actually you know affect how, w whether you feel comfortable to communicate. I feel like I'm hiding behind the equipment, rather than the equipment is helping me, and you know."
+ES2002d.sync.1206,1620.68,1620.93,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1208,1624.16,1625.34,MEE008,ES2002d.S07,no_capture,,1,,76,"Yeah, sure."
+ES2002d.sync.663,1626.17,1626.54,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1210,1629.53,1629.71,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1212,1632.52,1633.22,MEE008,ES2002d.S07,no_capture,,1,,76,New creativity.
+ES2002d.sync.1214,1637.32,1637.49,MEE008,ES2002d.S07,no_capture,,1,,76,Yep.
+ES2002d.sync.1216,1639.75,1640.01,MEE008,ES2002d.S07,no_capture,,1,,76,Right.
+ES2002d.sync.665,1640.02,1644.07,FEE005,ES2002d.S07,no_capture,,1,,76,So you think a more relaxed atmosphere would be more kind of conducive to creative thought or
+ES2002d.sync.245,1642.63,1653.23,MEE006,ES2002d.S07,no_capture,,1,,76,"Not not so much an atmosphere, the atmosphere is very relaxed, but the the gear yeah you know that creates boundaries to that um and and the time the time given also restricts"
+ES2002d.sync.667,1644.92,1646.44,FEE005,ES2002d.S07,no_capture,,1,,76,"Yeah, but actual environment?"
+ES2002d.sync.1218,1647.53,1647.69,MEE008,ES2002d.S07,no_capture,,1,,76,Mm.
+ES2002d.sync.1220,1649.59,1649.88,MEE008,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.669,1649.99,1650.31,FEE005,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.sync.1222,1652.01,1652.35,MEE008,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.671,1652.34,1652.83,FEE005,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.sync.673,1654.52,1657.55,FEE005,ES2002d.S07,no_capture,,1,,76,Very good. Um what about leadership?
+ES2002d.sync.675,1659.14,1663.32,FEE005,ES2002d.S07,no_capture,,1,,76,"I don't know if that means like, if I did a good job or something. I don't really know."
+ES2002d.sync.1224,1663.03,1670.08,MEE008,ES2002d.S07,no_capture,,1,,76,"Yeah, well well I mean my sense on that is sort of what kind of guidance and direction, encouragement"
+ES2002d.sync.677,1669.6,1673.33,FEE005,ES2002d.S07,no_capture,,1,,76,"From like your personal coach person and stuff like that, do you think maybe?"
+ES2002d.sync.1226,1673.08,1676.67,MEE008,ES2002d.S07,no_capture,,1,,76,"Yeah from and you as well I think, just sort of acting as team leader."
+ES2002d.sync.679,1677.16,1677.69,FEE005,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.sync.1228,1677.84,1691.92,MEE008,ES2002d.S07,no_capture,,1,,76,"Um yeah I think I think it's I think it's good. I mean my personal views on on leadership is that effective effective leadership sort of um gives people a certain room for freedom and delegation, but then to come back with something that they take great ownership and"
+ES2002d.sync.251,1680.15,1680.52,MEE006,ES2002d.S07,no_capture,,1,,76,Excuse me.
+ES2002d.sync.681,1692.12,1692.62,FEE005,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.1230,1692.57,1718.19,MEE008,ES2002d.S07,no_capture,,1,,76,"you know, innovative thought with. In in reality I think here the the different elements of leadership such as the the original b briefing and then the personal coach and the and then you know having having you with your the meeting agenda is actually quite a quite a quite a con confining framework to work within. And so it is leadership almost to the point of sort of disempowering the the the team member, so"
+ES2002d.sync.683,1717.76,1719.64,FEE005,ES2002d.S07,no_capture,,1,,76,"Uh-huh, okay."
+ES2002d.sync.1232,1719.44,1731.4,MEE008,ES2002d.S07,no_capture,,1,,76,"But it's not bad leadership, it's just sort of s fairly strong, you know. It turns it turns the individual into more of like a um sort of a predetermined mechanism, as opposed to a sort of a free"
+ES2002d.sync.685,1730.32,1733.3,FEE005,ES2002d.S07,no_capture,,1,,76,So you think maybe a little too controlling or
+ES2002d.sync.1234,1733.44,1735.48,MEE008,ES2002d.S07,no_capture,,1,,76,"Yeah, oh yeah, without without a doubt."
+ES2002d.sync.257,1734.72,1763.59,MEE006,ES2002d.S07,no_capture,,1,,76,"I think controlling is not the right word, I think the interactions are very structured. I think structure is probably what you're saying that, each individual is structured to one particular task, and one parti rather than controlling. I don't think there's a sense of control 'cause all the decisions have been made in terms of a, like a consensus right, we go around and we think about it, but that you know process actually says you have to do it in a certain way. It doesn't tell you, you know, some ways that you might wanna be a bit more creative in terms of the process you know, not the"
+ES2002d.sync.1236,1736.69,1738.08,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah maybe not co confining.
+ES2002d.sync.1237,1738.72,1738.99,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1239,1739.67,1740.86,MEE008,ES2002d.S07,no_capture,,1,,76,"Yeah, yeah."
+ES2002d.sync.1241,1743.38,1744.46,MEE008,ES2002d.S07,no_capture,,1,,76,"Mm-hmm, mm-hmm."
+ES2002d.sync.687,1744.24,1744.83,FEE005,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.sync.1243,1746.31,1746.68,MEE008,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.1245,1747.42,1747.83,MEE008,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.1247,1750.12,1751.07,MEE008,ES2002d.S07,no_capture,,1,,76,"Mm-hmm, mm-hmm."
+ES2002d.sync.689,1752.43,1753.12,FEE005,ES2002d.S07,no_capture,,1,,76,Uh-huh.
+ES2002d.sync.1249,1753.78,1754.99,MEE008,ES2002d.S07,no_capture,,1,,76,"Mm-hmm, mm-hmm."
+ES2002d.sync.1251,1757.09,1757.47,MEE008,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.691,1757.33,1757.81,FEE005,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.sync.1253,1760.55,1763.6,MEE008,ES2002d.S07,no_capture,,1,,76,"Mm. Mm-hmm, mm-hmm. Yeah."
+ES2002d.sync.693,1764.07,1766.98,FEE005,ES2002d.S07,no_capture,,1,,76,"Okay, uh what about teamwork?"
+ES2002d.sync.1255,1769.62,1771.94,MEE008,ES2002d.S07,no_capture,,1,,76,"Um did, you wanna comment Craig?"
+ES2002d.sync.1595,1770.93,1774.53,MEE007,ES2002d.S07,no_capture,,1,,76,"Uh, reckon that was a bit hard because we could only discuss things in the meeting."
+ES2002d.sync.1257,1774.7,1774.99,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.695,1774.82,1775.64,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1597,1775.97,1779.1,MEE007,ES2002d.S07,no_capture,,1,,76,"If we could just go up to somebody outside the meeting and have a quick talk with them, that would've been a lot easier."
+ES2002d.sync.1259,1779.33,1779.56,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.697,1781.16,1781.91,FEE005,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.sync.1261,1781.9,1782.47,MEE008,ES2002d.S07,no_capture,,1,,76,Fully agree.
+ES2002d.sync.259,1781.91,1795.7,MEE006,ES2002d.S07,no_capture,,1,,76,"I think you tried to use the common share folder to to to to communicate, but um it just comes back to us so slow in the email um it it doesn't have a, you know, a messenger will go."
+ES2002d.sync.699,1791.02,1791.76,FEE005,ES2002d.S07,no_capture,,1,,76,Mm.
+ES2002d.sync.1263,1791.19,1791.55,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.701,1796.07,1814.58,FEE005,ES2002d.S07,no_capture,,1,,76,"Did uh did you guys get the email I sent you? Oh that's alright. I was wondering if that got there okay. Okay, um so um to s to to summarize the teamwork issue, saying that if we could communicate outside the meeting, you know just like quick questions, quick thoughts, whatever, it probably would be bit easier."
+ES2002d.sync.1267,1796.1,1796.32,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1599,1797.91,1798.26,MEE007,ES2002d.S07,no_capture,,1,,76,Not just yet.
+ES2002d.sync.261,1798.19,1798.35,MEE006,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1269,1798.53,1799.56,MEE008,ES2002d.S07,no_capture,,1,,76,"Yeah, got the email."
+ES2002d.sync.263,1799.73,1800.08,MEE006,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.sync.1271,1812.34,1812.65,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1273,1813.79,1814.79,MEE008,ES2002d.S07,no_capture,,1,,76,"Yeah, in it"
+ES2002d.sync.265,1813.99,1825.08,MEE006,ES2002d.S07,no_capture,,1,,76,"I think the tools that they were given, the tool set that were given to us are fancy but they don't support collaboration, I think that's the word. They don't support the team working together, you know, they're still very individual tools."
+ES2002d.sync.1275,1819.29,1821.61,MEE008,ES2002d.S07,no_capture,,1,,76,"Mm-hmm, mm-hmm, mm-hmm, exactly."
+ES2002d.sync.703,1821.15,1822.04,FEE005,ES2002d.S07,no_capture,,1,,76,"Oh right, okay."
+ES2002d.sync.1277,1822.55,1823.74,MEE008,ES2002d.S07,no_capture,,1,,76,"Yeah, I mean if you"
+ES2002d.sync.1279,1825.24,1849.94,MEE008,ES2002d.S07,no_capture,,1,,76,"Yeah, I mean sort of taking upon that idea, w the way I see this i is that it's uh the the s the structure in which we've we've approached this whole task is quite contrary to the p principle of teamwork because the the tasks were d d sort of um divided, and then the work went on in isolation I I don't know what you guys did while you were together, maybe that was a bit different,"
+ES2002d.sync.705,1846.67,1847.29,FEE005,ES2002d.S07,no_capture,,1,,76,Mm.
+ES2002d.sync.1280,1850.45,1882.13,MEE008,ES2002d.S07,no_capture,,1,,76,"but um yeah, but um but actually if you if you imagine not entire the completely same task given to us but us said okay, first thing we have to do is come up with um let's say um a design concept, and we sit here together and do it, well that's what teamwork is. To s to say okay go off and don't talk to each other, it's actually p sort of predisposes you to quite the contrary of teamwork. Um not that we haven't done I think the best we could have done. I'm not dissatisfied with it."
+ES2002d.sync.267,1850.51,1852.26,MEE006,ES2002d.S07,no_capture,,1,,76,We had Play-Doh fun.
+ES2002d.sync.707,1867.24,1867.78,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.709,1871.9,1872.41,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.711,1877.46,1878.17,FEE005,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.sync.713,1880.46,1880.99,FEE005,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.sync.715,1882.74,1900.61,FEE005,ES2002d.S07,no_capture,,1,,76,"Right, uh anything else to say on teamwork at all? Okay, um what about the you know how we used the whiteboard, the digital pens, the projector, stuff like that? Um did anybody think anything was like really useful, anything was pretty un f"
+ES2002d.sync.269,1886.5,1887.2,MEE006,ES2002d.S07,no_capture,,1,,76,"No, not really."
+ES2002d.sync.1282,1896.57,1896.97,MEE008,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.717,1901.89,1902.48,FEE005,ES2002d.S07,no_capture,,1,,76,unsupportive?
+ES2002d.sync.1284,1902.41,1924.09,MEE008,ES2002d.S07,no_capture,,1,,76,"I think the whiteboard, for me, is the kind of thing I would use all the time, but it's um not quite as useful as to us as it could have been, maybe just in the way that we we use it, in the sense that once we have an idea out there or while work was going on in between meetings, that could have been up on a board uh you know as opposed to in like in text."
+ES2002d.sync.719,1920.91,1921.58,FEE005,ES2002d.S07,no_capture,,1,,76,Mm.
+ES2002d.sync.1285,1924.59,1949.11,MEE008,ES2002d.S07,no_capture,,1,,76,"Um, and then we could then keep our ideas sort of building on that. I know that people who design cars and you know in aviation they quite often just have a simple like fibreglass prototype and it's completely you know um abs abstract from the final product, but they use it as a kind of a context to sort of walk around and puzzle and and point and discuss and and and in a way everybody's as we discuss things in the in theoretically and out of our notebooks,"
+ES2002d.sync.721,1938.55,1938.9,FEE005,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.723,1941.11,1941.55,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.725,1942.63,1944.26,FEE005,ES2002d.S07,no_capture,,1,,76,And point at? Yeah.
+ES2002d.sync.1286,1949.46,1961.73,MEE008,ES2002d.S07,no_capture,,1,,76,"we're just we're actually just each of us discussing something that's in each of our own minds. It wasn't until we had this here, you know, like at one point I peeked across and looked at Craig's paper and I'm like, now I know what he's thinking 'cause I saw his book."
+ES2002d.sync.727,1955.02,1955.45,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.729,1960.7,1961.83,FEE005,ES2002d.S07,no_capture,,1,,76,Ah.
+ES2002d.sync.1287,1962.23,1966.54,MEE008,ES2002d.S07,no_capture,,1,,76,But the b the b whiteboard could've actually been this kind of continuing um
+ES2002d.sync.731,1966.71,1970.59,FEE005,ES2002d.S07,no_capture,,1,,76,So do you think producing a prototype earlier in the process woulda been a good idea?
+ES2002d.sync.1289,1971.22,1971.94,MEE008,ES2002d.S07,no_capture,,1,,76,"Think could be, yeah."
+ES2002d.sync.271,1972.11,1992.35,MEE006,ES2002d.S07,no_capture,,1,,76,"I think um the the focus of it a lot was the PowerPoint as opposed to the to the whiteboard, and I think that m um is also does you know hinder us and things I think. It will be cooler to have the whiteboard rather than the the PowerPoint, or maybe the whiteboard and the PowerPoint in the same place, you know in the centre of the"
+ES2002d.sync.733,1975.81,1976.27,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1291,1976.65,1977.67,MEE008,ES2002d.S07,no_capture,,1,,76,"Yeah, yeah."
+ES2002d.sync.1293,1978.74,1979.07,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1295,1980.46,1981.27,MEE008,ES2002d.S07,no_capture,,1,,76,"Yeah, yeah."
+ES2002d.sync.1297,1982.74,1983.13,MEE008,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.1299,1985.11,1985.48,MEE008,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.1301,1987.94,1988.33,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1303,1990.1,1991.1,MEE008,ES2002d.S07,no_capture,,1,,76,"Yeah, yeah."
+ES2002d.sync.735,1990.73,1991.13,FEE005,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.sync.1305,1992.07,2009.6,MEE008,ES2002d.S07,no_capture,,1,,76,"Yeah, because the PowerPoint was provided to us while we had time to prepare, whereas I can imagine if I'd been encouraged to use Paintbrush, for example, or whatever, I would've actually used it, um 'ca you know, just 'cause that's sorta how we what we were set up to to use while we had our time."
+ES2002d.sync.737,2001.24,2001.5,FEE005,ES2002d.S07,no_capture,,1,,76,Alright.
+ES2002d.sync.739,2009.75,2012.27,FEE005,ES2002d.S07,no_capture,,1,,76,Okay uh
+ES2002d.sync.273,2011.38,2028.19,MEE006,ES2002d.S07,no_capture,,1,,76,"I think that there were too many PowerPoints in the meetings. 'Cause the plug-in and the plugging spent we spent a lot of time doing that. And a lot of the information on the PowerPoints, I don't think, you know, we needed to actually it could have, we could have gone through it verbally, especially my slides, I felt that they just you know as opposed to having to present them."
+ES2002d.sync.1307,2014.1,2014.42,MEE008,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.1601,2014.11,2014.46,MEE007,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.741,2014.59,2015.17,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1309,2016.05,2016.49,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.743,2017.15,2017.62,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1311,2021.66,2022.89,MEE008,ES2002d.S07,no_capture,,1,,76,"No, not quite."
+ES2002d.sync.1313,2024.05,2024.3,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1315,2025.29,2025.48,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.745,2025.83,2026.27,FEE005,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.sync.1317,2027.33,2027.62,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.747,2028.23,2031.96,FEE005,ES2002d.S07,no_capture,,1,,76,"What about the digital pens, did you find them easy enough to use?"
+ES2002d.sync.1603,2032.68,2033.63,MEE007,ES2002d.S07,no_capture,,1,,76,Oh they're a bit clunky.
+ES2002d.sync.1319,2033.07,2033.9,MEE008,ES2002d.S07,no_capture,,1,,76,"Sure, yeah."
+ES2002d.sync.275,2035.21,2038.66,MEE006,ES2002d.S07,no_capture,,1,,76,Yep clunky. Agreed.
+ES2002d.sync.749,2037.65,2037.8,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1321,2037.93,2038.41,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1323,2039.35,2039.62,MEE008,ES2002d.S07,no_capture,,1,,76,Yep.
+ES2002d.sync.751,2039.88,2043.58,FEE005,ES2002d.S07,no_capture,,1,,76,"Clunky, okay. Um"
+ES2002d.sync.1325,2041.21,2041.47,MEE008,ES2002d.S07,no_capture,,1,,76,Mm.
+ES2002d.sync.277,2043.48,2049.62,MEE006,ES2002d.S07,no_capture,,1,,76,"Having to tick it before you go off was a bit hindering as well, 'cause you're half way through a thought, and then you run out of paper and then you have to jump."
+ES2002d.sync.1327,2046.45,2046.89,MEE008,ES2002d.S07,no_capture,,1,,76,Mm.
+ES2002d.sync.754,2046.8,2047.3,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.756,2049.73,2067.29,FEE005,ES2002d.S07,no_capture,,1,,76,"I know, I think at the very start of today I like wrote a whole load of stuff, didn't click note on one, then went back and wrote one tiny wee thing on the another page, but then did click note, and so I'm quite worried that I've just written over the top of it or something, but they'll have my paper anyway um and haven't done that since."
+ES2002d.sync.1329,2050.08,2050.41,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1331,2060.69,2060.87,MEE008,ES2002d.S07,no_capture,,1,,76,Hmm.
+ES2002d.sync.1333,2062.9,2063.09,MEE008,ES2002d.S07,no_capture,,1,,76,Hmm.
+ES2002d.sync.1334,2063.27,2066.77,MEE008,ES2002d.S07,no_capture,,1,,76,"Mm-hmm, mm-hmm. Hmm."
+ES2002d.sync.279,2066.76,2075.13,MEE006,ES2002d.S07,no_capture,,1,,76,"But I think the pen is v is very intuitive, everybody knows how to use it, we don't have to worry. So I think the pen's good. It's about the best thing."
+ES2002d.sync.1336,2069.94,2072.88,MEE008,ES2002d.S07,no_capture,,1,,76,"Mm-hmm, mm-hmm, mm-hmm."
+ES2002d.sync.758,2070.26,2071.53,FEE005,ES2002d.S07,no_capture,,1,,76,"Yeah, yeah."
+ES2002d.sync.1338,2074.39,2081.55,MEE008,ES2002d.S07,no_capture,,1,,76,"And o on the topic of the technology, it just occurred to me that we actually didn't need to move our computers because each computer has all of the files."
+ES2002d.sync.760,2082.21,2082.76,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1340,2082.45,2083.85,MEE008,ES2002d.S07,no_capture,,1,,76,It just occurred to me that they all
+ES2002d.sync.281,2083.51,2085.42,MEE006,ES2002d.S07,no_capture,,1,,76,Yeah we only needed one computer and
+ES2002d.sync.1342,2084.9,2086.29,MEE008,ES2002d.S07,no_capture,,1,,76,We only actually needed one computer.
+ES2002d.sync.762,2086.16,2088.23,FEE005,ES2002d.S07,no_capture,,1,,76,"Yeah, that's true."
+ES2002d.sync.1344,2087.27,2090.3,MEE008,ES2002d.S07,no_capture,,1,,76,"If there had been a fifth, that coulda just been sitting there ready to go the whole time."
+ES2002d.sync.1607,2088.37,2088.75,MEE007,ES2002d.S07,no_capture,,1,,76,Good point.
+ES2002d.sync.283,2090.04,2101.5,MEE006,ES2002d.S07,no_capture,,1,,76,"And the computer may not um be conducive to a meeting because um you tend to look at your computer and wanna have the urge to check something, you know, it's useful but"
+ES2002d.sync.1346,2093.33,2093.55,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1348,2096.84,2097.15,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1350,2099.38,2099.71,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.764,2099.97,2100.41,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.766,2101.88,2104.5,FEE005,ES2002d.S07,no_capture,,1,,76,Do you think the computers just provide distraction in a meeting?
+ES2002d.sync.285,2104.52,2108.19,MEE006,ES2002d.S07,no_capture,,1,,76,I think too many computers are just distracting. Um
+ES2002d.sync.1609,2106.32,2106.66,MEE007,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.768,2107.28,2107.85,FEE005,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.sync.770,2109.88,2123.02,FEE005,ES2002d.S07,no_capture,,1,,76,"I know I I like to have things written down in front of me actually, like a lot of the stuff that was emailed to me I ended up you know like writing down there or something so I could look at it really quickly and not have the distraction of all of that, um I don't know about anybody else."
+ES2002d.sync.1354,2112.53,2114.53,MEE008,ES2002d.S07,no_capture,,1,,76,Mm-hmm. Yep.
+ES2002d.sync.1356,2116.09,2116.46,MEE008,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.287,2116.8,2117.15,MEE006,ES2002d.S07,no_capture,,1,,76,Yep.
+ES2002d.sync.1358,2118.16,2118.75,MEE008,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.1360,2122.39,2122.76,MEE008,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.771,2123.57,2140.36,FEE005,ES2002d.S07,no_capture,,1,,76,Um what else uh any wh I do I'm not really sure what they're looking for when they say new ideas found. Um I don't know is could you think of like anything else that would have been helpful today at all?
+ES2002d.sync.1611,2134.92,2136.58,MEE007,ES2002d.S07,no_capture,,1,,76,Is this for the project or
+ES2002d.sync.1362,2143.98,2149.07,MEE008,ES2002d.S07,no_capture,,1,,76,"Well, the w main one for me is that uh the process"
+ES2002d.sync.1364,2150.13,2159.9,MEE008,ES2002d.S07,no_capture,,1,,76,na in a natural f context would not have been interrupted by this necessity to discommunicate ourselves from each other.
+ES2002d.sync.773,2158.99,2161.43,FEE005,ES2002d.S07,no_capture,,1,,76,Mm. Yeah if we just had uh
+ES2002d.sync.1365,2160.57,2175.15,MEE008,ES2002d.S07,no_capture,,1,,76,"So, that's kind of a new idea for me is like just sort of that idea, well you know it's kind of s hard to keep f working forward on a team a team based project when when you're told you must now work away from your team."
+ES2002d.sync.777,2170.22,2171.11,FEE005,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.779,2175.1,2197.36,FEE005,ES2002d.S07,no_capture,,1,,76,"Yeah I I dunno I think it was quite good that we had time limits on the meetings because they really could have run on and like my experience with meetings is that they really do, and you can spend a lot of time talking about The only thing is though like when we had our meeting about the conceptual design, I thought there maybe another fifteen minutes would have been useful there but um yeah."
+ES2002d.sync.1367,2182.23,2182.65,MEE008,ES2002d.S07,no_capture,,1,,76,Oh yeah.
+ES2002d.sync.1369,2184.04,2185.26,MEE008,ES2002d.S07,no_capture,,1,,76,"Yeah, yeah."
+ES2002d.sync.1371,2192.69,2195.37,MEE008,ES2002d.S07,no_capture,,1,,76,"Mm-hmm, mm-hmm, mm-hmm."
+ES2002d.sync.780,2197.64,2216.91,FEE005,ES2002d.S07,no_capture,,1,,76,"I really thi i I think maybe if we'd like all been working in the one room, and they just said you know like every hour or something everybody make sure yo you know just have a have a short meeting and then just c just to have like something written down, just like you know a a milestone if you like um rather than having meetings, but"
+ES2002d.sync.1373,2206.21,2206.56,MEE008,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.1375,2208.69,2209.1,MEE008,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.1377,2211.36,2211.82,MEE008,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.782,2218.41,2234.28,FEE005,ES2002d.S07,no_capture,,1,,76,"There you go. Um so in closing, I haven't got my five minutes to go. Thin Oh there it i Five minutes to go. Wonderful. Okay um are the costs within the budget, yes they are. And is the project evaluated, yes it is. So now celebrate."
+ES2002d.sync.1379,2218.78,2219.07,MEE008,ES2002d.S07,no_capture,,1,,76,Hmm.
+ES2002d.sync.1381,2234.59,2236.09,MEE008,ES2002d.S07,no_capture,,1,,76,Great. So it
+ES2002d.sync.289,2235.62,2236.81,MEE006,ES2002d.S07,no_capture,,1,,76,And we have Ninja Homer.
+ES2002d.sync.1383,2237.21,2237.91,MEE008,ES2002d.S07,no_capture,,1,,76,So now we
+ES2002d.sync.1617,2237.59,2237.95,MEE007,ES2002d.S07,no_capture,,1,,76,Oh yeah.
+ES2002d.sync.784,2238.85,2241.73,FEE005,ES2002d.S07,no_capture,,1,,76,Well apparently now I write the final report. What are you guys doing now?
+ES2002d.sync.1619,2240.59,2241.45,MEE007,ES2002d.S07,no_capture,,1,,76,Do we know what the other ones are?
+ES2002d.sync.1385,2242.0,2242.88,MEE008,ES2002d.S07,no_capture,,1,,76,I I don't know.
+ES2002d.sync.786,2243.01,2243.56,FEE005,ES2002d.S07,no_capture,,1,,76,You dunno?
+ES2002d.sync.1621,2243.24,2245.22,MEE007,ES2002d.S07,no_capture,,1,,76,Oh wow.
+ES2002d.sync.1387,2244.67,2244.84,MEE008,ES2002d.S07,no_capture,,1,,76,Hmm.
+ES2002d.sync.788,2245.72,2247.73,FEE005,ES2002d.S07,no_capture,,1,,76,That is lovely.
+ES2002d.sync.1623,2247.22,2250.11,MEE007,ES2002d.S07,no_capture,,1,,76,"Hey yeah, I said Ninja Homer."
+ES2002d.sync.1389,2249.94,2250.62,MEE008,ES2002d.S07,no_capture,,1,,76,What did you call it?
+ES2002d.sync.295,2251.02,2253.9,MEE006,ES2002d.S07,no_capture,,1,,76,Ninja Homer. See it looks like Homer Simpson
+ES2002d.sync.1391,2254.26,2256.87,MEE008,ES2002d.S07,no_capture,,1,,76,"Huh, huh. Logo."
+ES2002d.sync.297,2255.03,2259.89,MEE006,ES2002d.S07,no_capture,,1,,76,but it's electronic so it's made in Japan. Yeah it's just a logo.
+ES2002d.sync.790,2255.13,2265.44,FEE005,ES2002d.S07,no_capture,,1,,76,"So is that j is that just is that just a logo or does it do anything? Just a logo and then like Ninja Homer, right okay."
+ES2002d.sync.1393,2260.67,2260.9,MEE008,ES2002d.S07,no_capture,,1,,76,Huh.
+ES2002d.sync.299,2261.58,2263.73,MEE006,ES2002d.S07,no_capture,,1,,76,Ninja Homer.
+ES2002d.sync.1395,2264.16,2264.32,MEE008,ES2002d.S07,no_capture,,1,,76,Mm.
+ES2002d.sync.301,2265.6,2269.68,MEE006,ES2002d.S07,no_capture,,1,,76,The the red is supposed to represent the whatever else you wanna print on the side of it.
+ES2002d.sync.1397,2270.09,2270.45,MEE008,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.792,2271.19,2272.22,FEE005,ES2002d.S07,no_capture,,1,,76,I think it's quite nice.
+ES2002d.sync.1399,2271.4,2273.23,MEE008,ES2002d.S07,no_capture,,1,,76,Fashion technology or something.
+ES2002d.sync.303,2274.04,2278.7,MEE006,ES2002d.S07,no_capture,,1,,76,"You can wear Homer, you can throw Homer when you're frustrated, doh."
+ES2002d.sync.1401,2276.86,2278.65,MEE008,ES2002d.S07,no_capture,,1,,76,"Hmm, hmm, hmm."
+ES2002d.sync.796,2279.57,2285.19,FEE005,ES2002d.S07,no_capture,,1,,76,"Oh no, that's cool, it's got I'm kind of I'm slightly gutted that we couldn't get plastic and rubber, I think that would have been nice."
+ES2002d.sync.1403,2280.87,2281.35,MEE008,ES2002d.S07,no_capture,,1,,76,Hmm.
+ES2002d.sync.305,2281.32,2282.05,MEE006,ES2002d.S07,no_capture,,1,,76,It's clunky.
+ES2002d.sync.1405,2284.92,2285.74,MEE008,ES2002d.S07,no_capture,,1,,76,"Yeah, yeah."
+ES2002d.sync.798,2286.35,2290.24,FEE005,ES2002d.S07,no_capture,,1,,76,"Ah well, maybe from now on real reaction should give us more money."
+ES2002d.sync.1407,2289.04,2289.45,MEE008,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.307,2290.32,2313.37,MEE006,ES2002d.S07,no_capture,,1,,76,"Oh, I did learn something new, Play-Doh is useful. No it is it is. It is useful and in in in in in in in um conceptualizing, in being creative. 'Cause like you say, it's something you can put your hands on and feel and touch and get a sense for. Like we were playing with the Play-Doh and the ideas came with the Play-Doh rather than with everything else. You might wanna write that down. It's just, I'm just fiddling with the Play-Doh, and I'm going yeah yeah it's kinda cool."
+ES2002d.sync.1409,2290.55,2290.66,MEE008,ES2002d.S07,no_capture,,1,,76,Hmm.
+ES2002d.sync.800,2293.64,2294.15,FEE005,ES2002d.S07,no_capture,,1,,76,Play-Doh s
+ES2002d.sync.1413,2295.48,2295.86,MEE008,ES2002d.S07,no_capture,,1,,76,Huh.
+ES2002d.sync.1415,2298.07,2298.37,MEE008,ES2002d.S07,no_capture,,1,,76,Huh.
+ES2002d.sync.802,2300.1,2300.7,FEE005,ES2002d.S07,no_capture,,1,,76,Really?
+ES2002d.sync.1417,2303.12,2303.49,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.804,2303.46,2303.89,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.806,2307.59,2308.07,FEE005,ES2002d.S07,no_capture,,1,,76,Did they?
+ES2002d.sync.1419,2309.96,2310.38,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.808,2310.69,2311.1,FEE005,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.sync.810,2312.58,2314.43,FEE005,ES2002d.S07,no_capture,,1,,76,Play-Doh.
+ES2002d.sync.1421,2313.08,2314.03,MEE008,ES2002d.S07,no_capture,,1,,76,"No, it's true, yeah."
+ES2002d.sync.1629,2314.66,2316.24,MEE007,ES2002d.S07,no_capture,,1,,76,Guess I'd forgot how good s Play-Doh smells.
+ES2002d.sync.1423,2316.82,2316.96,MEE008,ES2002d.S07,no_capture,,1,,76,Hmm.
+ES2002d.sync.812,2316.91,2319.74,FEE005,ES2002d.S07,no_capture,,1,,76,"Yeah, it smells funny doesn't it. Um"
+ES2002d.sync.1425,2318.56,2320.5,MEE008,ES2002d.S07,no_capture,,1,,76,And some Play-Dohs are actually I think edible aren't they?
+ES2002d.sync.309,2320.96,2321.99,MEE006,ES2002d.S07,no_capture,,1,,76,"No, all Play-Doh is edible."
+ES2002d.sync.814,2320.97,2323.68,FEE005,ES2002d.S07,no_capture,,1,,76,"Yeah like the stuff for I think it has to be, yeah."
+ES2002d.sync.1631,2321.71,2323.83,MEE007,ES2002d.S07,no_capture,,1,,76,I think they're all non-toxic 'cause it's aimed for like two-year-olds.
+ES2002d.sync.311,2323.34,2326.39,MEE006,ES2002d.S07,no_capture,,1,,76,"It's just wheat, it's the stuff that your mom could make with preservatives and uh"
+ES2002d.sync.1427,2326.47,2327.1,MEE008,ES2002d.S07,no_capture,,1,,76,"Wow, hmm."
+ES2002d.sync.816,2326.58,2330.07,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah um so to wha what are your summarising words about Play-Doh?
+ES2002d.sync.313,2331.35,2340.69,MEE006,ES2002d.S07,no_capture,,1,,76,"It's helpful to the creative process. Um it engages all your senses not just your sight, but your sense of feel your sense of touch. And it helps you to understand"
+ES2002d.sync.1429,2332.17,2332.29,MEE008,ES2002d.S07,no_capture,,1,,76,Huh.
+ES2002d.sync.818,2333.49,2334.11,FEE005,ES2002d.S07,no_capture,,1,,76,Okay.
+ES2002d.sync.1431,2337.32,2337.5,MEE008,ES2002d.S07,no_capture,,1,,76,Yep.
+ES2002d.sync.1433,2338.85,2341.65,MEE008,ES2002d.S07,no_capture,,1,,76,Taste.
+ES2002d.sync.315,2342.02,2357.15,MEE006,ES2002d.S07,no_capture,,1,,76,"dimension as well. I think that that's very helpful because it it starts to pop up, whereas on a piece of paper, on a computer, on a board, um even with a three D_ graphic thing it still, it requires a lot of yeah tangible, that's a nice word. It becomes tangible."
+ES2002d.sync.822,2343.25,2343.66,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1435,2344.15,2344.37,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.824,2347.76,2348.3,FEE005,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.1437,2347.77,2349.74,MEE008,ES2002d.S07,no_capture,,1,,76,"Mm-hmm, yep. Yeah."
+ES2002d.sync.1635,2352.26,2353.26,MEE007,ES2002d.S07,no_capture,,1,,76,Yeah it's not very tangible.
+ES2002d.sync.1439,2352.76,2353.15,MEE008,ES2002d.S07,no_capture,,1,,76,Yeah.
+ES2002d.sync.826,2354.05,2354.8,FEE005,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.1441,2354.49,2355.95,MEE008,ES2002d.S07,no_capture,,1,,76,"Mm-hmm, mm-hmm, mm-hmm."
+ES2002d.sync.1443,2357.61,2357.94,MEE008,ES2002d.S07,no_capture,,1,,76,Mm-hmm.
+ES2002d.sync.828,2358.76,2360.01,FEE005,ES2002d.S07,no_capture,,1,,76,Tangible.
+ES2002d.sync.830,2362.67,2365.02,FEE005,ES2002d.S07,no_capture,,1,,76,Okay uh
+ES2002d.sync.832,2370.26,2375.7,FEE005,ES2002d.S07,no_capture,,1,,76,Mm. I don't know if there's anything else we needed to discuss.
+ES2002d.sync.319,2373.56,2373.71,MEE006,ES2002d.S07,no_capture,,1,,76,Nope.
+ES2002d.sync.834,2377.06,2378.41,FEE005,ES2002d.S07,no_capture,,1,,76,That that's about it really.
+ES2002d.sync.836,2381.59,2383.44,FEE005,ES2002d.S07,no_capture,,1,,76,Just sit still I guess for a little while.
+ES2002d.sync.1445,2383.59,2386.67,MEE008,ES2002d.S07,no_capture,,1,,76,"Do we retreat to our, to continue our"
+ES2002d.sync.321,2387.12,2390.64,MEE006,ES2002d.S07,no_capture,,1,,76,I think we could probably do it here as long as we don't collaborate.
+ES2002d.sync.838,2387.52,2387.8,FEE005,ES2002d.S07,no_capture,,1,,76,Um
+ES2002d.sync.1447,2388.37,2389.7,MEE008,ES2002d.S07,no_capture,,1,,76,r reporting or what i
+ES2002d.sync.840,2389.81,2395.28,FEE005,ES2002d.S07,no_capture,,1,,76,Well I dunno. Um I'm sure the little uh the little thing'll pop up any minute now.
+ES2002d.sync.323,2395.86,2397.04,MEE006,ES2002d.S07,no_capture,,1,,76,Can we turn off the microphones?
+ES2002d.sync.842,2398.3,2400.86,FEE005,ES2002d.S07,no_capture,,1,,76,"Yeah, yeah if the meeting's over then yeah I guess so."

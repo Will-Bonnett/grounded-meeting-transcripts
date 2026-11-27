@@ -1,0 +1,457 @@
+{
+ "engine": "tesseract_prep",
+ "images": 45,
+ "total_seconds": 55.5,
+ "results": [
+  {
+   "group_id": "G000",
+   "meeting": "ES2002a",
+   "image": "808.31__911.94.jpg",
+   "start": "808.31",
+   "end": "994.06",
+   "text": "Discussion\ne Examples:\n\u2014 Experience with remote control\n\u2014 First ideas new remote\n\u2014 Fic.\nReal Reactio",
+   "mean_confidence": 0.933,
+   "seconds": 0.67
+  },
+  {
+   "group_id": "G001",
+   "meeting": "ES2002a",
+   "image": "994.06__1000.81.jpg",
+   "start": "994.06",
+   "end": "1048.46",
+   "text": "Closing\ne Next meeting starts in 30 minutes\ne Individual actions\n\u2014 ID: the working design\n\u2014 UID: the technical functions design\n\u2014 ME: the user requirements specification\ne Specific instructions will be sent to you by your\npersonal coach.\nReal Reactio",
+   "mean_confidence": 0.95,
+   "seconds": 1.4
+  },
+  {
+   "group_id": "G002",
+   "meeting": "ES2002a",
+   "image": "1048.46__1065.49.jpg",
+   "start": "1048.46",
+   "end": "1088.52",
+   "text": "& Microsoft PowerPoint - [PresentationKick0Off. ppt] ea\nProject Method\ne Functional design\n\u2014 Individual work\n\u2014 Meeting\ne Conceptual design\n\u2014 Individual work\n\u2014 Meeting\ne Detailed design\n\u2014 Individual work\n\u2014 Meeting\nReal Reaction\n~ Click to add notes",
+   "mean_confidence": 0.887,
+   "seconds": 0.85
+  },
+  {
+   "group_id": "G003",
+   "meeting": "ES2002a",
+   "image": "1088.52__1096.81.jpg",
+   "start": "1088.52",
+   "end": "1149.87",
+   "text": "i Inbox - Outlook Express elt\nFile Edit View Tools Message Help\nFe es 2 & XFS Om\n: Create Mail Reply All Forward Print Delete Send/Recy Addresses Find\nFolders x [' @ & From Subject Received\nji Outlook Express \u00a9 \\accountmanager@ami Project announcement 13/12/2004 10:24\n= Local Folders g \u00a9Xpersonalcoach@ami Example presentation kick-off meeting 13/12/2004 10:27\n\u2018Ga Inbox AXtrainingservices@ami Project roles 13/12/2004 10:27\n@ Outbox\n{ Sent Items\n@ Deleted Items\nS} Drafts\n.\nSubject: Project\nThe Industrial desi, Message from MESSENGER to PARTICIPANT! on 12/13/2004 11:19:50 AM\n: Warning: finish meeting NOW!\n* In the functional\n\u00a2 Inthe conceptuz\n\u00a2 Inthe detailed design phase: the look-and-feel design\nContacts \u00a5 x|\nThere are no contacts to display. Click . A ; :\non Contacts to create anew contact. | The user interface designer is responsible for:\n+ In the functional design phase: the technical functions design\n+ Inthe conceptual design phase: the user interface concept\n+ Inthe detailed design phase: the user-interface design\n3 message(s), 0 unread\n+s start \u201cy Home - Microsoft KAI Inbox - Outloo\n(y PresentationKickOfF.ppt MM Messenger Service EN @ Lr,",
+   "mean_confidence": 0.767,
+   "seconds": 1.73
+  },
+  {
+   "group_id": "G004",
+   "meeting": "ES2002a",
+   "image": "1165.49__1170.74.jpg",
+   "start": "1165.49",
+   "end": "1170.74",
+   "text": "i Inbox - Outlook Express\nFile Edit View Tools Message Help\nReply Reply All Forward it Delete Send/Recv Addresses Find\n1) 8) Gl) %) From Subject Received +\nEiji Outlook Express Jaccountmanager@ami Project announcement 13/12/2004 10:24\n= Local Folders \u00a9) personalcoach@ami Example presentation kick-off meeting 13/12/2004 10:27\n\u00a9 \\trainingservices@ami Project roles 13/12/2004 10:27\n@ Deleted Items\n<S) Drafts\nFrom: accountrr ger@ami To: participanti@ami\nSubject: Project announcement\nThe Industrial designer is responsible for:\n\u00a2 In the functional design phase: the working design\n\u00a2 Inthe conceptual design phase: the components concept design\n* Inthe detailed design phase: the look-and-feel design\nContacts \u00a5\nThere are no contacts to display. Click : , D :\non Contacts to create anew contact. | The user interface designer is responsible for:\n\u00a2 In the functional design phase: the technical functions design\n* Inthe conceptual design phase: the user interface concept\n* Inthe detailed design phase: the user-interface design\n3 message(s}, 0 unread a Working Online | No new messages\ntg Start \u2018Ay Home-Microsoft Inte... re EN @)",
+   "mean_confidence": 0.785,
+   "seconds": 1.17
+  },
+  {
+   "group_id": "G005",
+   "meeting": "ES2002b",
+   "image": "277.29__284.31.jpg",
+   "start": "277.29",
+   "end": "284.31",
+   "text": "q R Real Reaction\nWe put fashion in electronics\nTechnical Functions Design\nPresented by: Craig, User\nInterface Designer",
+   "mean_confidence": 0.883,
+   "seconds": 1.36
+  },
+  {
+   "group_id": "G006",
+   "meeting": "ES2002b",
+   "image": "284.31__307.96.jpg",
+   "start": "284.31",
+   "end": "307.96",
+   "text": "Method\ne Research online\ne Look at existing products\ne Would ask other users for opinions\n\u2014 Will do so at end of meeting\nReal Reaction",
+   "mean_confidence": 0.948,
+   "seconds": 0.78
+  },
+  {
+   "group_id": "G007",
+   "meeting": "ES2002b",
+   "image": "307.96__335.19.jpg",
+   "start": "307.96",
+   "end": "335.19",
+   "text": "Findings\ne Many controls too complicated\n\u2014 Too many buttons can confuse user\n\u2014 Confusing labelling is bad eg PROG/PRG\ne Simplicity good\n\u2014 but can lead to \u201cclunky\u201d design\n\u2014 Hard to access advanced funcitons eg slow\nmotion\nReal Reaction",
+   "mean_confidence": 0.949,
+   "seconds": 1.4
+  },
+  {
+   "group_id": "G008",
+   "meeting": "ES2002b",
+   "image": "335.19__354.08.jpg",
+   "start": "335.19",
+   "end": "354.08",
+   "text": "Edit View Insert Format Tools \u2018SlideShow Window Help +x\nA A > (Design \u201cNew Slide\n75% ~ \u00bb Aral -1 + BT\nIc\nSlides x\nRete\n~~ ae InspirationUID1 - Microsoft Internet Explorer\nFunctions\nFile Edit View Favorites Tools Help\n\u00a9 pak i | Favorites 4\nS \u20ac) http: //messengerfami_dev/InspirationUID1.htm\n\u00a9) Local intranet\nSlide 3 of S RealReaction English (U.S.}",
+   "mean_confidence": 0.72,
+   "seconds": 0.93
+  },
+  {
+   "group_id": "G009",
+   "meeting": "ES2002b",
+   "image": "354.08__381.01.jpg",
+   "start": "354.08",
+   "end": "381.01",
+   "text": "Findings\ne Many controls too complicated\n\u2014 Too many buttons can confuse user\n\u2014 Confusing labelling is bad eg PROG/PRG\ne Simplicity good\n\u2014 but can lead to \u201cclunky\u201d design\n\u2014 Hard to access advanced funcitons eg slow\nmotion\nReal Reaction",
+   "mean_confidence": 0.948,
+   "seconds": 1.42
+  },
+  {
+   "group_id": "G010",
+   "meeting": "ES2002b",
+   "image": "381.01__401.44.jpg",
+   "start": "381.01",
+   "end": "401.44",
+   "text": "Personal Preferences\ne Prefer simplicity and attractive look to lots\nof advanced functions\ne Advanced functions should be available\nbut not directly accessible to reduce\nconfusion\nReal Reaction",
+   "mean_confidence": 0.956,
+   "seconds": 0.85
+  },
+  {
+   "group_id": "G011",
+   "meeting": "ES2002b",
+   "image": "401.44__419.72.jpg",
+   "start": "401.44",
+   "end": "419.72",
+   "text": "Your preferences\ne Look at example remotes\n\u2014 Favourite features?\n\u2014 Dislikes?\n\u2014 Required functions?\nReal Reaction",
+   "mean_confidence": 0.949,
+   "seconds": 1.29
+  },
+  {
+   "group_id": "G012",
+   "meeting": "ES2002b",
+   "image": "419.72__605.80.jpg",
+   "start": "419.72",
+   "end": "677.81",
+   "text": "qj\nhe\nENGINEERING USER\nCENTRED CENTRED\nTASKS\n1, Play your movie AP JGE\n2. Stop your movie communications limited\n3, Eject CD ssaury WG \u00a9 TRAINING #\nfunction of a remote control is basically to Na\nages to the television set. Example messages are:\nch on\", \u201cswitch off\", \"switch to next channel\", \u201cswitch\namel 9\", \u201ctum volume up\", ete. Above are two\nples of a remote control interface throuch which thece",
+   "mean_confidence": 0.846,
+   "seconds": 0.91
+  },
+  {
+   "group_id": "G013",
+   "meeting": "ES2002c",
+   "image": "176.00__207.05.jpg",
+   "start": "176.00",
+   "end": "207.05",
+   "text": "R R Real Reaction\nWe put fashion in electronics\nTrend Watching\nPresented by: Marketing Expert\nAndrew Stokes-Rees",
+   "mean_confidence": 0.89,
+   "seconds": 1.33
+  },
+  {
+   "group_id": "G014",
+   "meeting": "ES2002c",
+   "image": "207.05__222.70.jpg",
+   "start": "207.05",
+   "end": "254.16",
+   "text": "Method\ne 1-Develop a broad understanding of\nmarket trends based on research\ne 2 - Identify trends that will inform the\ndesign concept of the new remote control\ne 3 - Discuss design options with aim of\nnarrowing down on the design that best\nSuits the market and the project vision\nReal Reaction",
+   "mean_confidence": 0.946,
+   "seconds": 0.92
+  },
+  {
+   "group_id": "G015",
+   "meeting": "ES2002c",
+   "image": "254.16__264.21.jpg",
+   "start": "254.16",
+   "end": "345.24",
+   "text": "Market Research Findings\ne #1 consumer desire is that the control\nhave a \u201cfancy look and feel\u201d not a\nfunctional look.\ne #2 priority of consumers is that the device\nbe technologically innovative\ne 3'\u00a2 priority was for ease of use.\nReal Reaction",
+   "mean_confidence": 0.945,
+   "seconds": 1.64
+  },
+  {
+   "group_id": "G016",
+   "meeting": "ES2002c",
+   "image": "345.24__366.36.jpg",
+   "start": "345.24",
+   "end": "428.46",
+   "text": "Top Style Trends\ne Top European fashion trend is for styles\nthat reflect a fruit and vegetable theme\nespecially in clothes and furniture\ne Material trends are quickly shifting from\nhard materials to soft, spongy textures\nReal Reaction",
+   "mean_confidence": 0.954,
+   "seconds": 0.9
+  },
+  {
+   "group_id": "G017",
+   "meeting": "ES2002c",
+   "image": "428.46__447.47.jpg",
+   "start": "428.46",
+   "end": "490.87",
+   "text": "Style Trend Overview\ne Style is paramount\ne Innovative design and technology also a must\ne Ease of use must be ensured throughout\ne Vibrant natural colour\ne Softness in materials, shape and function\n\u2014Think mac iPod\nReal Reaction",
+   "mean_confidence": 0.95,
+   "seconds": 1.55
+  },
+  {
+   "group_id": "G018",
+   "meeting": "ES2002c",
+   "image": "490.87__528.72.jpg",
+   "start": "490.87",
+   "end": "620.08",
+   "text": "Design Discussion\ne Shape:\ne Material\ne Colour themes / series\ne Function placement\ne Marketing identity theme:\n\u2014 Harvest, plantation, seed, lemon, lime, sprout,\nbean, green, pea,\nReal Reaction",
+   "mean_confidence": 0.946,
+   "seconds": 0.78
+  },
+  {
+   "group_id": "G019",
+   "meeting": "ES2002c",
+   "image": "722.63__762.53.jpg",
+   "start": "722.63",
+   "end": "762.53",
+   "text": "Findings\ne Most controls are of \u201cLarge Square Brick\u201d\ntype design \u2014 not attractive nor\ncomfortable\ne Most controls are dark colours \u2014 easily lost\ne Inconsistent colour scheme / icons which\ncan confuse user\nReal Reaction",
+   "mean_confidence": 0.947,
+   "seconds": 1.42
+  },
+  {
+   "group_id": "G020",
+   "meeting": "ES2002c",
+   "image": "762.53__823.76.jpg",
+   "start": "762.53",
+   "end": "823.76",
+   "text": "Personal Preferences\ne Standard colour coding eg red button for\nstandby\ne Large, easy to use and identify buttons \u2014\nbut not huge\ne Intuitive markings on buttons eg volume\nup shouldn't be \u201cV\u201d\ne Easily visible colour (if possible with\ncorporate colour scheme)\nReal Reaction",
+   "mean_confidence": 0.938,
+   "seconds": 0.91
+  },
+  {
+   "group_id": "G021",
+   "meeting": "ES2002c",
+   "image": "823.76__873.01.jpg",
+   "start": "823.76",
+   "end": "873.01",
+   "text": "Personal Preferences\ne Extra features will be hidden by hinged\nOpening mechanism \u2014 something like a tin\npencil case\ne Voice activated options should always\nhave a button based alternative\ne Ergonomic & attractive shape overall \u2014\n\u201cBig Square Block\u201d is ugly\ne Voice control confirms action by talking\nback\nReal Reaction",
+   "mean_confidence": 0.943,
+   "seconds": 1.5
+  },
+  {
+   "group_id": "G022",
+   "meeting": "ES2002c",
+   "image": "873.01__896.12.jpg",
+   "start": "873.01",
+   "end": "896.12",
+   "text": "Issue\ne Where should corporate slogan go?\ne How flexible is colour scheme?\nReal Reaction",
+   "mean_confidence": 0.945,
+   "seconds": 0.72
+  },
+  {
+   "group_id": "G023",
+   "meeting": "ES2002c",
+   "image": "896.12__901.84.jpg",
+   "start": "896.12",
+   "end": "901.84",
+   "text": "Microsoft PowerPoint - [Interface_concept.ppt]\nFile Edit View Insert Format Tools\n= = \u00bb | Arial\nWe put fashion sn electronics\nInterface Concept\nPresented by: Craig, User\nInterface Designer\nSa@.\nSlide 1 of 6 ] eacti English\nstart 7A Home - Microsoft Inte... | & projectdocuments on ... Microsoft PowerPoint ...",
+   "mean_confidence": 0.804,
+   "seconds": 1.48
+  },
+  {
+   "group_id": "G024",
+   "meeting": "ES2002c",
+   "image": "981.67__992.87.jpg",
+   "start": "981.67",
+   "end": "992.87",
+   "text": "Method\ne Specify a base \u201cimplementation\u201d from\nwhich to kick start ideas and get the\nmeeting talking\ne Collect feedback from the other team\nmembers\ne Incorporate into design or start from\nscratch if necessary\nReal React",
+   "mean_confidence": 0.953,
+   "seconds": 0.89
+  },
+  {
+   "group_id": "G025",
+   "meeting": "ES2002c",
+   "image": "992.87__1051.25.jpg",
+   "start": "992.87",
+   "end": "1051.25",
+   "text": "Components\nUser Interface\n, aa)\nap Transmitter Infra Red Reciever\nae Logic TV, Stero,\n| DVD, CD\nJz\nPlayer,\nRadio, etc\nReal React",
+   "mean_confidence": 0.796,
+   "seconds": 1.37
+  },
+  {
+   "group_id": "G026",
+   "meeting": "ES2002c",
+   "image": "1051.25__1090.31.jpg",
+   "start": "1051.25",
+   "end": "1097.13",
+   "text": "User Interface\ne Buttons: push and scroll wheel\ne Display: LCD Display\nReal React",
+   "mean_confidence": 0.95,
+   "seconds": 0.78
+  },
+  {
+   "group_id": "G027",
+   "meeting": "ES2002c",
+   "image": "1097.13__1149.76.jpg",
+   "start": "1097.13",
+   "end": "1149.76",
+   "text": "Look & Feel\ne Cases: curved or flat\ne Materials: plastic, rubber, wood or\ntitanium\nReal React",
+   "mean_confidence": 0.948,
+   "seconds": 1.32
+  },
+  {
+   "group_id": "G028",
+   "meeting": "ES2002c",
+   "image": "1149.76__1154.40.jpg",
+   "start": "1149.76",
+   "end": "1154.40",
+   "text": "Other Components\ne Logic \u2014 simple, regular, advanced (all hav\na built in transmitter)\ne Power \u2014 battery, hand dynamo, kinetic,\nsolar\nReal React",
+   "mean_confidence": 0.943,
+   "seconds": 0.81
+  },
+  {
+   "group_id": "G029",
+   "meeting": "ES2002c",
+   "image": "1154.40__1171.78.jpg",
+   "start": "1154.40",
+   "end": "1171.78",
+   "text": "Components\nUser Interface\nfj Transmitter Infra Red Reciever\na aa Logie TV, Stero,\n| DVD, CD\nEE Player,\nRadio, etc\nReal React",
+   "mean_confidence": 0.801,
+   "seconds": 1.37
+  },
+  {
+   "group_id": "G030",
+   "meeting": "ES2002c",
+   "image": "1171.78__1250.19.jpg",
+   "start": "1171.78",
+   "end": "1250.19",
+   "text": "Other Components\ne Logic \u2014 simple, regular, advanced (all hav\na built in transmitter)\ne Power \u2014 battery, hand dynamo, kinetic,\nsolar\nReal React",
+   "mean_confidence": 0.945,
+   "seconds": 0.87
+  },
+  {
+   "group_id": "G031",
+   "meeting": "ES2002c",
+   "image": "1250.19__1291.41.jpg",
+   "start": "1250.19",
+   "end": "1291.41",
+   "text": "Personal Preferences\ne Small, slim compact handheld device\ne Use less and simple components >\nimpacts quantity of functions we want to\nfufill and production costs\nReal React",
+   "mean_confidence": 0.921,
+   "seconds": 1.41
+  },
+  {
+   "group_id": "G032",
+   "meeting": "ES2002c",
+   "image": "1291.41__1302.49.jpg",
+   "start": "1291.41",
+   "end": "1302.49",
+   "text": "User Interface\ne Buttons: push and scroll wheel\ne Display: LCD Display\nReal React",
+   "mean_confidence": 0.952,
+   "seconds": 0.75
+  },
+  {
+   "group_id": "G033",
+   "meeting": "ES2002c",
+   "image": "1302.49__1460.04.jpg",
+   "start": "1302.49",
+   "end": "1460.04",
+   "text": "Look & Feel\ne Cases: curved or flat\ne Materials: plastic, rubber, wood or\ntitanium\nReal React",
+   "mean_confidence": 0.949,
+   "seconds": 1.42
+  },
+  {
+   "group_id": "G034",
+   "meeting": "ES2002c",
+   "image": "1460.04__1914.68.jpg",
+   "start": "1460.04",
+   "end": "1914.68",
+   "text": "",
+   "mean_confidence": null,
+   "seconds": 2.69
+  },
+  {
+   "group_id": "G035",
+   "meeting": "ES2002c",
+   "image": "2401.04__2410.51.jpg",
+   "start": "2401.04",
+   "end": "2410.51",
+   "text": "x - Outlook Express\nEdit View Tools Message Help\ni . & 68 oe x . \u201c forme\n> Mail Reply Reply All Forward Print Delete SendjRecv Addresses Find\nxX!) \u00a2) @ % From Subject Received\njok Express Yaccountmanager@ami Project announcement 13/12/2004 10:24\nocal Folders G 2 Ypersonalcoach@ami Example presentation kick-off meeting 13/12/2004 10:27\n= Inbox 2 Ytrainingservices@ami Project roles 13/12/2004 10:27\n25 Outbox G Ypersonalcoach@ami Agenda presentation structure meeting B 13/12/2004 11:34\n} Sent Items Ypersonalcoach@ami Prepare meeting B 13/12/2004 11:34\n3 Deleted Items 2yaccountmanager@ami Prepare meeting B 13/12/2004 11:39\nS} Drafts G \u00a9 \\personalcoach@ami Agenda presentation structure meeting C 13/12/2004 13:50\n\u00a9 \\personalcoach@ami Example presentation structure meeting C 13/12/2004 13:50\nbs\nFrom: personalcoach@ami To: participanti@ami\nx x Subject: Example presentation structure meeting C\nfDept@ami\nConceptual Design\nHow to manage the conceptual design phase\nRemember from the explanation of the general design method:\n+ Conceptual specification of components, properties and matenals\n* Conceptual specification of user mterface\n\u00a2 Trend watching\n2(s}, O unread a Working Online\ni Inbox - Outlook Express 23 Document! - Microsof...\nart",
+   "mean_confidence": 0.762,
+   "seconds": 1.8
+  },
+  {
+   "group_id": "G036",
+   "meeting": "ES2002c",
+   "image": "2410.51__2442.84.jpg",
+   "start": "2410.51",
+   "end": "2442.84",
+   "text": "ent! - Microsoft Word Cie\nsdit View Insert Format Tools Table Window Help ~x\nBasa & SZ MH o~ @& 100% ~\u201d 4 Normal+Bold ~ TimesNewRoman ~ 12 ~ |B/Z U = = ~A-\n\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014\u2014 nn\nSe ee ee OC a Oe ce ee Pe CC Fa New Document VEG\nFinal Report Open a document\npei Ss\nMinutes of 2nd meeting.doc\nee eee : Minutes of Kickoff meeting.doc\n\u2018isions made in Kick-Off Meeting: Minutes of second Meeting.doc\nFinal Report.doc\n\u2018isions made in Functional Design Meeting: = More documents...\nNew\n\u2018isions made in Conceptual Design Meeting: [> Blank Document\n5 A 9) Blank Web Page\n\u2018isions made in| & Blank E-mail Message\nNew from existing document\nwl Choose document...\nNew from template\n| General Templates...\n2 Templates on my Web Sites...\n8) Templates on Microsoft.com\n(3 Add Network Place...\n+\nc (2) Microsoft Word Help\n* \u00a5 Show at startup\nijl &t 64cm Ln 9 Col 19 English(U.K Gg\nart [Ai Inbox - Outlook Express ij Document - Mi\nEN @jOW (|| 14:53",
+   "mean_confidence": 0.699,
+   "seconds": 1.35
+  },
+  {
+   "group_id": "G037",
+   "meeting": "ES2002d",
+   "image": "451.36__987.12.jpg",
+   "start": "451.36",
+   "end": "987.12",
+   "text": "& Microsoft Excel - production_costs.xls\nSs] File Edit Yiew Insert Format Tools Data Window Help\nF4 y XV f& 1\nA B\nE\nM\n| 3 hand dynamo\nand the total cost will be automatically calculated.\nbattery\noa\nf\nkinetic\nOl/O/OJoJojol/olojo}/o|o\nsolar cells\nElectronics\nsimple chip on print\nregular chip on print\nadvanced chip on print\nsample sensor / sample speaker\nCase\nuncuredflat\nsingle curved\ndouble curved\ncase material supplements\nplastic\noo o|o OOOO oo\nwood\nrubber\ntitanium\nspecial colour\nInterface\n\u2018push button\nscroll wheel\nintegrated scroll wheel\u2019 pushbutton\nLC display\nbutton supplements\nspecial colour\nspecial form\nspecial material (rubber, wood, titanium)\ni)\nTotal\nFF start [Ca inbox-outoo.. | Bij agendaaipre\n| ij PowerPoint Si...\n\u00a9 \u00ae projectdocume...\n\"Gil Final Report.d...\nGQ Microsoft Excel...",
+   "mean_confidence": 0.738,
+   "seconds": 1.64
+  },
+  {
+   "group_id": "G038",
+   "meeting": "ES2002d",
+   "image": "1009.37__1037.72.jpg",
+   "start": "1009.37",
+   "end": "1037.72",
+   "text": "Re [] Microsoft PowerPoint - [Evaluation (2). ppt]\nInsert Format Tools\nTahoma\nRating \u2014 1 is most true\nddtdddddddddiddddiddddiddddididiidddiiddddddiwiiiiidddiiddddidddiiddiiidddiiddddiiddiiiddiiiey\nSe\n_WWQHVQggouowqQqoyywo\n3 = wwq \u00a3ESSSNQVVVgqooovy7gaQVo\ne Remote control conforms to stylish look and\nExp\nfeel?\nRemote control conforms to high-tech\ninnovation?\nMy |\nStyle reflects a fruit inspired colour?\nDesign is simple to use, simple in features\nConstruction is soft and spongy?\nCompany logo is included?\nProj\nWithin budget? | I\ne\n-oa@.\nEnglish \u00a2\n{&) Microsoft PowerPoint ...",
+   "mean_confidence": 0.805,
+   "seconds": 1.04
+  },
+  {
+   "group_id": "G039",
+   "meeting": "ES2002d",
+   "image": "1037.72__1053.47.jpg",
+   "start": "1037.72",
+   "end": "1053.47",
+   "text": "Method of Evaluation\ne Product evaluation based on original\nmarket research\ne Based on design goals (i.e. company logo)\ne Together lets rate (1 high 7 low)\nReal Reaction",
+   "mean_confidence": 0.95,
+   "seconds": 1.38
+  },
+  {
+   "group_id": "G040",
+   "meeting": "ES2002d",
+   "image": "1053.47__1085.13.jpg",
+   "start": "1053.47",
+   "end": "1306.54",
+   "text": "Rating \u2014 1 is most true\nRemote control conforms to stylish look and\nfeel?\nRemote control conforms to high-tech\ninnovation?\nStyle reflects a fruit inspired colour?\nDesign is simple to use, simple in features\nConstruction is soft and spongy?\nCompany logo is included?\nWithin budget?\nReal Reaction",
+   "mean_confidence": 0.955,
+   "seconds": 0.89
+  },
+  {
+   "group_id": "G041",
+   "meeting": "ES2002d",
+   "image": "1306.54__1346.76.jpg",
+   "start": "1306.54",
+   "end": "1448.95",
+   "text": "Refining Design\ne Should we be thinking more 3\ndimensional?\ne Could our design involve a series of\ncolours available?\ne Should we go with vibrant colour or earthy\ntones?\nReal Reaction",
+   "mean_confidence": 0.953,
+   "seconds": 1.39
+  },
+  {
+   "group_id": "G042",
+   "meeting": "ES2002d",
+   "image": "2402.53__2410.25.jpg",
+   "start": "2402.53",
+   "end": "2540.44",
+   "text": "x - Outlook Express\nEdit View Tools Message Help ze\n1. Se H eo x -| rex}\n> \u00bb\n: Pail Reply Reply All Forward Print Delete SendjRecy Addresses Find\n*}) 2) Gl |) From Subject Received \u201c\nok Express | Atrainingservices@ami Project roles 13/12/2004 10:27\nocal Folders 6 \u00a9) personalcoach@ami Agenda presentation structure meeting B 13/12/2004 11:34\n=) Inbox \u00a9 personalcoach@ami Prepare meeting B 13/12/2004 11:34\n2} Outbox \u00a9) accountmanager@ami Prepare meeting B 13/12/2004 11:39\nS Sent Items | 6 \u00a9) personalcoach@ami Agenda presentation structure meeting C 13/12/2004 13:50\n2 Deleted Items | \u00a9) personalcoach@ami Example presentation structure meeting C 13/12/2004 13:50\nSS Drafts | it] \u00a9) accountmanager@ami criteria spread sheet 13/12/2004 15:10\ng \u00a9) personalcoach@ami Example presentation structure meeting D 13/12/2004 15:10\nf=) personalcoach@ami Prepare meeting D 13/12/2004 15:10\nv\nFrom: personalcoach@ami To: participant1@ami\nx x Subject: Prepare meeting D\nfDept@ami Za\nDetailed Design\nHow to manage the detailed design phase\nRemember from the explanation of the general design method:\n+ Look-and-feel design\n\u00a2 User interface design\n\u00a2 Product Evaluation\nIn this phase you are asked to: =\n\u00a2{s), O unread [| \u2018Working Online\nait WA Inbox - Outlook Express fa] Final Report.doc (Re... f = projectdocuments on... EN \u00a9) 16:14",
+   "mean_confidence": 0.774,
+   "seconds": 1.27
+  },
+  {
+   "group_id": "G043",
+   "meeting": "ES2002d",
+   "image": "2540.44__2572.96.jpg",
+   "start": "2540.44",
+   "end": "2597.72",
+   "text": "(Report.doc - Microsoft Word es |\nsdit Yiew Insert Format Tools Table Window Help ~x\nBSaa 46aY or @& 100% ~~\u201d & Normal > TimesNewRoman v 12 + B ZF U |= Coy\nwing Markup =o + Showy @} OP UP ~ XP-~ Cay B& BA.\nSe Fee Se ps Gs b-Me p1d+ 112+ 1 -13- 1 +14\" | + 15 cr re\nDecisions made in Kick-Off Meeting:\nPreduct should control multiple devices, eg VCR, DVD, Stereo, etc\nProduct should look good/trendy\nDecisions made in Functional Design Meeting:\nWhich requirements were essential, and which were \u201cideal\u201d\nTarget group = 15-35 age bracket\nUse of speech recognition - yes\nProduct powered by conventional, non-rechargeable batteries\nGrouping products functions into 3 categories - audio, video & other\nDecisions made in Conceptual Design Meeting:\nProduct will be made of plastic & rubber\n\u201cSnowman\u201d shape\nGimmicky backlighting and LEDs inside case \u2014\nNo need for \u201ctalk back\" or LCD\nJog dial to be incorporated\nCorporate colour (yellow) to feature heavily in design\nCorporate slogan to feature on product\n| Decisions made in Detailed Design Meeting:\n4\nM\"!\naft At 14.4cm Ln 28 Col 1 English(U.K Gy\nart [WA Inbox-Outiock Express lj Final Report.doc- Mic... | & projectdocuments on... en @ Ee\u201d 16:16",
+   "mean_confidence": 0.749,
+   "seconds": 1.84
+  },
+  {
+   "group_id": "G044",
+   "meeting": "ES2002d",
+   "image": "2597.72__2610.82.jpg",
+   "start": "2597.72",
+   "end": "2631.77",
+   "text": "x - Outlook Express\nEdit View Tools Message Help\n1. Se H 8 oe x -| fox\n- Mail Reply Reply All Forward Print Delete Sendj/Recy Addresses Find\n<1) $1 Gl) \u00a5 1 From Subject Received \u201c\nok Express | \u00a9Atrainingservices@ami Project roles 13/12/2004 10:27\ncal Folders | g \u00a9) personalcoach@ami Agenda presentation structure meeting B 13/12/2004 11:34\n= Inbox \u00a9 personalcoach@ami Prepare meeting B 13/12/2004 11:34\n2 Outbox | \u00a9) accountmanager@ami Prepare meeting B 13/12/2004 11:39\n= Sent Items | G \u00a9) personalcoach@ami Agenda presentation structure meeting C 13/12/2004 13:50\n} Deleted Items \u00a9) personalcoach@ami Example presentation structure meeting C 13/12/2004 13:50\nSS Drafts | 6 \u00a9) accountmanager@ami criteria spread sheet 13/12/2004 15:10\n| g \u00a9) personalcoach@ami Example presentation structure meeting D 13/12/2004 15:10\n\u00a9) personalcoach@ami Prepare meeting D 13/12/2004 15:10\nFrom: personalcoach@ami To:\nwi x Subject: Prepare meeting D\nfDept@ami\nDetailed Design\nHow to manage the detailed design phase\nRemember from the explanation of the general design method:\n+ Look-and-feel design\n+ User interface design\n\u00a2 Product Evaluation\nTn this phase you are asked to:\nje{s}, O unread = Working Online\niy Final Report.doc - Mic... Ld projectdocuments on...",
+   "mean_confidence": 0.76,
+   "seconds": 1.25
+  }
+ ]
+}

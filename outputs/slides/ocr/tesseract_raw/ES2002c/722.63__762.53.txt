@@ -1,0 +1,8 @@
+Findings
+¢ Most controls are of “Large Square Brick”
+type design — not attractive nor
+comfortable
+e Most controls are dark colours — easily lost
+e Inconsistent colour scheme / icons which
+can confuse user
+Real Reaction

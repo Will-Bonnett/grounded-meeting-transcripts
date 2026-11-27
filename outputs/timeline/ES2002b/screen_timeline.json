@@ -1,0 +1,154 @@
+{
+ "meeting": "ES2002b",
+ "clock": "audio (seconds from start of Mix-Headset.wav)",
+ "slide_offset_s": 0.0,
+ "whiteboard_offset_s": -20.2,
+ "ocr_engine": "easyocr",
+ "type_source": "hand-checked labels",
+ "screens": [
+  {
+   "kind": "no_capture",
+   "start": 0.0,
+   "end": 277.29,
+   "screen_id": "ES2002b.S00"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G005",
+   "start": 277.29,
+   "end": 284.31,
+   "file_start": 277.29,
+   "file_end": 284.31,
+   "files": [
+    "277.29__284.31.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "R Real Reaction\nWe put fashion in electronics\nTechnical Functions Design\nPresented by: Craig, User\nInterface Designer",
+   "screen_id": "ES2002b.S01"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G006",
+   "start": 284.31,
+   "end": 307.96,
+   "file_start": 284.31,
+   "file_end": 307.96,
+   "files": [
+    "284.31__307.96.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Method\nResearch online\nLook at existing products\nWould ask other users for opinions\nWill do so at end of meeting\nR Real Reaction",
+   "screen_id": "ES2002b.S02"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G007",
+   "start": 307.96,
+   "end": 335.19,
+   "file_start": 307.96,
+   "file_end": 335.19,
+   "files": [
+    "307.96__335.19.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Findings\nMany controls too complicated\nToo many buttons can confuse user\nConfusing labelling is bad eg PROG/PRG\nSimplicity good\nbut can lead to \"clunky\" design\nHard to access advanced funcitons eg slow\nmotion\nR Real Reaction",
+   "screen_id": "ES2002b.S03"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G008",
+   "start": 335.19,
+   "end": 354.08,
+   "file_start": 335.19,
+   "file_end": 354.08,
+   "files": [
+    "335.19__354.08.jpg"
+   ],
+   "type": "screenshot",
+   "type_confidence": 1.0,
+   "app": "presentation_editor",
+   "text": "osoft PowerPoint Technical_functions-ppt]\nEdit Yiew Insert Format Iools Sle Show Window Help Type question tor ne P\n759 prial 82 A = 4 Design Ukew Slide\nSlides\n2 InspirationUID1 Microsoft Internet Explorer\ncucd Fuche\nFile Edit View Favontes Tools Hel\nAentd b\nBack Search Favorites\nLeitand Adiress http:{{messenger{ami_dev{InspirationUIDL htm Links\nLat\n4udpuin Il tea\nFntnt\nAajodi Aueet\nYor @GLGD\nTdnt]\nAutosh Done Local intranet\nSlide 30f5 RealReaction English (U,5,)\nart InspirationUDI Micr, projectdocuments on Microsoft PomerPoint d& 12,07",
+   "screen_id": "ES2002b.S04"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G009",
+   "start": 354.08,
+   "end": 381.01,
+   "file_start": 354.08,
+   "file_end": 381.01,
+   "files": [
+    "354.08__381.01.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Findings\nMany controls too complicated\nToo many buttons can confuse user\nConfusing labelling is bad eg PROG/PRG\nSimplicity good\nbut can lead to \"clunky\" design\nHard to access advanced funcitons eg slow\nmotion\nR Real Reaction",
+   "screen_id": "ES2002b.S05"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G010",
+   "start": 381.01,
+   "end": 401.44,
+   "file_start": 381.01,
+   "file_end": 401.44,
+   "files": [
+    "381.01__401.44.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Personal Preferences\nPrefer simplicity and attractive look to lots\nof advanced functions\nAdvvanced functions should be available\nbut not directly accessible to reduce\nconfusion\nR Real Reaction",
+   "screen_id": "ES2002b.S06"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G011",
+   "start": 401.44,
+   "end": 419.72,
+   "file_start": 401.44,
+   "file_end": 419.72,
+   "files": [
+    "401.44__419.72.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Your preferences\nLook at example remotes\nFavourite features?\nDislikes?\nRequired functions?\nR Real Reaction",
+   "screen_id": "ES2002b.S07"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G012",
+   "start": 419.72,
+   "end": 677.81,
+   "file_start": 419.72,
+   "file_end": 677.81,
+   "files": [
+    "419.72__605.80.jpg",
+    "605.80__625.32.jpg",
+    "625.32__670.38.jpg",
+    "670.38__677.81.jpg"
+   ],
+   "type": "screenshot",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Engineering U8 E R\nCERTRED CENTRED\nTASKS\nPlay your movie APOGEE\nStop Your movie unicationeumile\nEject CD\nfiction of a remote control is basically to send\nages to the televiSion set. Example messages are:\ncl 0n\" switch off\" _ switch to nert chamel\" switch\naiel 9\" \"hu volune up\" etc_ Above are two\nnles ofaremote control interface throuoh which thece",
+   "screen_id": "ES2002b.S08"
+  },
+  {
+   "kind": "no_capture",
+   "start": 677.81,
+   "end": 2165.82,
+   "screen_id": "ES2002b.S09"
+  }
+ ],
+ "whiteboard_sessions": []
+}

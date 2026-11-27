@@ -1,0 +1,166 @@
+{
+ "meeting": "ES2002a",
+ "clock": "audio (seconds from start of Mix-Headset.wav)",
+ "slide_offset_s": 0.0,
+ "whiteboard_offset_s": -20.2,
+ "ocr_engine": "easyocr",
+ "type_source": "hand-checked labels",
+ "screens": [
+  {
+   "kind": "no_capture",
+   "start": 0.0,
+   "end": 808.31,
+   "screen_id": "ES2002a.S00"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G000",
+   "start": 808.31,
+   "end": 994.06,
+   "file_start": 808.31,
+   "file_end": 994.06,
+   "files": [
+    "808.31__911.94.jpg",
+    "911.94__994.06.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Discussion\nExamples:\nExperience with remote control\nFirst ideas new remote\nEtc.\nRR Real Reactior",
+   "screen_id": "ES2002a.S01"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G001",
+   "start": 994.06,
+   "end": 1048.46,
+   "file_start": 994.06,
+   "file_end": 1048.46,
+   "files": [
+    "994.06__1000.81.jpg",
+    "1000.81__1010.61.jpg",
+    "1010.61__1033.56.jpg",
+    "1033.56__1048.46.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Closing\nNext meeting starts in 30 minutes\nIndividual actions\nID: the working design\nUID: the technical functions design\nME: the user requirements specification\nSpecific instructions will be sent to you by your\npersonal coach.\nRR Real Reactior_",
+   "screen_id": "ES2002a.S02"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G002",
+   "start": 1048.46,
+   "end": 1088.52,
+   "file_start": 1048.46,
+   "file_end": 1088.52,
+   "files": [
+    "1048.46__1065.49.jpg",
+    "1065.49__1088.52.jpg"
+   ],
+   "type": "screenshot",
+   "type_confidence": 1.0,
+   "app": "presentation_editor",
+   "text": "E Microsoft PowerPoint [PresentationKickOff.ppt]\nEdt Yew Insert Format Iools Slide Show Kindow Lelp Type question for help\n4590 Aria A 'Design New\nOutline Slides\nWdconlond\nProject Method\nFunctional design\nDaGeaneeR]\nIndividual work\nMeeting\nRecaAn\nConceptual design\nIndividual work\nRecatracd Meeting\nDetailed design\nIndividual work\nHceeme Meeting\nRerafman RR Real Reaction\nClick to add notes\n8 5\nDraw Autoshapes DoAA#WD <-4.=2200\nSide of 8 RealReaction English (U,5.}\nstart Home Microsoft Inte Inbox - Outlook Express PresentationKickoff,ppt Qpzdl",
+   "screen_id": "ES2002a.S03"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G003",
+   "start": 1088.52,
+   "end": 1149.87,
+   "file_start": 1088.52,
+   "file_end": 1149.87,
+   "files": [
+    "1088.52__1096.81.jpg",
+    "1096.81__1104.62.jpg",
+    "1104.62__1112.77.jpg",
+    "1112.77__1119.67.jpg",
+    "1119.67__1126.67.jpg",
+    "1126.67__1136.59.jpg",
+    "1136.59__1141.70.jpg",
+    "1141.70__1149.87.jpg"
+   ],
+   "type": "screenshot",
+   "type_confidence": 1.0,
+   "app": "email",
+   "text": "Inbox Outlook Express\nFile Edit Viewt Tools Message Help\nCreate Mail Reply Reply AII Forward Print Delete Send Recv Addresses Find\nInbox\nFolders From Subject Received\noutlook Express accountmanagerdami Project announcement 13/12/2004 10;24\nLocal Folders personalcoach@ami Example presentation kick-off meeting 13/12/2004 10.27\nInbox trainingservicesmami Project roles 13/12/2004 10;27\nOutbox\nSent Items\nDeleted Items\nDrafts\nFrom: accountmanagen Messenger Service\nSubject: Project annou\nThe Industria_ desi Message from MESSENGER to PARTICIPANTI on 12/13/2004 11:19,50 AM\nWarning: finish meeting NOW!\nIn the functional\nIn the conceptua\nIn the detailed design phase: the look-and-feel design\nContacts\nThere are no contacts to display _ Click\non Contacts create new contact: The user interface designer responsible for:\nIn the functional design phase: the technical functions design\nIn the conceptual design phase: the user interface concept\nIn the detailed design phase: the user-interface design\nmessagels), unread Working Onlne\nstart Home Microsoft Inte Inbox Outlook Express PresentationkickOff ,ppt Messenger Service Cxdl",
+   "screen_id": "ES2002a.S04"
+  },
+  {
+   "kind": "no_capture",
+   "start": 1149.87,
+   "end": 1165.49,
+   "screen_id": "ES2002a.S05"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G004",
+   "start": 1165.49,
+   "end": 1170.74,
+   "file_start": 1165.49,
+   "file_end": 1170.74,
+   "files": [
+    "1165.49__1170.74.jpg"
+   ],
+   "type": "screenshot",
+   "type_confidence": 1.0,
+   "app": "email",
+   "text": "Inbox Outlook Express\nEdit Viel Tools Message Help\nCreate Mail Reply Reply All Fonward Print Delete Send Recv Addresses Find\nInbox\nFolders From subject Received\nOutlook Express accountmanager@ami Project announcement 13/12/2004 10424\nLocal Folders personalcoach@ami Example presentation kick-off meeting 13/12/2004 10.27\nInbox trainingseryices@ami Froject roles 13/12/2004 10;27\nOutbox\nSent Items\nDeleted Items\nDraits\nFrom: accountmanager@ami To: participantiqami\nSubject: Project announcement\nThe Industrial designer is responsible for:\nIn the functional design phase: the working design\nIn the conceptual design phase: the components concept design\nIn the detailed design phase: the look-and-feel design\nContacts\nThere are no contacts to display: Clck\non Contacts ceate new contact, The user interface designer is responsible for:\nIn the functional design phase: the technical functions design\nIn the conceptual design phase: the user interface concept\nIn the detailed design phase: the user-interface design\nmessagels}, 0unread Working Online Nonew messages\nstart Home Microsoft Inte;, Inbox Outbook Express 5 dl 11.21",
+   "screen_id": "ES2002a.S06"
+  }
+ ],
+ "whiteboard_sessions": [
+  {
+   "start": 193.32,
+   "end": 240.97,
+   "n_strokes": 32,
+   "colours": [
+    "black"
+   ],
+   "kind": "whiteboard_drawing",
+   "wb_id": "WB00"
+  },
+  {
+   "start": 256.61,
+   "end": 266.06,
+   "n_strokes": 14,
+   "colours": [
+    "black"
+   ],
+   "kind": "whiteboard_drawing",
+   "wb_id": "WB01"
+  },
+  {
+   "start": 295.26,
+   "end": 317.67,
+   "n_strokes": 24,
+   "colours": [
+    "black"
+   ],
+   "kind": "whiteboard_drawing",
+   "wb_id": "WB02"
+  },
+  {
+   "start": 363.8,
+   "end": 403.62,
+   "n_strokes": 23,
+   "colours": [
+    "black"
+   ],
+   "kind": "whiteboard_drawing",
+   "wb_id": "WB03"
+  },
+  {
+   "start": 425.28,
+   "end": 427.2,
+   "n_strokes": 3,
+   "colours": [
+    "black"
+   ],
+   "kind": "whiteboard_drawing",
+   "wb_id": "WB04"
+  }
+ ]
+}

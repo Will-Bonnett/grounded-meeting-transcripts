@@ -1,0 +1,26 @@
+{
+  "meeting": "ES2002a",
+  "model": "large-v3-turbo",
+  "device": "cpu",
+  "gpu": null,
+  "compute_type": "int8",
+  "batch_size": 4,
+  "threads": 16,
+  "cpu": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "diarize": true,
+  "num_speakers": null,
+  "audio_seconds": 1272.64,
+  "model_load_seconds": 622.3,
+  "stage_seconds": {
+    "transcribe": 505.2,
+    "align": 62.3,
+    "diarize": 540.7
+  },
+  "total_seconds": 1108.1,
+  "realtime_factor": 0.871,
+  "versions": {
+    "whisperx": "unknown",
+    "torch": "2.8.0+cpu",
+    "python": "3.11.18"
+  }
+}

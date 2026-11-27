@@ -1,0 +1,36 @@
+{
+  "meeting": "ES2002a",
+  "model": "medium",
+  "reference_span_s": [
+    50.42,
+    1109.45
+  ],
+  "blocks": 103,
+  "ref_words": 2623,
+  "hyp_words": 2121,
+  "MATCH": 1972,
+  "SUB": 122,
+  "DEL": 529,
+  "ADD": 27,
+  "NUM_FORMAT": 26,
+  "outside_reference_words": 46,
+  "errors": 678,
+  "WER": 0.2585,
+  "WER_excluding_auto_C0": 0.1811,
+  "auto_grade_counts": {
+    "outside_reference": 46,
+    "ungraded": 475,
+    "filler": 155,
+    "truncated": 43,
+    "spelling": 5
+  },
+  "speaker_mapping": {
+    "SPEAKER_00": "MEE006",
+    "SPEAKER_01": "MEE007",
+    "SPEAKER_02": "MEE008",
+    "SPEAKER_03": "FEE005"
+  },
+  "aligned_words": 2094,
+  "speaker_errors": 44,
+  "speaker_error_rate": 0.021
+}

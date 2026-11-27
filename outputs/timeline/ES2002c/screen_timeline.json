@@ -1,0 +1,475 @@
+{
+ "meeting": "ES2002c",
+ "clock": "audio (seconds from start of Mix-Headset.wav)",
+ "slide_offset_s": 0.0,
+ "whiteboard_offset_s": -20.2,
+ "ocr_engine": "easyocr",
+ "type_source": "hand-checked labels",
+ "screens": [
+  {
+   "kind": "no_capture",
+   "start": 0.0,
+   "end": 176.0,
+   "screen_id": "ES2002c.S00"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G013",
+   "start": 176.0,
+   "end": 207.05,
+   "file_start": 176.0,
+   "file_end": 207.05,
+   "files": [
+    "176.00__207.05.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "RR Real Reaction\nWe put fashion in electronics\nTrend Watching\nPresented by: Marketing Expert\nAndrew Stokes-Rees",
+   "screen_id": "ES2002c.S01"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G014",
+   "start": 207.05,
+   "end": 254.16,
+   "file_start": 207.05,
+   "file_end": 254.16,
+   "files": [
+    "207.05__222.70.jpg",
+    "222.70__231.08.jpg",
+    "231.08__245.10.jpg",
+    "245.10__254.16.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Method\n1-Develop a broad understanding of\nmarket trends based on research\n2 - Identify trends that will inform the\ndesign concept of the new remote control\n3 Discuss design options with aim of\nnarrowing down on the design that best\nsuits the market and the project vision\nRR Real Reaction",
+   "screen_id": "ES2002c.S02"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G015",
+   "start": 254.16,
+   "end": 345.24,
+   "file_start": 254.16,
+   "file_end": 345.24,
+   "files": [
+    "254.16__264.21.jpg",
+    "264.21__277.16.jpg",
+    "277.16__281.39.jpg",
+    "281.39__291.24.jpg",
+    "291.24__316.09.jpg",
+    "316.09__335.79.jpg",
+    "335.79__345.24.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Market Research Findings\n#1 consumer desire is that the control\nhave a \"fancy look and feel\" not a\nfunctional look.\n#2 priority of consumers is that the device\nbe technologically innovative\n3rd priority was for ease of use.\nRR Real Reaction",
+   "screen_id": "ES2002c.S03"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G016",
+   "start": 345.24,
+   "end": 428.46,
+   "file_start": 345.24,
+   "file_end": 428.46,
+   "files": [
+    "345.24__366.36.jpg",
+    "366.36__378.37.jpg",
+    "378.37__402.54.jpg",
+    "402.54__419.36.jpg",
+    "419.36__423.44.jpg",
+    "423.44__428.46.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Top Style Trends\nTop European fashion trend is for styles\nthat reflect a fruit and vegetable theme\nespecially in clothes and furniture\nMaterial trends are quickly shifting from\nhard materials to soft, spongy textures\nRR Real Reaction",
+   "screen_id": "ES2002c.S04"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G017",
+   "start": 428.46,
+   "end": 490.87,
+   "file_start": 428.46,
+   "file_end": 490.87,
+   "files": [
+    "428.46__447.47.jpg",
+    "447.47__459.49.jpg",
+    "459.49__466.14.jpg",
+    "466.14__471.50.jpg",
+    "471.50__483.64.jpg",
+    "483.64__490.87.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Style Trend Overview\nStyle is paramount\nInnovative design and technology also a must\nEase of use must be ensured throughout\nVibrant natural colour\nSoftness in materials, shape and function\n~Think mac iPod\nRR Real Reaction",
+   "screen_id": "ES2002c.S05"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G018",
+   "start": 490.87,
+   "end": 620.08,
+   "file_start": 490.87,
+   "file_end": 620.08,
+   "files": [
+    "490.87__528.72.jpg",
+    "528.72__533.72.jpg",
+    "533.72__539.75.jpg",
+    "539.75__591.53.jpg",
+    "591.53__620.08.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Design Discussion\nShape:\nMaterial\nColour themes series\nFunction placement\nMarketing identity theme:\nHarvest, plantation, seed, lemon, lime, sprout;\nbean, green, pea,\nRR Real Reaction",
+   "screen_id": "ES2002c.S06"
+  },
+  {
+   "kind": "no_capture",
+   "start": 620.08,
+   "end": 722.63,
+   "screen_id": "ES2002c.S07"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G019",
+   "start": 722.63,
+   "end": 762.53,
+   "file_start": 722.63,
+   "file_end": 762.53,
+   "files": [
+    "722.63__762.53.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Findings\nMost controls are of \"Large Square Brick\"\ntype design not attractive nor\ncomfortable\nMost controls are dark colours easily lost\nInconsistent colour scheme icons which\ncan confuse user\nRR Real Reaction",
+   "screen_id": "ES2002c.S08"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G020",
+   "start": 762.53,
+   "end": 823.76,
+   "file_start": 762.53,
+   "file_end": 823.76,
+   "files": [
+    "762.53__823.76.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Personal Preferences\nStandard colour coding eg red button for\nstandby\nLarge, easy to use and identify buttons\nbut not huge\nIntuitive markings on buttons eg volume\nup shouldn't be \"V\"\nEasily visible colour (if possible with\ncorporate colour scheme)\nRR Real Reaction",
+   "screen_id": "ES2002c.S09"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G021",
+   "start": 823.76,
+   "end": 873.01,
+   "file_start": 823.76,
+   "file_end": 873.01,
+   "files": [
+    "823.76__873.01.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Personal Preferences\nExtra features will be hidden by hinged\nopening mechanism something like a tin\npencil case\nVoice activated options should always\nhave a button based alternative\nErgonomic & attractive shape overall\n\"Big Square Block\" is ugly\nVoice control confirms action by talking\nback\nRR Real Reaction",
+   "screen_id": "ES2002c.S10"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G022",
+   "start": 873.01,
+   "end": 896.12,
+   "file_start": 873.01,
+   "file_end": 896.12,
+   "files": [
+    "873.01__896.12.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Issue\nWhere should corporate slogan go?\nHow flexible is colour scheme?\nR Real Reaction",
+   "screen_id": "ES2002c.S11"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G023",
+   "start": 896.12,
+   "end": 901.84,
+   "file_start": 896.12,
+   "file_end": 901.84,
+   "files": [
+    "896.12__901.84.jpg"
+   ],
+   "type": "screenshot",
+   "type_confidence": 1.0,
+   "app": "presentation_editor",
+   "text": "Je Bin\nTnet 9 Microsoft PowerPoint [Interface_concept ppt]\nproje Eile Edit Yiewy Insert Fgrmat Iools Slide Show Window Help Type question tor he p\nArial 1 W Blaa A \u20ac Design New Slide\nRR\nReal Reaction\nWe puL Fashon} in} electorcs\nInterface Concept\nFile\nPresented by: Craig, User\nOthe Interface Designer 8\nDetal\n[ 5 Click to add notes\nDraw _ Autoshapes DOA A&WQ 0.243020\nSlide of 6 Rea RReaction English (U.S,}\nDAL\nstart Home Microsoft Inte, projectcocuments on Microsoft PowerPoint do0 14.28",
+   "screen_id": "ES2002c.S12"
+  },
+  {
+   "kind": "no_capture",
+   "start": 901.84,
+   "end": 981.67,
+   "screen_id": "ES2002c.S13"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G024",
+   "start": 981.67,
+   "end": 992.87,
+   "file_start": 981.67,
+   "file_end": 992.87,
+   "files": [
+    "981.67__992.87.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Method\nSpecify a base \"implementation\" from\nwhich to kick start ideas and get the\nmeeting talking\nCollect feedback from the other team\nmembers\nIncorporate into design or start from\nscratch if necessary\nRR Real Reactz",
+   "screen_id": "ES2002c.S14"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G025",
+   "start": 992.87,
+   "end": 1051.25,
+   "file_start": 992.87,
+   "file_end": 1051.25,
+   "files": [
+    "992.87__1051.25.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Components\nUser Interface\nTransmitter Infra Red Reciever\nPower Logic TV, Stero,\nDVD CD\nPlayer ,\nRadio, etc\nRR Real Reactz",
+   "screen_id": "ES2002c.S15"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G026",
+   "start": 1051.25,
+   "end": 1097.13,
+   "file_start": 1051.25,
+   "file_end": 1097.13,
+   "files": [
+    "1051.25__1090.31.jpg",
+    "1090.31__1097.13.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "User Interface\nButtons: push and scroll wheel\nDisplay: LCD Display\nRR Real Reactz",
+   "screen_id": "ES2002c.S16"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G027",
+   "start": 1097.13,
+   "end": 1149.76,
+   "file_start": 1097.13,
+   "file_end": 1149.76,
+   "files": [
+    "1097.13__1149.76.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Look & Feel\nCases: curved or flat\nMaterials: plastic, rubber , wood Or\ntitanium\nRR Real Reactz",
+   "screen_id": "ES2002c.S17"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G028",
+   "start": 1149.76,
+   "end": 1154.4,
+   "file_start": 1149.76,
+   "file_end": 1154.4,
+   "files": [
+    "1149.76__1154.40.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Other Components\nLogic simple, regular, advanced (all hav\na built in transmitter)\nPower battery, hand dynamo, kinetic,\nsolar\nRR Real Reactz",
+   "screen_id": "ES2002c.S18"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G029",
+   "start": 1154.4,
+   "end": 1171.78,
+   "file_start": 1154.4,
+   "file_end": 1171.78,
+   "files": [
+    "1154.40__1171.78.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Components\nUser Interface\nTransmitter Infra Red Reciever\nPower Logic TV, Stero,\nDVD_ CD\nPlayer ,\nRadio, etc\nRR Real Reactz",
+   "screen_id": "ES2002c.S19"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G030",
+   "start": 1171.78,
+   "end": 1250.19,
+   "file_start": 1171.78,
+   "file_end": 1250.19,
+   "files": [
+    "1171.78__1250.19.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Other Components\nLogic simple, regular, advanced (all hav\na built in transmitter)\nPower battery, hand dynamo, kinetic,\nsolar\nRR Real Reactz",
+   "screen_id": "ES2002c.S20"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G031",
+   "start": 1250.19,
+   "end": 1291.41,
+   "file_start": 1250.19,
+   "file_end": 1291.41,
+   "files": [
+    "1250.19__1291.41.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Personal Preferences\nSmall, slim compact handheld device\nUse less and simple components\nimpacts quantity of functions we want to\nfufill and production costs\nRR Real Reactz",
+   "screen_id": "ES2002c.S21"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G032",
+   "start": 1291.41,
+   "end": 1302.49,
+   "file_start": 1291.41,
+   "file_end": 1302.49,
+   "files": [
+    "1291.41__1302.49.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "User Interface\nButtons: push and scroll wheel\nDisplay: LCD Display\nRR Real Reactz",
+   "screen_id": "ES2002c.S22"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G033",
+   "start": 1302.49,
+   "end": 1460.04,
+   "file_start": 1302.49,
+   "file_end": 1460.04,
+   "files": [
+    "1302.49__1460.04.jpg"
+   ],
+   "type": "slide",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "Look & Feel\nCases: curved or flat\nMaterials: plastic, rubber , wood or\ntitanium\nRR Real Reactz",
+   "screen_id": "ES2002c.S23"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G034",
+   "start": 1460.04,
+   "end": 1914.68,
+   "file_start": 1460.04,
+   "file_end": 1914.68,
+   "files": [
+    "1460.04__1914.68.jpg"
+   ],
+   "type": "blank",
+   "type_confidence": 1.0,
+   "app": null,
+   "text": "",
+   "screen_id": "ES2002c.S24"
+  },
+  {
+   "kind": "no_capture",
+   "start": 1914.68,
+   "end": 2401.04,
+   "screen_id": "ES2002c.S25"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G035",
+   "start": 2401.04,
+   "end": 2410.51,
+   "file_start": 2401.04,
+   "file_end": 2410.51,
+   "files": [
+    "2401.04__2410.51.jpg"
+   ],
+   "type": "screenshot",
+   "type_confidence": 1.0,
+   "app": "email",
+   "text": "Outlook Express\nEdit Yiew Iools Message Help\nMail Reply Reply All Forward Print Delete Send{Recv Addesses Find\nOX\nFrom Subject Received\nok Express acountmanager@ami Project announcement 13/12/2004 10;24\nocal Folders Opersonalcoach@ami Example presentation kick-off meeting 13/12/2004 10;27\nInbox _tainingservices@ami Project roles 13/12/2004 10;27\nOutbox Spersonalcoach@ami Agenda presentation structure meeting 13/12/2004 11,34\n3 Sent Items Personalcoach@ami Prepare meeting 13/12/2004 11;34\nDeleted Items arcountmanager@ami Prepare meeting 13/12/2004 11,39\nDrafts Personalcoach@ami Agenda presentation structure meeting 13/12/2004 13,50\npersonalcoach@ami Example presentation structure meeting 13/12/2004 13,50\nFrom: personakoachiami To: participantiqami\nSubject: Examp ? presentation structure meeting\nOfDept@ami\nConceptual Design\nHow to manage the conceptual design phase\nRemember from the explanation of the general design method:\nConceptual specification of components, properties and materials\nConceptual specification of user interface\nTrend watching\ne(s), unread Working Online\nart Inbox Outlook Express Documenti Microsof;,. 0yod 14,53",
+   "screen_id": "ES2002c.S26"
+  },
+  {
+   "kind": "capture",
+   "group_id": "G036",
+   "start": 2410.51,
+   "end": 2442.84,
+   "file_start": 2410.51,
+   "file_end": 2442.84,
+   "files": [
+    "2410.51__2442.84.jpg"
+   ],
+   "type": "screenshot",
+   "type_confidence": 1.0,
+   "app": "document",
+   "text": "iment1 Microsoft Word\nYiew Insert Fgrmat Iools Table Windom Help Type question For help\n100% Noral Bold Times New Roman Fef6\n1 ' 3 ' ' 4 ' 1 ' 7 ` [ *8 T ' '14 ' \"150' '17 , New Document\nFial Repot Open document\nMinutes of Znd meeting doc\nMinutes of Kickoff meeting doc\nIS1OnS Inade 14L Kick-Off Meeting:\nMinutes of second Meeting doc\nFina  Report doc\nISiOns Inade in Functional Design Meeting: More documents,\nNew\nISIOnS Inade 14 Conceptual Design Meeting: Blank Document\nBlank Web Page\nisions Inade in|\nBlark E-mail Message\nNew from existing document\nChoose document,\nNew from template\nGeneral Templates,\nTemplates on my Web Sites.\nTemplates on Microsoft,com\nAdd Network Place_\nKirosoft Word Help\nShow startup\nAt 6,4cm Ln 9 Cd 19 REC TRK EXT OVR English (U,K 0\nart Inbox - Outlook Express Documentl Microsof , Cxdl 14.53",
+   "screen_id": "ES2002c.S27"
+  }
+ ],
+ "whiteboard_sessions": [
+  {
+   "start": 1685.48,
+   "end": 1699.27,
+   "n_strokes": 6,
+   "colours": [
+    "blue"
+   ],
+   "kind": "whiteboard_drawing",
+   "wb_id": "WB00"
+  },
+  {
+   "start": 2202.62,
+   "end": 2206.56,
+   "n_strokes": 2,
+   "colours": [
+    "blue"
+   ],
+   "kind": "whiteboard_drawing",
+   "wb_id": "WB01"
+  },
+  {
+   "start": 2235.31,
+   "end": 2252.54,
+   "n_strokes": 10,
+   "colours": [
+    "black",
+    "blue"
+   ],
+   "kind": "whiteboard_drawing",
+   "wb_id": "WB02"
+  }
+ ]
+}

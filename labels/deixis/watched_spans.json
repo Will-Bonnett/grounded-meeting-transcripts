@@ -1,0 +1,8 @@
+{
+  "description": "Stretches of each meeting that were watched and labelled in full (seconds, audio clock; null = end of meeting). Only these stretches are scored - a detector can't be blamed for, or credited with, parts nobody labelled.",
+  "spans": {
+    "ES2002b": [[0, null]],
+    "ES2002c": [[0, null]],
+    "ES2002d": [[400, 1260]]
+  }
+}

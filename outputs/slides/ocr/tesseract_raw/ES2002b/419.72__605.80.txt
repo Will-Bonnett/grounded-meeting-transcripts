@@ -1,0 +1,6 @@
+‘TASKS
+fanction of a remote control is basically to selid
+ages to the television set. Example messages are
+ch on”, "switch off", "switch to next channel”, "switch
+annel 9", “turn volume up", ete. Above are two
+oles of a remote control interface throuch which these

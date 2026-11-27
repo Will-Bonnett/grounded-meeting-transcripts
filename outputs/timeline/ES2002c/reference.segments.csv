@@ -1,0 +1,505 @@
+segment_id,start,end,speaker,primary_screen,primary_type,app,n_screens,whiteboard_drawing,whiteboard_strokes_so_far,text
+ES2002c.sync.3,0.02,8.77,MEE006,ES2002c.S00,no_capture,,1,,0,"'S to do now is to decide how to fulfil what your stuff is, so in that sense so it does kind of make sense, yeah."
+ES2002c.sync.668,0.64,0.91,MEE008,ES2002c.S00,no_capture,,1,,0,Yeah.
+ES2002c.sync.178,4.42,5.16,FEE005,ES2002c.S00,no_capture,,1,,0,Okay.
+ES2002c.sync.670,5.03,15.12,MEE008,ES2002c.S00,no_capture,,1,,0,"Yeah, sure. It kinda does make sense, doesn't it, because when we get into the end of meeting we're kind of talking about action and design as opposed to background. Everything I have is kinda background."
+ES2002c.sync.180,6.49,7.32,FEE005,ES2002c.S00,no_capture,,1,,0,"Okay, well"
+ES2002c.sync.5,12.79,13.15,MEE006,ES2002c.S00,no_capture,,1,,0,Yep.
+ES2002c.sync.182,13.07,13.56,FEE005,ES2002c.S00,no_capture,,1,,0,Okay.
+ES2002c.sync.184,15.08,20.61,FEE005,ES2002c.S00,no_capture,,1,,0,Okay we all ready to go? Well how um on the in this meeting then if we um
+ES2002c.sync.7,16.5,16.59,MEE006,ES2002c.S00,no_capture,,1,,0,Yep.
+ES2002c.sync.186,22.0,28.91,FEE005,ES2002c.S00,no_capture,,1,,0,I'll just just recap on the minutes from the last meeting. And we uh decided on
+ES2002c.sync.9,29.39,30.16,MEE006,ES2002c.S00,no_capture,,1,,0,Yep.
+ES2002c.sync.188,30.29,57.51,FEE005,ES2002c.S00,no_capture,,1,,0,"decided on our our target group being fifteen to thirty five, and we decided that it was gonna be non-rechargeable battery-powered, that we're gonna group our audio-visual and other functions into into those categories, um. And I told you guys about the three new requirements about ignoring teletext, ignoring everything except the T_V_, and trying to incorporate the the uh corporate colour and slogan."
+ES2002c.sync.674,34.09,34.49,MEE008,ES2002c.S00,no_capture,,1,,0,Mm-hmm.
+ES2002c.sync.189,58.07,62.37,FEE005,ES2002c.S00,no_capture,,1,,0,Um so that was the last meeting. Is there anything have I forgotten anything?
+ES2002c.sync.11,61.13,61.54,MEE006,ES2002c.S00,no_capture,,1,,0,Mm-hmm.
+ES2002c.sync.13,63.05,63.25,MEE006,ES2002c.S00,no_capture,,1,,0,No.
+ES2002c.sync.676,63.72,65.22,MEE008,ES2002c.S00,no_capture,,1,,0,Uh that sounds.
+ES2002c.sync.191,64.0,93.71,FEE005,ES2002c.S00,no_capture,,1,,0,"Is that everything? Okay. Um so if we have the three presentations, and then if you have anything to kind of that you know you're gonna want to discuss, maybe just make a note of it, and we'll have all the discussion at the end. That might be a better idea this time. And so if we start off uh with Andrew and then Craig and then David, if that's alright. Um and then after that we'll have to make some decisions about stuff, right. So if you wanna take this."
+ES2002c.sync.678,75.32,75.83,MEE008,ES2002c.S00,no_capture,,1,,0,Sure.
+ES2002c.sync.680,77.19,77.53,MEE008,ES2002c.S00,no_capture,,1,,0,Okay.
+ES2002c.sync.682,83.11,83.55,MEE008,ES2002c.S00,no_capture,,1,,0,Sure.
+ES2002c.sync.15,84.29,84.44,MEE006,ES2002c.S00,no_capture,,1,,0,Yep.
+ES2002c.sync.684,89.19,90.54,MEE008,ES2002c.S00,no_capture,,1,,0,"Yeah, cool."
+ES2002c.sync.686,91.57,93.1,MEE008,ES2002c.S00,no_capture,,1,,0,Why don't I get that?
+ES2002c.sync.688,94.54,94.72,MEE008,ES2002c.S00,no_capture,,1,,0,Hmm.
+ES2002c.sync.195,100.73,101.99,FEE005,ES2002c.S00,no_capture,,1,,0,Screwed in quite tightly.
+ES2002c.sync.197,108.02,130.44,FEE005,ES2002c.S00,no_capture,,1,,0,Uh what did uh how did we leave it with speech recognition now? We did we say we were gonna try maybe incorporate it but we hadn't made a definite decision on that? Right. Oh I should also point out that um the you know the kind of final objective of this meeting is to reach a decision on the concepts of the product. So um that's kind of the end result hopefully.
+ES2002c.sync.17,114.76,114.98,MEE006,ES2002c.S00,no_capture,,1,,0,Mm-hmm.
+ES2002c.sync.690,125.42,126.33,MEE008,ES2002c.S00,no_capture,,1,,0,Okay.
+ES2002c.sync.692,132.04,132.66,MEE008,ES2002c.S00,no_capture,,1,,0,Okay.
+ES2002c.sync.694,134.29,137.44,MEE008,ES2002c.S00,no_capture,,1,,0,Um alright so c is it function F_ eight?
+ES2002c.sync.199,139.19,139.45,FEE005,ES2002c.S00,no_capture,,1,,0,Uh-huh.
+ES2002c.sync.201,140.84,142.21,FEE005,ES2002c.S00,no_capture,,1,,0,Hopefully appear in a wee second.
+ES2002c.sync.696,140.86,141.25,MEE008,ES2002c.S00,no_capture,,1,,0,Hmm.
+ES2002c.sync.698,144.55,147.25,MEE008,ES2002c.S00,no_capture,,1,,0,Come on. I think it's working.
+ES2002c.sync.203,147.68,148.33,FEE005,ES2002c.S00,no_capture,,1,,0,Up there we go.
+ES2002c.sync.700,148.57,152.39,MEE008,ES2002c.S00,no_capture,,1,,0,Okay great s so let me just start this.
+ES2002c.sync.702,156.63,160.33,MEE008,ES2002c.S00,no_capture,,1,,0,Okay great. So um uh s move on.
+ES2002c.sync.704,161.64,170.08,MEE008,ES2002c.S00,no_capture,,1,,0,Uh-huh oh where'd it all go? It's not good. Okay lemme just see where I can find it.
+ES2002c.sync.205,166.06,166.66,FEE005,ES2002c.S00,no_capture,,1,,0,Oh no.
+ES2002c.sync.706,179.59,180.79,MEE008,ES2002c.S01,slide,,1,,0,This looks more like it.
+ES2002c.sync.708,182.46,198.37,MEE008,ES2002c.S01,slide,,1,,0,"I think I just opened up the template. Sorry about that. Okay alright so let's have a look here. Okay so this was the method that um I've taken. Uh basically what I wanna do here, before we get into it uh too far, is I want to show you all the background information I have that I think we need to acknowledge if we want this to be successful."
+ES2002c.sync.207,184.01,184.52,FEE005,ES2002c.S01,slide,,1,,0,Oh right.
+ES2002c.sync.209,187.05,187.89,FEE005,ES2002c.S01,slide,,1,,0,Here we go.
+ES2002c.sync.211,198.74,199.13,FEE005,ES2002c.S01,slide,,1,,0,Okay.
+ES2002c.sync.709,199.16,208.54,MEE008,ES2002c.S01,slide,,2,,0,"And uh and then sorta g go through some of the way that I've dealt with that information, and then sort of bring us all together into it to see sorta see how this fits in with the overall vision."
+ES2002c.sync.710,209.14,234.28,MEE008,ES2002c.S02,slide,,1,,0,"Um so I've tried to take a whole lot of market research and summarise it for us, and then ide identify uh trends that are are sort of in sync and are important to our our uh p project plan that we have so far, and then uh initiate a kind of discussion on design options so that it sorta helps us to to narrow in on on aspects that will inform other uh other elements of the of the project."
+ES2002c.sync.711,234.72,260.72,MEE008,ES2002c.S02,slide,,2,,0,"Does that make sense, tha that sort of strategy? I thought that that will impact on the rest of what we do, so that's why I suggested we get in this. Okay so out of um different uh figures and ratings ob uh of people in general, um consumers in general, the number one thing that was found was that uh the br t television remote control, a fancy look and feel, okay, and not, it specified, not a functional look or or feel, uh b f f fancy."
+ES2002c.sync.213,235.53,235.92,FEE005,ES2002c.S02,slide,,1,,0,Mm-hmm.
+ES2002c.sync.19,235.64,235.89,MEE006,ES2002c.S02,slide,,1,,0,Yep.
+ES2002c.sync.215,239.91,241.14,FEE005,ES2002c.S02,slide,,1,,0,Aye a fair point definitely.
+ES2002c.sync.217,258.92,259.36,FEE005,ES2002c.S03,slide,,1,,0,Okay.
+ES2002c.sync.712,261.11,288.19,MEE008,ES2002c.S03,slide,,1,,0,"Um however, this is where we kinda have to be very, I think, creative about it. Number two was that it be innovative. Okay so that tells me that we have to find a way to be innovative without a adding just unnecessary um sort of functional bits to it. Uh and third priority uh for ease of use, so again that kind of gives us a general picture of how it has to be, um quite user friendly while still having technology."
+ES2002c.sync.713,288.35,297.84,MEE008,ES2002c.S03,slide,,1,,0,"So it I'll just say right away as a bit of a foreshadowing into how we proceed with this in terms of m marketing, is that I think um what we should think about is how the um"
+ES2002c.sync.715,299.95,330.25,MEE008,ES2002c.S03,slide,,1,,0,"about how the innovation uh contributes to the look and feel, and not so much to the functionality of it. For example like when you pick it up and push it like it all lights up or something, you know what I mean, like, or it's got something else to it that just seems innovative because obviously the thing that the message here is ease of use. So how do you make innovation make something more more easy to use? Well that's I guess where we're gonna go with this. Okay then there's the other aspect of the back the the market um"
+ES2002c.sync.221,307.62,308.39,FEE005,ES2002c.S03,slide,,1,,0,Aye right.
+ES2002c.sync.223,313.97,314.37,FEE005,ES2002c.S03,slide,,1,,0,Uh-huh.
+ES2002c.sync.225,325.01,325.47,FEE005,ES2002c.S03,slide,,1,,0,Okay.
+ES2002c.sync.717,331.35,356.15,MEE008,ES2002c.S03,slide,,2,,0,"research I have here is on fashion style, okay, which as we've agreed is a priority. Uh top European fashion trend um that I read about says there's this emerging theme of fruit and vegetables, okay, especially in clothes and furniture. And when I first saw that I thought hmm, well do we want to actually try and think about this trend and how we add something to it, or we get right into it, or we completely steer away from it, do you know what I mean?"
+ES2002c.sync.229,355.89,356.8,FEE005,ES2002c.S04,slide,,1,,0,Okay okay.
+ES2002c.sync.718,356.72,382.42,MEE008,ES2002c.S04,slide,,1,,0,"So my my feeling is that we w do want to observe this trend, but we want to think also about the fact that it sort of has to fit in with something which is not specifically electronics. Um 'cause I think what we're in what we're in is partly sort of home decor, partly something like a computer, um so I think we might wanna be careful about how you know how quickly we create like a remote control in the shape of an apple or something, I think that would be pushing it."
+ES2002c.sync.719,383.17,406.93,MEE008,ES2002c.S04,slide,,1,,0,"And then in terms of m material trends are for things to be soft and spongy and sort of, you might say ergonomic or or friendly to handle, which is which also in indicated that last year this was this was not the case. So um probably a lot of the competition on the market will be still in last year's mode, so if we try and really capitalise on that, I think that'll be in our favour. Um"
+ES2002c.sync.721,409.6,430.91,MEE008,ES2002c.S04,slide,,2,,0,"So these this is the summary of everything. Um style is number one uh thing in the in the market of who we're selling to. Uh innovative design technology's also a must in that it's seen it'd be seen to be uh cutting edge, uh but ease of use t has to be insured throughout. That was like the number three thing. And then at the end there are vibrant natural colours um"
+ES2002c.sync.723,432.05,450.57,MEE008,ES2002c.S05,slide,,1,,0,"that's the way I interpreted it anyway, softness in materials, shape, and function, and so I've written at written at the bottom to give us sort of a context of discussion, Mac iPods, something which is, I'd have to say very high-tech, ten gigabytes, whatever, but when you hold it in your hand there's like no buttons. You know what a Mac iPod is?"
+ES2002c.sync.233,441.76,442.33,FEE005,ES2002c.S05,slide,,1,,0,Mm-hmm.
+ES2002c.sync.235,449.57,451.32,FEE005,ES2002c.S05,slide,,1,,0,"Mm that's true, yeah."
+ES2002c.sync.724,451.04,466.64,MEE008,ES2002c.S05,slide,,1,,0,"I'm thinking however Mac iPod is sort of last year's because it's very hard and sort of glassy and glossy, so I'm thinking if we imagine that we're taking some of the features of a Mac iPod and we're then making it s more of like a more of like a comfortable type of or more of like a"
+ES2002c.sync.726,468.07,470.48,MEE008,ES2002c.S05,slide,,1,,0,maybe more vibrant to friendly thing to have.
+ES2002c.sync.728,471.6,492.14,MEE008,ES2002c.S05,slide,,2,,0,"Um and then so this is w with all that information what I'm what I'm suggesting in this slide here is that we we take these ideas, and as we get into more the more um techni like sort of production side of things, that we think about shape, materials, and themes or series that go throughout. Sort of like a"
+ES2002c.sync.730,494.04,502.25,MEE008,ES2002c.S06,slide,,1,,0,"I dunno like um we think of some kind of a thin theme that unifies it all, that we agree on, uh sorta like a marketing identity. Um"
+ES2002c.sync.732,503.75,524.97,MEE008,ES2002c.S06,slide,,1,,0,"Does that make sense? Yeah. So so like I threw out a few ideas there just to kinda get us thinking along those lines like lemon, lime, I dunno, green colours, pe whatever, it's just an idea, 'cause I'm thinking that some of these ideas will seem quite coherent if we use them in terms of their what people associate this them with in terms of texture, shape, colours, things like that."
+ES2002c.sync.237,525.35,525.81,FEE005,ES2002c.S06,slide,,1,,0,Mm 'kay.
+ES2002c.sync.239,526.87,527.24,FEE005,ES2002c.S06,slide,,1,,0,Great.
+ES2002c.sync.734,526.87,545.28,MEE008,ES2002c.S06,slide,,1,,0,"Like um the ones the ones which I'm most fond of in terms of giving like a theme to it would be like um like lemon or something like that, you know something which is, like you see a lot in in other areas. Like I see lots of websites and things that seem to associate with like lemon and lime and"
+ES2002c.sync.241,545.6,546.05,FEE005,ES2002c.S06,slide,,1,,0,Okay.
+ES2002c.sync.736,545.95,547.92,MEE008,ES2002c.S06,slide,,1,,0,So anyway it's just just an idea.
+ES2002c.sync.243,548.66,549.01,FEE005,ES2002c.S06,slide,,1,,0,Yeah.
+ES2002c.sync.738,549.07,578.31,MEE008,ES2002c.S06,slide,,1,,0,"I'm thinking maybe we could incorporate some of these features into a fairly um into something which is which seems to have something to it which is almost gimmicky because like um like something to do with like lighting within it. Like you know just within the simple sense, when you pick up a phone and touch a button it uh lights up, q usually the buttons light up. How can we build on that? Maybe like it could light up in different colours or something or or people could buy the buy the control and then it comes with different like"
+ES2002c.sync.245,563.45,564.31,FEE005,ES2002c.S06,slide,,1,,0,Ah.
+ES2002c.sync.740,579.96,587.13,MEE008,ES2002c.S06,slide,,1,,0,"covers or something so. Anyway those are that's all I have, but uh hopefully we can we can revisit those ideas when we get into"
+ES2002c.sync.247,581.11,581.52,FEE005,ES2002c.S06,slide,,1,,0,Okay.
+ES2002c.sync.249,583.06,583.64,FEE005,ES2002c.S06,slide,,1,,0,That's great.
+ES2002c.sync.251,586.01,586.35,FEE005,ES2002c.S06,slide,,1,,0,Uh-huh.
+ES2002c.sync.253,588.13,594.27,FEE005,ES2002c.S06,slide,,1,,0,Okay great. Um thank you for that. Uh Craig do you wanna
+ES2002c.sync.744,592.56,592.71,MEE008,ES2002c.S06,slide,,1,,0,Yep.
+ES2002c.sync.255,596.14,598.73,FEE005,ES2002c.S06,slide,,1,,0,uh plug yours in then?
+ES2002c.sync.563,640.72,641.19,MEE007,ES2002c.S07,no_capture,,1,,0,Is it working?
+ES2002c.sync.257,642.06,642.71,FEE005,ES2002c.S07,no_capture,,1,,0,Mm.
+ES2002c.sync.259,645.86,646.75,FEE005,ES2002c.S07,no_capture,,1,,0,Not quite.
+ES2002c.sync.746,646.52,647.42,MEE008,ES2002c.S07,no_capture,,1,,0,Did you press F_ eight?
+ES2002c.sync.25,647.89,649.15,MEE006,ES2002c.S07,no_capture,,1,,0,It's probably not sending.
+ES2002c.sync.27,650.76,651.09,MEE006,ES2002c.S07,no_capture,,1,,0,Yeah.
+ES2002c.sync.261,657.14,658.95,FEE005,ES2002c.S07,no_capture,,1,,0,"Oh something coming now, yeah."
+ES2002c.sync.29,658.05,659.2,MEE006,ES2002c.S07,no_capture,,1,,0,"Yep, there it is."
+ES2002c.sync.263,662.05,662.51,FEE005,ES2002c.S07,no_capture,,1,,0,There we go.
+ES2002c.sync.565,664.93,666.49,MEE007,ES2002c.S07,no_capture,,1,,0,And so think of this concept.
+ES2002c.sync.567,668.45,687.21,MEE007,ES2002c.S07,no_capture,,1,,0,"Um to research it I've um had a look on the the homepage again. It's provided me with more examples of um previously existing c remote controls. Um there's a wee bit of discussion about the other existing ones there, um so I've taken the um suggestions from them and tried to incorporate them into this um"
+ES2002c.sync.569,688.79,698.93,MEE007,ES2002c.S07,no_capture,,1,,0,"So then this we're looking for um suggestions on size th um size of control and the buttons, um the shape of the control, and whereabout the buttons should be located on the control."
+ES2002c.sync.265,699.15,699.53,FEE005,ES2002c.S07,no_capture,,1,,0,Mm.
+ES2002c.sync.571,702.82,708.48,MEE007,ES2002c.S07,no_capture,,1,,0,Um what I found from the research is that most the current controls are just basically big bricks with loads of buttons all over them.
+ES2002c.sync.573,709.61,721.84,MEE007,ES2002c.S07,no_capture,,1,,0,"Um they're not very attractive to look at, and they're not very comfortable to hold, they're I just hold 'em like big bricks, and they're very easily lost. Um they tend to be very dark colours, so if there are shadowy places down the side of couches you can't really see them."
+ES2002c.sync.267,721.56,721.93,FEE005,ES2002c.S07,no_capture,,1,,0,Mm-hmm.
+ES2002c.sync.575,722.82,742.94,MEE007,ES2002c.S08,slide,,1,,0,"Um the the controls themselves tend to use a very inconsistent colour scheme. Um for instance, the stand-by button isn't always red, uh it really should be. It's uh something the user then uh identify with. This is a red switch off, that's how it should be. Um I'm not sure if there's any other examples of that, but something to look out for."
+ES2002c.sync.577,744.69,756.15,MEE007,ES2002c.S08,slide,,1,,0,Um there's a problem that I've I've got couple of preferences for the the end control um I get 'em with the the red colour button for stand-by and s the other examples of that um
+ES2002c.sync.579,757.47,762.94,MEE007,ES2002c.S08,slide,,2,,0,"The buttons should be large. They shouldn't be tiny little things like you get on some mobile phones. They should be easy to press, very comfortable."
+ES2002c.sync.581,764.34,785.69,MEE007,ES2002c.S09,slide,,1,,0,"Um one of the examples given on the homepage was um there's an up and down volume button but both of them have a V_ on them, so the up volume button looks like it should be a down volume button, that's kinda confusing. Um should avoid s things like that. Um if the the corporate colour scheme allows it we should have a very bright colour so that it can be easily identified anywhere."
+ES2002c.sync.269,772.01,772.38,FEE005,ES2002c.S09,slide,,1,,0,Mm-hmm.
+ES2002c.sync.271,786.91,787.35,FEE005,ES2002c.S09,slide,,1,,0,Okay.
+ES2002c.sync.583,786.99,793.08,MEE007,ES2002c.S09,slide,,1,,0,"Um obviously trying trying to avoid being tacky there, but it could um tie-in very easily with your your lime and lemon idea."
+ES2002c.sync.750,792.11,794.79,MEE008,ES2002c.S09,slide,,1,,0,"Yeah. Okay, do we have a corporate colour scheme? I didn't know."
+ES2002c.sync.273,794.57,807.35,FEE005,ES2002c.S09,slide,,1,,0,"I think it's yellow because like the website is yellow and there's a band at the bottom is yellow, so yellow, lemon, you know definitely food for thought there, but keep going and we'll discuss it after."
+ES2002c.sync.752,798.37,798.57,MEE008,ES2002c.S09,slide,,1,,0,Okay.
+ES2002c.sync.31,799.87,802.51,MEE006,ES2002c.S09,slide,,1,,0,And the Play-Doh 's yellow.
+ES2002c.sync.754,800.33,800.69,MEE008,ES2002c.S09,slide,,1,,0,Okay.
+ES2002c.sync.585,801.45,803.33,MEE007,ES2002c.S09,slide,,1,,0,Fantastic.
+ES2002c.sync.756,804.73,805.1,MEE008,ES2002c.S09,slide,,1,,0,Okay.
+ES2002c.sync.587,806.51,807.07,MEE007,ES2002c.S09,slide,,1,,0,Um
+ES2002c.sync.758,806.7,807.01,MEE008,ES2002c.S09,slide,,1,,0,Yeah.
+ES2002c.sync.589,808.53,828.67,MEE007,ES2002c.S09,slide,,2,,0,"any extra features we add beyond the basic ones should be m hidden, they shouldn't be on the um shouldn't be visible without something be opened or some sort of special extra effort. Um if we did decide to go for voice activation there sh should always be a button as alternative, possibly hidden in the the opened up section um making that something is wrong with it or with somebody's voice, maybe they got a cold or"
+ES2002c.sync.275,815.57,815.9,FEE005,ES2002c.S09,slide,,1,,0,Mm-hmm.
+ES2002c.sync.591,830.01,834.54,MEE007,ES2002c.S10,slide,,1,,0,Um we should definitely avoid the big square block look. That's just wrong.
+ES2002c.sync.760,835.29,835.65,MEE008,ES2002c.S10,slide,,1,,0,Mm-hmm.
+ES2002c.sync.277,835.3,835.7,FEE005,ES2002c.S10,slide,,1,,0,Mm 'kay.
+ES2002c.sync.593,836.44,848.98,MEE007,ES2002c.S10,slide,,1,,0,"And um we got an email uh from I think it's the the research department, and they've said th the voice control um can now talk back if you ask it a question. So it sh it could be good to have them um confirm any action you take"
+ES2002c.sync.279,845.55,845.94,FEE005,ES2002c.S10,slide,,1,,0,Mm.
+ES2002c.sync.281,849.75,851.55,FEE005,ES2002c.S10,slide,,1,,0,"Aye that's a good idea, yeah."
+ES2002c.sync.595,849.83,850.98,MEE007,ES2002c.S10,slide,,1,,0,and possibility.
+ES2002c.sync.597,854.06,869.84,MEE007,ES2002c.S10,slide,,1,,0,"Right and these are problems I've had with it. Um I don't know where the slogan should go, or really what the slogan is. I think it's um, fashion into electronics. And we don't know how flexible the colour scheme is. I mean you say you wanted the the corporate colours, but they don't say you know if we can use any other colours at all or"
+ES2002c.sync.283,861.22,861.65,FEE005,ES2002c.S10,slide,,1,,0,Yeah.
+ES2002c.sync.762,868.5,868.85,MEE008,ES2002c.S10,slide,,1,,0,Mm.
+ES2002c.sync.764,870.94,871.31,MEE008,ES2002c.S10,slide,,1,,0,Mm.
+ES2002c.sync.285,871.13,871.84,FEE005,ES2002c.S10,slide,,1,,0,Okay.
+ES2002c.sync.599,874.07,874.44,MEE007,ES2002c.S11,slide,,1,,0,That's it.
+ES2002c.sync.33,874.12,874.52,MEE006,ES2002c.S11,slide,,1,,0,Cool.
+ES2002c.sync.287,874.79,875.29,FEE005,ES2002c.S11,slide,,1,,0,Okay.
+ES2002c.sync.766,875.83,878.29,MEE008,ES2002c.S11,slide,,1,,0,Great. Lots of good information there.
+ES2002c.sync.289,878.6,882.57,FEE005,ES2002c.S11,slide,,1,,0,"Yeah that that was very good, and uh now with David."
+ES2002c.sync.35,878.88,879.25,MEE006,ES2002c.S11,slide,,1,,0,Mm-hmm.
+ES2002c.sync.37,880.97,882.72,MEE006,ES2002c.S11,slide,,1,,0,Mm 'kay um.
+ES2002c.sync.601,896.32,897.02,MEE007,ES2002c.S12,screenshot,presentation_editor,1,,0,I think I'm cool.
+ES2002c.sync.770,899.84,904.12,MEE008,ES2002c.S13,no_capture,,2,,0,"It's a shame the cable wasn't just in the middle of the table, huh? Just um"
+ES2002c.sync.291,902.12,903.62,FEE005,ES2002c.S13,no_capture,,1,,0,"I know it'd be handy, wouldn't it."
+ES2002c.sync.39,915.24,915.86,MEE006,ES2002c.S13,no_capture,,1,,0,Oops.
+ES2002c.sync.293,916.12,919.04,FEE005,ES2002c.S13,no_capture,,1,,0,Do y do you wanna sit in the the line of sight of this um
+ES2002c.sync.41,918.56,922.78,MEE006,ES2002c.S13,no_capture,,1,,0,Yeah okay. Let me just get this going first.
+ES2002c.sync.295,920.53,920.95,FEE005,ES2002c.S13,no_capture,,1,,0,Yeah.
+ES2002c.sync.43,925.09,925.97,MEE006,ES2002c.S13,no_capture,,1,,0,Ah there it is.
+ES2002c.sync.772,947.2,948.27,MEE008,ES2002c.S13,no_capture,,1,,0,"It takes a second, doesn't it?"
+ES2002c.sync.47,954.12,954.97,MEE006,ES2002c.S13,no_capture,,1,,0,"'Kay, that should be it."
+ES2002c.sync.49,957.91,973.12,MEE006,ES2002c.S13,no_capture,,1,,0,"Okay um I guess the same thing again, I started with something very basic. So just so you guys have some idea of what's involved in my process, um and then you can just work through it and we 'll either modify it or start from scratch um depending on what your needs are."
+ES2002c.sync.776,966.43,966.7,MEE008,ES2002c.S13,no_capture,,1,,0,Mm-hmm.
+ES2002c.sync.50,973.68,991.96,MEE006,ES2002c.S14,slide,,2,,0,"Um the components are exactly the same. Um I think, like what you guys said, um the most input that's needed is basically in the user interface. The rest of the components um they do have an impact in terms of cost and complexity. Um like you said time to market was a problem, um and how many components are physically in there in cost."
+ES2002c.sync.301,975.69,976.17,FEE005,ES2002c.S13,no_capture,,1,,0,Mm-hmm.
+ES2002c.sync.51,992.23,1017.52,MEE006,ES2002c.S15,slide,,2,,0,"And the power is basically a factor of that. Um and the lower components, the power, the logic, the transmitter, and the infrared, um they affect you in terms of the size of your device, um and that would have some inte impact on how y I think more how you hold rather than um the actual use using the the remote control because um like we've said we've defined, like we only want the basic things that to be visible, and the rest of them we try to hide."
+ES2002c.sync.778,1017.87,1018.23,MEE008,ES2002c.S15,slide,,1,,0,Mm-hmm.
+ES2002c.sync.52,1017.93,1041.29,MEE006,ES2002c.S15,slide,,1,,0,"So um you know it's just a matter of working out space. So I guess three things, um cost, um complexity, and the size. These are the three things that um will have an impact on you. So just go through it in the components. Um these are the options that are available to you, um I'm not very sure about the voice thing 'cause I got another email and it was in fact quite sketchy on what n the voice options are."
+ES2002c.sync.605,1041.23,1041.45,MEE007,ES2002c.S15,slide,,1,,0,Right.
+ES2002c.sync.53,1041.73,1058.45,MEE006,ES2002c.S15,slide,,2,,0,"Um it said it could talk to you, but it never said anything about being able to listen. I it said something about a sensor but never clarified that. So maybe if you well I could see the other email that they sent you, um 'cause they got back to me with like different requirements, or different offerings of what components availa"
+ES2002c.sync.780,1047.99,1048.35,MEE008,ES2002c.S15,slide,,1,,0,Mm.
+ES2002c.sync.303,1048.22,1048.67,FEE005,ES2002c.S15,slide,,1,,0,Hmm.
+ES2002c.sync.54,1058.51,1068.69,MEE006,ES2002c.S16,slide,,1,,0,"Okay so your basic components are buttons, okay and you have a wheel available, like a mouse scroll wheel, okay there's an L_C_D_ display, um I think these are quite standard things."
+ES2002c.sync.607,1058.92,1059.11,MEE007,ES2002c.S16,slide,,1,,0,Right.
+ES2002c.sync.305,1060.78,1061.13,FEE005,ES2002c.S16,slide,,1,,0,Mm.
+ES2002c.sync.782,1063.52,1063.79,MEE008,ES2002c.S16,slide,,1,,0,Mm-hmm.
+ES2002c.sync.786,1068.95,1069.76,MEE008,ES2002c.S16,slide,,1,,0,"They're standard, aren't they?"
+ES2002c.sync.56,1070.14,1089.35,MEE006,ES2002c.S16,slide,,1,,0,"No um they're well in the sense that these are all the options available for you. I'll explain to you the complexity and the cost thing again a bit later. Okay um then there's um how the case actually looks. It can actually be flat or it can be curved, um and then the different types of materials that you can use, um I don't think you can use them in a combination,"
+ES2002c.sync.788,1076.37,1076.68,MEE008,ES2002c.S16,slide,,1,,0,Yeah.
+ES2002c.sync.307,1090.27,1090.72,FEE005,ES2002c.S16,slide,,1,,0,Mm-hmm.
+ES2002c.sync.58,1090.69,1095.43,MEE006,ES2002c.S16,slide,,1,,0,"um but um I could check back for you, but I don't think you can actually use them in a combination."
+ES2002c.sync.309,1094.87,1097.28,FEE005,ES2002c.S16,slide,,2,,0,We you couldn't have like plastic and rubber?
+ES2002c.sync.60,1097.83,1118.96,MEE006,ES2002c.S17,slide,,1,,0,"Um I think plastic and rubber would be fine, but plastic, rubber, and wood, I wasn't I'm not very sure about the titanium. They had some restrictions on using the rubber and the titanium. Um the rubber was a restriction on the kind of power source you could use, but the titanium had a different kind of things on the shape of the thing, so I think that there is some restriction on um"
+ES2002c.sync.311,1104.19,1104.67,FEE005,ES2002c.S17,slide,,1,,0,Yeah.
+ES2002c.sync.790,1105.48,1105.84,MEE008,ES2002c.S17,slide,,1,,0,Hmm.
+ES2002c.sync.313,1107.53,1107.9,FEE005,ES2002c.S17,slide,,1,,0,Mm 'kay.
+ES2002c.sync.315,1115.29,1115.62,FEE005,ES2002c.S17,slide,,1,,0,Okay.
+ES2002c.sync.61,1119.2,1141.36,MEE006,ES2002c.S17,slide,,1,,0,"I think you could probably group plastic and rubber together, wood and titanium, but you know it might be easier from a cost perspective and a complexity just to use one. You know as opposed to two. Um and the other components are logic chips, um again I'll I'll go back to the component chips. The com how complex or how easy the logic is, it depends on how many functions you have on the on the unit"
+ES2002c.sync.317,1121.41,1121.9,FEE005,ES2002c.S17,slide,,1,,0,Mm-hmm.
+ES2002c.sync.792,1126.31,1126.58,MEE008,ES2002c.S17,slide,,1,,0,Mm-hmm.
+ES2002c.sync.794,1127.77,1129.26,MEE008,ES2002c.S17,slide,,1,,0,Mm-hmm. Mm-hmm.
+ES2002c.sync.62,1141.63,1178.99,MEE006,ES2002c.S19,slide,,4,,0,"um and that impacts cost. Um I don't think the logic chip has a issue about size 'cause they should be about the same size. Power consumption should be about the same. Um I think the main impact is complexity, um and the other thing is um the power options. Um the first one is a standard battery. Okay the second one I think is more of a gimmick then actually a useable thing, it's a wind-up you know, a crank. Yeah but that that might be something I think that's more of a look and feel decision because I don't think you can have one power source if you're using the alternative power sources."
+ES2002c.sync.796,1143.6,1143.87,MEE008,ES2002c.S17,slide,,1,,0,Mm-hmm.
+ES2002c.sync.798,1146.19,1146.51,MEE008,ES2002c.S17,slide,,1,,0,Mm-hmm.
+ES2002c.sync.800,1149.97,1150.1,MEE008,ES2002c.S18,slide,,1,,0,Hmm.
+ES2002c.sync.321,1166.42,1168.04,FEE005,ES2002c.S19,slide,,1,,0,I'll clear one of these things for you.
+ES2002c.sync.323,1168.76,1170.28,FEE005,ES2002c.S19,slide,,1,,0,Just by moving it yeah.
+ES2002c.sync.802,1168.85,1169.4,MEE008,ES2002c.S19,slide,,1,,0,Hmm.
+ES2002c.sync.63,1179.41,1193.02,MEE006,ES2002c.S20,slide,,1,,0,"I think whatever it is you still need a battery 'cause I don't think anybody wants to keep doing one thing. Okay the other ones are a solar powered cell, which may not be a great idea in Europe or any country that has seasons 'cause half the year you'd be dead."
+ES2002c.sync.325,1181.38,1181.68,FEE005,ES2002c.S20,slide,,1,,0,Mm.
+ES2002c.sync.804,1183.56,1183.92,MEE008,ES2002c.S20,slide,,1,,0,No.
+ES2002c.sync.806,1185.16,1185.34,MEE008,ES2002c.S20,slide,,1,,0,Yeah.
+ES2002c.sync.64,1193.25,1222.21,MEE006,ES2002c.S20,slide,,1,,0,"So like what I said, you probably need like a battery and something else. Um and the kinetic one I guess for me is the most interesting one because it's movement and people like to fiddle with their and it's a nice sales gimmick I think. From a marketing gimmick it it's a technology thing, it's a shake it it doesn't work, shake it, knock it or something. You know you know you have you had those balls, you know those stress balls where you bounce the ball and it and it lights up and it goes, you know that might be a gimmick combined with rubber."
+ES2002c.sync.808,1195.73,1196.13,MEE008,ES2002c.S20,slide,,1,,0,Mm-hmm.
+ES2002c.sync.327,1196.48,1197.84,FEE005,ES2002c.S20,slide,,1,,0,Mm-hmm.
+ES2002c.sync.329,1203.55,1204.0,FEE005,ES2002c.S20,slide,,1,,0,Mm.
+ES2002c.sync.810,1206.11,1206.52,MEE008,ES2002c.S20,slide,,1,,0,Mm-hmm.
+ES2002c.sync.331,1212.53,1214.57,FEE005,ES2002c.S20,slide,,1,,0,"W yeah. Uh yeah yeah, I see."
+ES2002c.sync.812,1212.59,1212.8,MEE008,ES2002c.S20,slide,,1,,0,Hmm.
+ES2002c.sync.814,1215.17,1215.51,MEE008,ES2002c.S20,slide,,1,,0,Yeah.
+ES2002c.sync.818,1221.6,1221.8,MEE008,ES2002c.S20,slide,,1,,0,Hmm.
+ES2002c.sync.65,1222.58,1249.37,MEE006,ES2002c.S20,slide,,1,,0,"You know just to if you get frustrated wi remote control you can throw it, kind of you know just uh you know um so. Um okay my from my role, I don't think that personal preferences but role preferences, I think um something comfortable to hold, um small and slim I guess that's more in the sense of small and slim in terms of comfortable not so small you can't, you know like a phone or something, too small phone."
+ES2002c.sync.335,1223.34,1223.77,FEE005,ES2002c.S20,slide,,1,,0,Yeah.
+ES2002c.sync.820,1227.41,1227.57,MEE008,ES2002c.S20,slide,,1,,0,Hmm.
+ES2002c.sync.337,1227.54,1228.69,FEE005,ES2002c.S20,slide,,1,,0,I know what you mean yeah.
+ES2002c.sync.822,1240.26,1240.66,MEE008,ES2002c.S20,slide,,1,,0,Mm-hmm.
+ES2002c.sync.339,1248.09,1248.49,FEE005,ES2002c.S20,slide,,1,,0,Mm-hmm.
+ES2002c.sync.66,1249.78,1271.36,MEE006,ES2002c.S21,slide,,2,,0,Um and the other thing is from a production point of view um the less components we use and the simpler the components means you reduce your cost and you increase your profit. Um and also the time to market and the complexity of developing designing and debugging it um so. Um okay let me just go back and talk about some of the restrictions. Um
+ES2002c.sync.341,1258.71,1259.08,FEE005,ES2002c.S21,slide,,1,,0,Mm-hmm.
+ES2002c.sync.824,1263.2,1264.53,MEE008,ES2002c.S21,slide,,1,,0,Mm-hmm mm-hmm mm-hmm.
+ES2002c.sync.826,1265.97,1266.24,MEE008,ES2002c.S21,slide,,1,,0,Mm-hmm.
+ES2002c.sync.68,1272.77,1300.04,MEE006,ES2002c.S21,slide,,2,,0,"The user interface restrictions basically means that if you use more complicated features, like the buttons are standard okay, the L_C_D_ panel and the scroll wheel you need more complicated logic. Um the case okay with a rubber case you can't have the solar panels. Okay with the titanium case, let me just check that um, titanium case can't be curved, it has to be square."
+ES2002c.sync.343,1283.0,1283.46,FEE005,ES2002c.S21,slide,,1,,0,Mm.
+ES2002c.sync.345,1300.01,1300.4,FEE005,ES2002c.S22,slide,,1,,0,Okay.
+ES2002c.sync.69,1300.64,1318.95,MEE006,ES2002c.S23,slide,,2,,0,"Okay um there's no restriction on the plastic, and it can't be curved on the wood. So that's again, I don't think you can use them in a combination, um especially the titanium I I suspect they're very fixed to a particular need. So um mixing them may not be a good idea um yep. That's it."
+ES2002c.sync.830,1302.79,1304.71,MEE008,ES2002c.S23,slide,,1,,0,It can't be curved. Okay.
+ES2002c.sync.347,1308.71,1309.09,FEE005,ES2002c.S23,slide,,1,,0,Okay.
+ES2002c.sync.349,1311.6,1312.17,FEE005,ES2002c.S23,slide,,1,,0,Right.
+ES2002c.sync.351,1316.85,1317.27,FEE005,ES2002c.S23,slide,,1,,0,Okay.
+ES2002c.sync.353,1318.44,1319.67,FEE005,ES2002c.S23,slide,,1,,0,Right can I
+ES2002c.sync.832,1318.58,1321.51,MEE008,ES2002c.S23,slide,,1,,0,Uh question on can I ask a question?
+ES2002c.sync.355,1321.37,1328.7,FEE005,ES2002c.S23,slide,,1,,0,Yeah well yeah it's just I'm quite keen to get the discussion going with the time we've left so but yeah you c ask away.
+ES2002c.sync.834,1326.32,1326.57,MEE008,ES2002c.S23,slide,,1,,0,Okay.
+ES2002c.sync.836,1327.92,1333.07,MEE008,ES2002c.S23,slide,,1,,0,Can we uh power a light in this? Can we get a strong enough battery to power a light?
+ES2002c.sync.71,1333.28,1340.34,MEE006,ES2002c.S23,slide,,1,,0,"Um I think we could because the L_C_D_ panel requires power, and the L_C_D_ is a form of a light so that"
+ES2002c.sync.357,1339.11,1339.53,FEE005,ES2002c.S23,slide,,1,,0,Mm.
+ES2002c.sync.838,1339.12,1339.38,MEE008,ES2002c.S23,slide,,1,,0,Okay.
+ES2002c.sync.840,1340.16,1343.77,MEE008,ES2002c.S23,slide,,1,,0,So maybe one of the things we can just try and include is a really good battery.
+ES2002c.sync.359,1344.68,1347.06,FEE005,ES2002c.S23,slide,,1,,0,Why what kind of light do you want are you thinking of?
+ES2002c.sync.842,1346.74,1347.28,MEE008,ES2002c.S23,slide,,1,,0,Well
+ES2002c.sync.844,1348.36,1349.8,MEE008,ES2002c.S23,slide,,1,,0,I mean I'm thinking it might be
+ES2002c.sync.846,1351.3,1365.75,MEE008,ES2002c.S23,slide,,1,,0,"That for uh this to be a high-tech thing it's gonna have to have something high-tech about it and that's gonna take battery power, and to make that to make that a realistic goal I think one of the issues that will come up later is, can the battery power it?"
+ES2002c.sync.361,1353.43,1353.84,FEE005,ES2002c.S23,slide,,1,,0,Uh-huh.
+ES2002c.sync.363,1356.05,1356.41,FEE005,ES2002c.S23,slide,,1,,0,Yeah.
+ES2002c.sync.73,1364.68,1375.5,MEE006,ES2002c.S23,slide,,1,,0,"Are you thinking are you thinking of of a light in the sense of um a light light, or a light in the sense of it glows kind of you know Frankenstein, it's alive."
+ES2002c.sync.848,1371.73,1374.08,MEE008,ES2002c.S23,slide,,1,,0,Illuminate the buttons. Yeah it glows.
+ES2002c.sync.850,1375.0,1390.63,MEE008,ES2002c.S23,slide,,1,,0,"Well m I'm thinking along the lines of you're you're in the dark watching a D_V_D_ and you um you find the thing in the dark and you go like this, and that's what everybody does. Oh where's the volume button in the dark, and uh y you just touch it, or you just pick it up, and it lights up or something."
+ES2002c.sync.75,1379.04,1379.39,MEE006,ES2002c.S23,slide,,1,,0,Okay.
+ES2002c.sync.365,1386.06,1386.66,FEE005,ES2002c.S23,slide,,1,,0,Yeah yeah yeah.
+ES2002c.sync.77,1386.42,1386.8,MEE006,ES2002c.S23,slide,,1,,0,Okay.
+ES2002c.sync.367,1390.65,1394.33,FEE005,ES2002c.S23,slide,,1,,0,"Like a phone yeah, like the backlight in a phone. Okay cool."
+ES2002c.sync.79,1391.38,1391.72,MEE006,ES2002c.S23,slide,,1,,0,Okay.
+ES2002c.sync.852,1391.73,1393.07,MEE008,ES2002c.S23,slide,,1,,0,"Like a phone, yeah yeah."
+ES2002c.sync.854,1394.12,1404.5,MEE008,ES2002c.S23,slide,,1,,0,"Whereas with phones, people charge them once a week. We're gonna need to put in a really good battery so people don't have to charge their r remote control every few days."
+ES2002c.sync.369,1396.96,1397.47,FEE005,ES2002c.S23,slide,,1,,0,Yeah.
+ES2002c.sync.81,1404.39,1410.12,MEE006,ES2002c.S23,slide,,1,,0,"Um that's why I think the option of the the kinetic thing which basically means as long as you shake it like a watch, like an automatic watch"
+ES2002c.sync.856,1409.38,1411.26,MEE008,ES2002c.S23,slide,,1,,0,But are people gonna wanna shake their movie controller?
+ES2002c.sync.371,1409.77,1410.07,FEE005,ES2002c.S23,slide,,1,,0,Mm.
+ES2002c.sync.83,1411.56,1425.69,MEE006,ES2002c.S23,slide,,1,,0,"um it's probably sensitive enough when you fiddle it. So you could trigger that to a light, like I said the bouncing ball thing, or you could trigger that to use that to power the light as opposed to so when they pick it up, right, and then that that sorta triggers the"
+ES2002c.sync.858,1414.29,1414.53,MEE008,ES2002c.S23,slide,,1,,0,Right.
+ES2002c.sync.860,1415.48,1415.77,MEE008,ES2002c.S23,slide,,1,,0,Sure.
+ES2002c.sync.373,1415.54,1415.89,FEE005,ES2002c.S23,slide,,1,,0,Mm.
+ES2002c.sync.375,1418.8,1419.2,FEE005,ES2002c.S23,slide,,1,,0,Okay.
+ES2002c.sync.862,1420.81,1421.13,MEE008,ES2002c.S23,slide,,1,,0,Okay.
+ES2002c.sync.864,1422.04,1422.27,MEE008,ES2002c.S23,slide,,1,,0,Right.
+ES2002c.sync.377,1423.8,1424.27,FEE005,ES2002c.S23,slide,,1,,0,Okay.
+ES2002c.sync.866,1425.23,1425.47,MEE008,ES2002c.S23,slide,,1,,0,Mm-hmm.
+ES2002c.sync.379,1425.97,1448.44,FEE005,ES2002c.S23,slide,,1,,0,"Right okay um well let's just go right back to the marketing ideas for a start, and just giving an id idea on the time, we've got about fifteen minutes to play with at most. So um yeah so just t to bear in mind that the ultimate goal of this meeting is to reach an decision on the the the concepts of the product."
+ES2002c.sync.85,1427.07,1427.92,MEE006,ES2002c.S23,slide,,1,,0,glowingness.
+ES2002c.sync.868,1428.02,1429.01,MEE008,ES2002c.S23,slide,,1,,0,"Okay, great."
+ES2002c.sync.870,1438.11,1438.39,MEE008,ES2002c.S23,slide,,1,,0,Okay.
+ES2002c.sync.380,1448.82,1459.98,FEE005,ES2002c.S23,slide,,1,,0,"So back to your idea about um incorporating the idea of like fruit and veg, and the corporate colour, and things like that. Um I mean what does everybody think about"
+ES2002c.sync.872,1448.94,1449.22,MEE008,ES2002c.S23,slide,,1,,0,Okay.
+ES2002c.sync.874,1454.07,1454.26,MEE008,ES2002c.S23,slide,,1,,0,Yeah.
+ES2002c.sync.876,1456.3,1456.53,MEE008,ES2002c.S23,slide,,1,,0,Yeah.
+ES2002c.sync.382,1462.24,1468.84,FEE005,ES2002c.S24,blank,,1,,0,"Does anybody have any ideas of about how we can fit all that in together? I mean that's kind of the user interface type of thing, what are your thoughts on that?"
+ES2002c.sync.615,1469.46,1479.09,MEE007,ES2002c.S24,blank,,1,,0,Um I think we could go for like um maybe not a p a fruit shape but a very sort of curvy type shape. Um you could have the same sort of texture and colour as a fruit.
+ES2002c.sync.384,1479.62,1486.07,FEE005,ES2002c.S24,blank,,1,,0,"So maybe do y are we thinking something that like s could sit in your hand comfortably, or do you th you'd hold onto comfortably or"
+ES2002c.sync.617,1486.44,1489.52,MEE007,ES2002c.S24,blank,,1,,0,"Um probably something that s sits in your hand comfortably, sort of feels right in your hand."
+ES2002c.sync.386,1488.53,1500.53,FEE005,ES2002c.S24,blank,,1,,0,"So something quite curvy? Okay um right okay. Colour-wise I mean you made a re uh was it you or uh I can't remember who made the point about how if you've a nice bright colour you'll not lose it, was that"
+ES2002c.sync.388,1501.72,1514.52,FEE005,ES2002c.S24,blank,,1,,0,"Whose about how if you have a bright colour you'll not lose it so much. Um and when the corporate colour is yellow, I mean maybe we could think about about the colour of the whole product being yellow I don't know. Um"
+ES2002c.sync.87,1501.75,1502.47,MEE006,ES2002c.S24,blank,,1,,0,I think he made that.
+ES2002c.sync.878,1501.81,1502.18,MEE008,ES2002c.S24,blank,,1,,0,What's that?
+ES2002c.sync.880,1505.25,1505.6,MEE008,ES2002c.S24,blank,,1,,0,Yeah.
+ES2002c.sync.882,1511.94,1512.3,MEE008,ES2002c.S24,blank,,1,,0,Okay.
+ES2002c.sync.390,1516.09,1523.83,FEE005,ES2002c.S24,blank,,1,,0,And then obviously the uh the materials when it has anybody got like an overall picture in their mind about what what might work?
+ES2002c.sync.884,1524.73,1551.22,MEE008,ES2002c.S24,blank,,1,,0,"Well I mean I'm thinking that what we need to do is have something that kind of unifies a lot of the different concepts, and if we think that what we are w our number one marketing motive is um the look and feel. So for the look and feel to seem coherent and not just sorta bits and bits and pieces of of concept and technology or or whatever or fashion, then we should have it kind of come back to one thing that we kind of all sorta can visualize."
+ES2002c.sync.392,1524.83,1525.24,FEE005,ES2002c.S24,blank,,1,,0,That's all.
+ES2002c.sync.394,1530.34,1530.77,FEE005,ES2002c.S24,blank,,1,,0,Mm-hmm.
+ES2002c.sync.396,1537.7,1538.0,FEE005,ES2002c.S24,blank,,1,,0,Mm-hmm.
+ES2002c.sync.885,1551.64,1574.58,MEE008,ES2002c.S24,blank,,1,,0,"Um maybe what we could do is t th think about a concept which touches b back to the on the um the colour, you said company colour yellow. I mean if we think of something, like I was saying also lime and lemon you know, what can we come up with something where we we try and associate it with with like the series. We just come up with something like that we kind of use it as a theme to inspire the"
+ES2002c.sync.398,1561.2,1561.5,FEE005,ES2002c.S24,blank,,1,,0,Mm-hmm.
+ES2002c.sync.400,1565.06,1565.47,FEE005,ES2002c.S24,blank,,1,,0,Mm-hmm.
+ES2002c.sync.402,1575.39,1575.92,FEE005,ES2002c.S24,blank,,1,,0,Okay.
+ES2002c.sync.887,1575.89,1576.55,MEE008,ES2002c.S24,blank,,1,,0,shapes and things.
+ES2002c.sync.404,1577.56,1578.13,FEE005,ES2002c.S24,blank,,1,,0,Right.
+ES2002c.sync.89,1578.71,1589.17,MEE006,ES2002c.S24,blank,,1,,0,Is there a particular shape that you're interested in? Like does marketing have any research on does it need to be long? Does it need with a square thing wha
+ES2002c.sync.406,1587.82,1590.33,FEE005,ES2002c.S24,blank,,1,,0,Oh you know like in circular in shape or
+ES2002c.sync.91,1590.47,1593.44,MEE006,ES2002c.S24,blank,,1,,0,Yeah 'cause that will n help narrow down the choice of
+ES2002c.sync.891,1593.41,1593.73,MEE008,ES2002c.S24,blank,,1,,0,Yeah.
+ES2002c.sync.408,1593.96,1610.73,FEE005,ES2002c.S24,blank,,1,,0,"Choice of material yeah. 'Cause I I I was kinda thinking about as well you know how you get these shock resistant mobile phones, and they're plastic but then also have like rubber on the outside, and it kinda feels it feels kind of warmer to the touch. It feels a bit more comfortable, and maybe we could incorporate plastic and rubber"
+ES2002c.sync.93,1594.51,1598.22,MEE006,ES2002c.S24,blank,,1,,0,"Like fruit. I'm thinking fruits in my head, but that's tacky."
+ES2002c.sync.621,1596.02,1596.62,MEE007,ES2002c.S24,blank,,1,,0,See I'm
+ES2002c.sync.893,1607.17,1607.42,MEE008,ES2002c.S24,blank,,1,,0,Yeah.
+ES2002c.sync.409,1611.36,1623.35,FEE005,ES2002c.S24,blank,,1,,0,"into it. And then then we could have curved shapes, 'cause wood or titanium, yeah, it's gonna have to be boxy and rectangular and I think we might be moving away from that you know so um"
+ES2002c.sync.411,1625.86,1630.78,FEE005,ES2002c.S24,blank,,1,,0,Well I'm do we really want it in like the shape of a lemon or no I don't think we do either.
+ES2002c.sync.895,1628.7,1634.73,MEE008,ES2002c.S24,blank,,1,,0,No no no not at all. It's more more just that we we think about like
+ES2002c.sync.897,1636.08,1641.81,MEE008,ES2002c.S24,blank,,1,,0,"what it is we're trying to achieve, so and then we have one one sorta theme that we stick with. Do you know what I mean?"
+ES2002c.sync.413,1641.28,1647.01,FEE005,ES2002c.S24,blank,,1,,0,Okay right well um so thoughts about the actual shape of the thing.
+ES2002c.sync.623,1648.02,1649.89,MEE007,ES2002c.S24,blank,,1,,0,I'd quite like a sort of uh snowman type shape.
+ES2002c.sync.415,1650.05,1651.01,FEE005,ES2002c.S24,blank,,1,,0,A snowman shape?
+ES2002c.sync.625,1651.24,1657.01,MEE007,ES2002c.S24,blank,,1,,0,"Um so a p sort of larger bit sits in your hand, and then you got maybe another bubble at the top for just any other function you need."
+ES2002c.sync.417,1653.14,1653.49,FEE005,ES2002c.S24,blank,,1,,0,Uh-huh.
+ES2002c.sync.419,1657.6,1659.76,FEE005,ES2002c.S24,blank,,1,,0,"That's quite a distinctive shape, that would be good wouldn't it."
+ES2002c.sync.901,1657.81,1659.14,MEE008,ES2002c.S24,blank,,1,,0,"Right, sure."
+ES2002c.sync.903,1660.88,1661.17,MEE008,ES2002c.S24,blank,,1,,0,Yeah.
+ES2002c.sync.421,1661.27,1664.09,FEE005,ES2002c.S24,blank,,1,,0,Yeah so yeah should we go with that?
+ES2002c.sync.905,1664.45,1668.97,MEE008,ES2002c.S24,blank,,1,,0,Um can we yeah like to and wha like do you have a
+ES2002c.sync.423,1669.99,1671.27,FEE005,ES2002c.S24,blank,,1,,0,Do you wanna draw it on the board?
+ES2002c.sync.907,1670.31,1672.8,MEE008,ES2002c.S24,blank,,1,,0,Can you like yeah just t we can visualize it.
+ES2002c.sync.629,1690.79,1700.35,MEE007,ES2002c.S24,blank,,1,yes,3,Um something like that um you got two groups there um maybe it could fold up and you get a third group inside or uh you have volume controls about there.
+ES2002c.sync.909,1696.19,1696.52,MEE008,ES2002c.S24,blank,,1,yes,3,Okay.
+ES2002c.sync.425,1696.24,1697.49,FEE005,ES2002c.S24,blank,,1,yes,3,Ooh that'd be good.
+ES2002c.sync.911,1700.74,1701.03,MEE008,ES2002c.S24,blank,,1,,6,Okay.
+ES2002c.sync.427,1701.14,1701.72,FEE005,ES2002c.S24,blank,,1,,6,Mm-hmm.
+ES2002c.sync.913,1703.18,1703.31,MEE008,ES2002c.S24,blank,,1,,6,Yep.
+ES2002c.sync.429,1703.76,1707.93,FEE005,ES2002c.S24,blank,,1,,6,So call it the snowman-shape trademark.
+ES2002c.sync.431,1711.94,1721.47,FEE005,ES2002c.S24,blank,,1,,6,"Yeah that's cool. Um and I mean colour-wise what does everybody think? I think it is quite important to get yellow in there somewhere. I mean do you want the whole thing yellow, maybe like yellow and white do you want something"
+ES2002c.sync.915,1721.1,1721.48,MEE008,ES2002c.S24,blank,,1,,6,Mm.
+ES2002c.sync.631,1722.72,1729.8,MEE007,ES2002c.S24,blank,,1,,6,"So I reckon it'd look quite nice if we just had um this here, had a sorta background yellow, and then have sort of a nice bold colour for the buttons."
+ES2002c.sync.433,1727.14,1727.53,FEE005,ES2002c.S24,blank,,1,,6,Uh-huh.
+ES2002c.sync.435,1730.08,1754.85,FEE005,ES2002c.S24,blank,,1,,6,"Okay cool. Um and also I mean how are we going to incorporate the slogan in? The fact that it talks to you, I mean it might be quite cool if when you first start using it it says, what is it, putting fashion into electronics or something, I dunno. Or when you like or if you turn it off or something if it can speak if it could actually say the slogan it might be a bit more powerful than just having it written on it somewhere. I d I d any thoughts on that at all?"
+ES2002c.sync.633,1747.44,1748.41,MEE007,ES2002c.S24,blank,,1,,6,I think that might scare me.
+ES2002c.sync.635,1755.47,1758.83,MEE007,ES2002c.S24,blank,,1,,6,I think that'd probably scare me. You turn it on your control possessed s.
+ES2002c.sync.437,1758.34,1771.44,FEE005,ES2002c.S24,blank,,1,,6,"I know. Um unless an a I mean if you also would that work if we wanted to incorporate um an L_C_D_ display, where would we put that? Would we put that on the inside or"
+ES2002c.sync.637,1772.8,1773.31,MEE007,ES2002c.S24,blank,,1,,6,Um
+ES2002c.sync.95,1773.29,1777.12,MEE006,ES2002c.S24,blank,,1,,6,Do we need an L_C_D_ display? What what's the functionality of that?
+ES2002c.sync.439,1776.61,1780.31,FEE005,ES2002c.S24,blank,,1,,6,"It's bound to increase the cost of it a lot, I would've thought."
+ES2002c.sync.97,1779.2,1787.16,MEE006,ES2002c.S24,blank,,1,,6,Yeah but the question is what are we using it what would we what would we achieve from it? Putting in lights is cheap but putting in an L_C_D_ panel just to make it glow is a bit of a
+ES2002c.sync.919,1780.25,1780.99,MEE008,ES2002c.S24,blank,,1,,6,What would it achieve?
+ES2002c.sync.921,1783.29,1783.57,MEE008,ES2002c.S24,blank,,1,,6,Well
+ES2002c.sync.923,1785.21,1802.36,MEE008,ES2002c.S24,blank,,1,,6,"L_C_ well I'd when you used to mention the L_C_D_ I'd think I wonder what that would be about. And the th the thing I could see it helping with would be if it was somehow connected with um listings. So as you scroll through, 'cause we said we might have a jog dial, so as you scroll through your stations you can y it actually tells you what it is."
+ES2002c.sync.441,1795.0,1795.47,FEE005,ES2002c.S24,blank,,1,,6,Yeah.
+ES2002c.sync.99,1797.93,1798.33,MEE006,ES2002c.S24,blank,,1,,6,Mm-hmm.
+ES2002c.sync.101,1802.2,1812.3,MEE006,ES2002c.S24,blank,,1,,6,"I think that will be a problem because we don't have an input device to get the listings into it, so um it's a bit nuts to get the Monday Tuesday Wednesday you know."
+ES2002c.sync.925,1806.57,1807.2,MEE008,ES2002c.S24,blank,,1,,6,"Right, okay."
+ES2002c.sync.443,1807.2,1808.76,FEE005,ES2002c.S24,blank,,1,,6,Mm oh yeah that's true.
+ES2002c.sync.445,1809.38,1809.86,FEE005,ES2002c.S24,blank,,1,,6,Yeah.
+ES2002c.sync.447,1810.68,1813.7,FEE005,ES2002c.S24,blank,,1,,6,So so no need for an L_C_D_ display?
+ES2002c.sync.927,1810.99,1812.43,MEE008,ES2002c.S24,blank,,1,,6,Mm-hmm. Mm-hmm.
+ES2002c.sync.103,1813.49,1836.47,MEE006,ES2002c.S24,blank,,1,,6,"Um I I'm not saying there's no need for an L_C_D_ display, but um it's what's what what would it tell the user, 'cause the L_C_D_ tends to be an output as uh as opposed to an input so um does the remote control need to talk back to the user? We have the option of the speaker as well the sa the same thing goes for the speaker, is there a need for the remote control to to talk back?"
+ES2002c.sync.449,1816.65,1818.45,FEE005,ES2002c.S24,blank,,1,,6,I think that would make it very complex.
+ES2002c.sync.451,1821.23,1821.72,FEE005,ES2002c.S24,blank,,1,,6,Yeah.
+ES2002c.sync.453,1822.79,1823.41,FEE005,ES2002c.S24,blank,,1,,6,Yeah.
+ES2002c.sync.929,1827.99,1828.88,MEE008,ES2002c.S24,blank,,1,,6,Mm not real
+ES2002c.sync.455,1834.26,1838.58,FEE005,ES2002c.S24,blank,,1,,6,"I don't know if there is really, no um"
+ES2002c.sync.933,1834.32,1834.76,MEE008,ES2002c.S24,blank,,1,,6,Mm-hmm.
+ES2002c.sync.639,1836.16,1836.65,MEE007,ES2002c.S24,blank,,1,,6,Nah.
+ES2002c.sync.105,1838.01,1838.96,MEE006,ES2002c.S24,blank,,1,,6,Um
+ES2002c.sync.457,1839.59,1843.28,FEE005,ES2002c.S24,blank,,1,,6,I would say no need for a talk-back. Uh does anybody disagree with that?
+ES2002c.sync.935,1844.4,1844.66,MEE008,ES2002c.S24,blank,,1,,6,No.
+ES2002c.sync.107,1844.5,1852.33,MEE006,ES2002c.S24,blank,,1,,6,You could put a game on it. When the T_V_ dies you can play with the remote control.
+ES2002c.sync.459,1844.68,1848.54,FEE005,ES2002c.S24,blank,,1,,6,No? Easy.
+ES2002c.sync.939,1850.66,1851.55,MEE008,ES2002c.S24,blank,,1,,6,Mm mm.
+ES2002c.sync.461,1850.9,1864.26,FEE005,ES2002c.S24,blank,,1,,6,"Okay um right so you're gonna have the three different sets of of functionalities, um I mean do you wanna group them into s head of the snowman, body of the snowman, inside of the snowman, is that what you're thinking?"
+ES2002c.sync.643,1864.41,1874.06,MEE007,ES2002c.S24,blank,,1,,6,"Um well I think the advanced ones the the ones you don't usually use could be hid inside. B um I think the we had were fairly basic ones, they'd have to go on the the front somewhere."
+ES2002c.sync.463,1869.18,1869.66,FEE005,ES2002c.S24,blank,,1,,6,Okay.
+ES2002c.sync.465,1874.38,1880.13,FEE005,ES2002c.S24,blank,,1,,6,Okay right um what else do you need to talk about?
+ES2002c.sync.941,1880.04,1881.67,MEE008,ES2002c.S24,blank,,1,,6,Well i I was just
+ES2002c.sync.109,1881.12,1890.93,MEE006,ES2002c.S24,blank,,1,,6,Where would you physically position the buttons? Um I think that that has some impact on on on many things. Um maybe you wanna draw onto the
+ES2002c.sync.943,1885.96,1886.36,MEE008,ES2002c.S24,blank,,1,,6,Yeah.
+ES2002c.sync.945,1887.67,1887.88,MEE008,ES2002c.S24,blank,,1,,6,Yeah.
+ES2002c.sync.645,1887.93,1888.41,MEE007,ES2002c.S24,blank,,1,,6,Um
+ES2002c.sync.467,1891.24,1898.9,FEE005,ES2002c.S24,blank,,1,,6,So I'm just gonna um pop this in here 'cause I have a slide about decision making which I'd forgotten about.
+ES2002c.sync.111,1896.39,1896.69,MEE006,ES2002c.S24,blank,,1,,6,Yep.
+ES2002c.sync.469,1910.56,1929.24,FEE005,ES2002c.S25,no_capture,,2,,6,"Oh sh God we've got five minutes um okay uh back we go. Um energy what do you think that's suggesting we're how we're powering the thing? I really like the idea of this kinetic thing where you'd have the back-up of the battery, but have have kinetic power, I mean what does anybody think about that?"
+ES2002c.sync.947,1925.7,1926.89,MEE008,ES2002c.S25,no_capture,,1,,6,"Yeah, sure."
+ES2002c.sync.949,1927.86,1938.11,MEE008,ES2002c.S25,no_capture,,1,,6,"Um I've had kinetic things before, and the the the one issue we need to keep in mind with them is that you're committing the user to moving it, and watches yeah"
+ES2002c.sync.113,1936.36,1942.63,MEE006,ES2002c.S25,no_capture,,1,,6,"No, like I said we have a h hybrid kind of thing, so it's not gonna charge the battery, it's just"
+ES2002c.sync.951,1939.06,1941.9,MEE008,ES2002c.S25,no_capture,,1,,6,"Sure, okay, right, okay."
+ES2002c.sync.471,1943.33,1944.03,FEE005,ES2002c.S25,no_capture,,1,,6,Okay.
+ES2002c.sync.953,1943.36,1953.8,MEE008,ES2002c.S25,no_capture,,1,,6,"Support for it. I mean just it's just worth pointing out because like I've I've known I've known people to have kinetic watches that they wear all the time, and it's just like magic because it's always powered and there's no battery."
+ES2002c.sync.115,1944.38,1944.69,MEE006,ES2002c.S25,no_capture,,1,,6,Yeah.
+ES2002c.sync.473,1951.0,1951.31,FEE005,ES2002c.S25,no_capture,,1,,6,Mm-hmm.
+ES2002c.sync.954,1954.1,1972.54,MEE008,ES2002c.S25,no_capture,,1,,6,"I've also known people to have things like like a jewellery watch they wear from time to time, and they eventually just say it's just too much of a nuisance because I don't wear it all the time. Like remote control is similar, you're away on vacation, I dunno whatever, you something, and it just starts to get worn down. So we should think about"
+ES2002c.sync.475,1961.37,1961.92,FEE005,ES2002c.S25,no_capture,,1,,6,Yeah.
+ES2002c.sync.117,1962.24,1962.41,MEE006,ES2002c.S25,no_capture,,1,,6,Yep.
+ES2002c.sync.477,1969.49,1969.99,FEE005,ES2002c.S25,no_capture,,1,,6,Yeah.
+ES2002c.sync.479,1971.31,1996.87,FEE005,ES2002c.S25,no_capture,,1,,6,"Well I suppose that if you're if you're away and you're not using it, then you're not using any power either. So you'd have the battery as the kind of to keep it ticking over idea I'm really sorry we're gonna have to wrap up quite quickly, we don't have as much time as I thought. Um so I think that's what energy is referring to here. Chip on print, is that that's an industrial design thing, is it David? Okay um as for the case, kind of discussed that"
+ES2002c.sync.956,1980.42,1980.66,MEE008,ES2002c.S25,no_capture,,1,,6,Yeah.
+ES2002c.sync.958,1984.52,1984.83,MEE008,ES2002c.S25,no_capture,,1,,6,Yep.
+ES2002c.sync.119,1991.95,1992.8,MEE006,ES2002c.S25,no_capture,,1,,6,Yes yes.
+ES2002c.sync.960,1997.15,2001.89,MEE008,ES2002c.S25,no_capture,,1,,6,"And this size here, I'd suggest this be small, like quite small."
+ES2002c.sync.481,2000.42,2003.6,FEE005,ES2002c.S25,no_capture,,1,,6,Yeah I know we're gonna have like rubber buttons that feel kind of
+ES2002c.sync.647,2005.16,2006.06,MEE007,ES2002c.S25,no_capture,,1,,6,Yeah I think so yeah.
+ES2002c.sync.483,2005.2,2005.73,FEE005,ES2002c.S25,no_capture,,1,,6,Okay.
+ES2002c.sync.962,2006.1,2008.86,MEE008,ES2002c.S25,no_capture,,1,,6,Um just a a lot of the um
+ES2002c.sync.964,2011.25,2038.68,MEE008,ES2002c.S25,no_capture,,1,,6,"I mean one of the things running through my mind right now, I realise we're being efficient to wrap up the meeting and have lots of decisions made, um but we are leaning quite a bit to the side of being low-tech, rubber buttons plastic frame, it's almost like we're reproducing the same old remote control that's out there. Should we think about how we are actually getting this high-tech user friendly uh um theme like what is it that we're u we're using to to achieve those goals? Like"
+ES2002c.sync.485,2015.07,2015.36,FEE005,ES2002c.S25,no_capture,,1,,6,Mm-hmm.
+ES2002c.sync.487,2024.77,2025.23,FEE005,ES2002c.S25,no_capture,,1,,6,Mm 'kay.
+ES2002c.sync.491,2038.4,2041.64,FEE005,ES2002c.S25,no_capture,,1,,6,Could have things like backlighting the buttons and stuff like that.
+ES2002c.sync.966,2040.69,2043.59,MEE008,ES2002c.S25,no_capture,,1,,6,"Okay so so backlighting, that would be good."
+ES2002c.sync.121,2042.64,2057.47,MEE006,ES2002c.S25,no_capture,,1,,6,"Or even a clear case. Um you know a a glowing a a glowing yellow type case where the yellow is showable, but in the dark it sort of, it's alive. Um in in a slight subtle way."
+ES2002c.sync.968,2044.65,2045.55,MEE008,ES2002c.S25,no_capture,,1,,6,"Yeah clear, that'd be"
+ES2002c.sync.493,2045.94,2047.52,FEE005,ES2002c.S25,no_capture,,1,,6,Aye that would be a good idea.
+ES2002c.sync.970,2046.67,2047.15,MEE008,ES2002c.S25,no_capture,,1,,6,Okay.
+ES2002c.sync.972,2054.2,2054.95,MEE008,ES2002c.S25,no_capture,,1,,6,Yeah sure.
+ES2002c.sync.495,2056.02,2063.23,FEE005,ES2002c.S25,no_capture,,1,,6,"S so like cur slightly transparent case, so it's yellow, like tinted yellow, but you can maybe see through it. Is that what you mean?"
+ES2002c.sync.974,2056.9,2057.81,MEE008,ES2002c.S25,no_capture,,1,,6,Yeah that'd be really good.
+ES2002c.sync.123,2058.68,2059.67,MEE006,ES2002c.S25,no_capture,,1,,6,Yeah yeah.
+ES2002c.sync.976,2059.53,2059.95,MEE008,ES2002c.S25,no_capture,,1,,6,Yeah.
+ES2002c.sync.125,2060.8,2061.7,MEE006,ES2002c.S25,no_capture,,1,,6,Yeah.
+ES2002c.sync.127,2062.82,2075.42,MEE006,ES2002c.S25,no_capture,,1,,6,"Or or there might be a light running through it like a mouse. You know you have cordless mice and they don't eat that much power right. So the power the battery in that sense, maybe you have one or two stratig strategically placed lights that sort of"
+ES2002c.sync.978,2065.44,2065.79,MEE008,ES2002c.S25,no_capture,,1,,6,Sure.
+ES2002c.sync.980,2068.37,2069.54,MEE008,ES2002c.S25,no_capture,,1,,6,"Yeah, yeah."
+ES2002c.sync.982,2070.81,2071.16,MEE008,ES2002c.S25,no_capture,,1,,6,Yeah.
+ES2002c.sync.984,2073.94,2074.19,MEE008,ES2002c.S25,no_capture,,1,,6,Sure.
+ES2002c.sync.986,2075.4,2077.11,MEE008,ES2002c.S25,no_capture,,1,,6,Yeah they they emanate a light through it.
+ES2002c.sync.129,2077.05,2083.16,MEE006,ES2002c.S25,no_capture,,1,,6,"Yeah but because the case is transparent so it gives it a little bit of a glow, doesn't make it freaky."
+ES2002c.sync.497,2077.17,2077.61,FEE005,ES2002c.S25,no_capture,,1,,6,Okay.
+ES2002c.sync.499,2079.28,2079.69,FEE005,ES2002c.S25,no_capture,,1,,6,Lights.
+ES2002c.sync.988,2080.02,2080.27,MEE008,ES2002c.S25,no_capture,,1,,6,'Kay.
+ES2002c.sync.990,2081.47,2107.07,MEE008,ES2002c.S25,no_capture,,1,,6,"Yeah, mm-hmm. Um and then the other thing that we we're s we've committed ourselves to achieving is simplicity, and so I'm thinking maybe should we try and think about having something like um some kind of an innovative concept about how the um the volume and the channels are controlled, 'cause that's the main thing people will f wanna do. Could we use like a jog dial, like a nice just sort of round, somewhere on it where you just roll it? Or"
+ES2002c.sync.501,2082.32,2082.98,FEE005,ES2002c.S25,no_capture,,1,,6,Okay.
+ES2002c.sync.503,2100.47,2101.16,FEE005,ES2002c.S25,no_capture,,1,,6,Mm.
+ES2002c.sync.131,2105.57,2120.08,MEE006,ES2002c.S25,no_capture,,1,,6,"The question is when you're rolling it, how do you wanna roll it? Do you want 'em to roll it like that? Do you want 'em to roll it like that? 'Cause in a mouse your hand's in a position to roll it, whereas the other thing about having it jog dial this way, it tends to get moved accidentally."
+ES2002c.sync.651,2113.73,2114.01,MEE007,ES2002c.S25,no_capture,,1,,6,Mm.
+ES2002c.sync.992,2113.95,2114.22,MEE008,ES2002c.S25,no_capture,,1,,6,Yeah.
+ES2002c.sync.505,2114.07,2114.56,FEE005,ES2002c.S25,no_capture,,1,,6,Yeah.
+ES2002c.sync.994,2120.31,2122.74,MEE008,ES2002c.S25,no_capture,,1,,6,Mm-hmm. Well why don't we do it like a mouse then?
+ES2002c.sync.507,2121.24,2126.73,FEE005,ES2002c.S25,no_capture,,1,,6,"Yeah if you are holding it in your hand you could you could do that, couldn't you? If you're holding it in your hand you could"
+ES2002c.sync.133,2126.41,2152.29,MEE006,ES2002c.S25,no_capture,,1,,6,"That's a very unnatural motion to yeah. Can you imagine you have to scroll a lot. Um it might work for volume, and maybe some of the brightness controls and stuff like that, but not for channels right. If you have a Telewest box you've got like, you don't have to buy all the channels, you've about fifty channels, can you imagine trying to. Um and I don't think having that you know too quick too slow kin it's confusing to the I dunno."
+ES2002c.sync.509,2128.26,2129.89,FEE005,ES2002c.S25,no_capture,,1,,6,Do you think? Okay.
+ES2002c.sync.996,2134.27,2134.55,MEE008,ES2002c.S25,no_capture,,1,,6,Yeah.
+ES2002c.sync.511,2136.69,2137.07,FEE005,ES2002c.S25,no_capture,,1,,6,Mm.
+ES2002c.sync.998,2141.26,2141.7,MEE008,ES2002c.S25,no_capture,,1,,6,Mm-hmm.
+ES2002c.sync.513,2143.52,2147.86,FEE005,ES2002c.S25,no_capture,,1,,6,Yeah okay okay um
+ES2002c.sync.1000,2143.84,2144.09,MEE008,ES2002c.S25,no_capture,,1,,6,Yeah.
+ES2002c.sync.1002,2145.68,2147.29,MEE008,ES2002c.S25,no_capture,,1,,6,"Yeah, sure."
+ES2002c.sync.1004,2150.05,2150.54,MEE008,ES2002c.S25,no_capture,,1,,6,Mm.
+ES2002c.sync.653,2150.47,2156.13,MEE007,ES2002c.S25,no_capture,,1,,6,"Well, but then for um for skipping a large amount of channels you do have to uh to skip the channel button, the number part."
+ES2002c.sync.515,2155.45,2156.02,FEE005,ES2002c.S25,no_capture,,1,,6,Yeah.
+ES2002c.sync.135,2155.73,2159.92,MEE006,ES2002c.S25,no_capture,,1,,6,But users tend to tend to want to use that and once they lose out on the user experience they're like
+ES2002c.sync.1006,2156.04,2156.3,MEE008,ES2002c.S25,no_capture,,1,,6,Yeah.
+ES2002c.sync.517,2160.6,2161.15,FEE005,ES2002c.S25,no_capture,,1,,6,Okay.
+ES2002c.sync.655,2160.69,2161.14,MEE007,ES2002c.S25,no_capture,,1,,6,Uh but
+ES2002c.sync.137,2161.04,2164.04,MEE006,ES2002c.S25,no_capture,,1,,6,Because that's becomes the most accessible thing in front of
+ES2002c.sync.519,2162.96,2163.38,FEE005,ES2002c.S25,no_capture,,1,,6,Okay.
+ES2002c.sync.1008,2163.33,2170.44,MEE008,ES2002c.S25,no_capture,,1,,6,"But that's not a bad thing is it? Because when you think about it, the alternative is to go push the button. Jog dials are much easier than that."
+ES2002c.sync.521,2164.66,2165.09,FEE005,ES2002c.S25,no_capture,,1,,6,Just
+ES2002c.sync.657,2167.99,2168.35,MEE007,ES2002c.S25,no_capture,,1,,6,Yeah.
+ES2002c.sync.139,2168.63,2168.91,MEE006,ES2002c.S25,no_capture,,1,,6,Yeah.
+ES2002c.sync.523,2170.93,2193.05,FEE005,ES2002c.S25,no_capture,,1,,6,"Okay um right well wouldn't it we do need to make a decision on whether we want to incorporate a jog dial in nice and quickly. Um I'm all for them actually, I think they're quite you know th very quick to m to use. So does anybody oppose the idea of of incorporating one into the design at all? No. And the other thing was um can we think of any way of getting the slogan into this thing?"
+ES2002c.sync.1010,2171.62,2172.2,MEE008,ES2002c.S25,no_capture,,1,,6,You just roll.
+ES2002c.sync.1012,2180.52,2180.78,MEE008,ES2002c.S25,no_capture,,1,,6,Yeah.
+ES2002c.sync.1014,2182.4,2182.59,MEE008,ES2002c.S25,no_capture,,1,,6,Yeah.
+ES2002c.sync.1016,2193.22,2205.37,MEE008,ES2002c.S25,no_capture,,1,yes,6,"Yeah like I mean if we if if we keep coming back to this board here, I wouldn't be surprised if we could take this idea, imagine that, I dunno, that it's within the shape of the hand, it's quite small"
+ES2002c.sync.525,2198.01,2198.46,FEE005,ES2002c.S25,no_capture,,1,,6,Uh-huh.
+ES2002c.sync.527,2205.52,2209.52,FEE005,ES2002c.S25,no_capture,,1,yes,8,"Uh-huh ooh okay, we really gotta wrap up so yeah."
+ES2002c.sync.1018,2206.82,2207.26,MEE008,ES2002c.S25,no_capture,,1,,8,I dunno.
+ES2002c.sync.1020,2208.38,2208.75,MEE008,ES2002c.S25,no_capture,,1,,8,Yeah.
+ES2002c.sync.1022,2209.52,2214.99,MEE008,ES2002c.S25,no_capture,,1,,8,"It's small, and that we've got like the the l slogan somewhere like on the casing at the side,"
+ES2002c.sync.529,2214.18,2218.38,FEE005,ES2002c.S25,no_capture,,1,,8,"Okay well if we can do that, great. Yeah okay."
+ES2002c.sync.1024,2216.08,2221.88,MEE008,ES2002c.S25,no_capture,,1,,8,and that yeah well I mean isn't that what we just h said said we s just have to decide now?
+ES2002c.sync.531,2222.88,2227.69,FEE005,ES2002c.S25,no_capture,,1,,8,"Yeah let's let's try and get the slogan on there um, and"
+ES2002c.sync.1026,2225.94,2227.55,MEE008,ES2002c.S25,no_capture,,1,,8,Yeah. And then like a jo
+ES2002c.sync.141,2226.99,2228.98,MEE006,ES2002c.S25,no_capture,,1,,8,So you wanna expand the shape of the
+ES2002c.sync.1028,2229.04,2235.46,MEE008,ES2002c.S25,no_capture,,1,yes,8,"And then like a jog dial somewhere that fits in with the shape of it like I dunno like here, in with the"
+ES2002c.sync.143,2235.31,2247.34,MEE006,ES2002c.S25,no_capture,,1,yes,8,That that might have one problem in terms of um in terms of whether you're left handed or you're right handed you might be locking yourself in. Could I just could I just jump in and suggest something quickly?
+ES2002c.sync.1030,2238.05,2241.37,MEE008,ES2002c.S25,no_capture,,1,yes,10,"It would get bumped, it's doesn't really fit with your hand. Yeah."
+ES2002c.sync.533,2241.42,2241.84,FEE005,ES2002c.S25,no_capture,,1,yes,10,Mm.
+ES2002c.sync.1032,2242.91,2245.22,MEE008,ES2002c.S25,no_capture,,1,yes,10,Or maybe just fit it in like down the middle here.
+ES2002c.sync.659,2243.1,2243.52,MEE007,ES2002c.S25,no_capture,,1,yes,10,Mm.
+ES2002c.sync.535,2244.67,2245.22,FEE005,ES2002c.S25,no_capture,,1,yes,11,Okay.
+ES2002c.sync.537,2246.84,2263.99,FEE005,ES2002c.S25,no_capture,,1,yes,11,"Right I'm gonna have to I'm really gonna have to hurry you on here 'cause we're we're actually over time. Um is there anything anybody's unsure about? Just for in closing just the next meeting's gonna be in thirty minutes, and so you can see in the screen here what each of you are gonna hopefully be doing, uh I know that the designers are gonna be working with Play-doh on that."
+ES2002c.sync.1034,2246.87,2247.49,MEE008,ES2002c.S25,no_capture,,1,yes,11,A jog di
+ES2002c.sync.1036,2249.5,2252.29,MEE008,ES2002c.S25,no_capture,,1,yes,12,Yeah. It's kind of yeah
+ES2002c.sync.1038,2260.71,2261.02,MEE008,ES2002c.S25,no_capture,,1,,18,Yeah.
+ES2002c.sync.538,2264.47,2277.72,FEE005,ES2002c.S25,no_capture,,1,,18,So um that'll be that'll be good. Um and I'll get the the minutes up as soon as possible. Anything at all you think we haven't discussed that we need to? Is everybody kind of happy about what they're gonna be doing?
+ES2002c.sync.1040,2266.51,2266.69,MEE008,ES2002c.S25,no_capture,,1,,18,Huh.
+ES2002c.sync.1042,2275.9,2276.56,MEE008,ES2002c.S25,no_capture,,1,,18,Um
+ES2002c.sync.145,2276.58,2285.15,MEE006,ES2002c.S25,no_capture,,1,,18,Um I think one thing would be the jog dial 'cause that's gonna have quite a big impact on the thing um
+ES2002c.sync.1044,2283.53,2288.44,MEE008,ES2002c.S25,no_capture,,1,,18,"Yeah I think the jog dial, you know it just after you drew that, what if it was flat and you just spun it, that'd be great."
+ES2002c.sync.147,2286.85,2295.06,MEE006,ES2002c.S25,no_capture,,1,,18,"Yeah that's what I was thinking the a slide, because then you you don't have to put the hand. I think incorporating a logo is quite straight forward. There's lots of space for it um"
+ES2002c.sync.1046,2289.43,2289.69,MEE008,ES2002c.S25,no_capture,,1,,18,Yeah.
+ES2002c.sync.1048,2291.12,2291.33,MEE008,ES2002c.S25,no_capture,,1,,18,Yep.
+ES2002c.sync.540,2293.15,2293.51,FEE005,ES2002c.S25,no_capture,,1,,18,Okay.
+ES2002c.sync.542,2294.69,2297.61,FEE005,ES2002c.S25,no_capture,,1,,18,"That's kind of a design thing that you guys can can discuss, yeah."
+ES2002c.sync.149,2296.32,2300.11,MEE006,ES2002c.S25,no_capture,,1,,18,Yeah but it's also a a marketing and a function
+ES2002c.sync.1050,2297.38,2309.48,MEE008,ES2002c.S25,no_capture,,1,,18,"Sure, yeah, yeah and materials we sorta said we'd do plastic and rubber, didn't we, and I think maybe we should try and stay away from just the big protruding rubber buttons, 'cause that'd just be so standard."
+ES2002c.sync.544,2299.48,2299.89,FEE005,ES2002c.S25,no_capture,,1,,18,Okay.
+ES2002c.sync.151,2302.93,2304.5,MEE006,ES2002c.S25,no_capture,,1,,18,Yeah.
+ES2002c.sync.546,2303.17,2303.59,FEE005,ES2002c.S25,no_capture,,1,,18,Yeah.
+ES2002c.sync.548,2309.82,2311.61,FEE005,ES2002c.S25,no_capture,,1,,18,To make something flush with the case?
+ES2002c.sync.1052,2311.16,2322.49,MEE008,ES2002c.S25,no_capture,,1,,18,"Something a bit more flush, yeah, or maybe have rubber incorporated into the case as well, so that it has and also t plastic I've seen can get really textured, so you can get plastics that actually feel soft in your hand."
+ES2002c.sync.550,2312.56,2313.42,FEE005,ES2002c.S25,no_capture,,1,,18,Okay right.
+ES2002c.sync.552,2315.98,2316.65,FEE005,ES2002c.S25,no_capture,,1,,18,Okay.
+ES2002c.sync.554,2317.46,2318.38,FEE005,ES2002c.S25,no_capture,,1,,18,Sp kinda grippy?
+ES2002c.sync.153,2322.56,2325.16,MEE006,ES2002c.S25,no_capture,,1,,18,Feel like fruit. Fruits kids.
+ES2002c.sync.556,2322.89,2323.31,FEE005,ES2002c.S25,no_capture,,1,,18,Okay.
+ES2002c.sync.1054,2324.5,2332.89,MEE008,ES2002c.S25,no_capture,,1,,18,"They feel kind of like um, you get pens now and then that you'd think that they were rubber but they're not, they're actually just plastic that's textured, kind of a little bit like"
+ES2002c.sync.155,2327.29,2327.83,MEE006,ES2002c.S25,no_capture,,1,,18,No like
+ES2002c.sync.157,2328.73,2329.35,MEE006,ES2002c.S25,no_capture,,1,,18,Yeah yeah.
+ES2002c.sync.159,2332.03,2333.38,MEE006,ES2002c.S25,no_capture,,1,,18,Yeah yeah kinda like that yeah.
+ES2002c.sync.558,2332.63,2349.6,FEE005,ES2002c.S25,no_capture,,1,,18,"Okay I'm gonna have to I'm gonna have to call this to a close 'cause we're way over time. So um that's really good, like we've s had much to talk about that um pretty much run out of time to do so. So off you go and design stuff wooh."
+ES2002c.sync.1056,2342.64,2342.99,MEE008,ES2002c.S25,no_capture,,1,,18,Okay.
+ES2002c.sync.1058,2345.38,2345.87,MEE008,ES2002c.S25,no_capture,,1,,18,Okay.
+ES2002c.sync.161,2350.29,2351.44,MEE006,ES2002c.S25,no_capture,,1,,18,Play-doh time.
+ES2002c.sync.560,2351.41,2352.91,FEE005,ES2002c.S25,no_capture,,1,,18,Yeah quite jealous actually.
+ES2002c.sync.163,2356.41,2359.51,MEE006,ES2002c.S25,no_capture,,1,,18,"You got to choose first. No, we're kidding."
+ES2002c.sync.165,2365.27,2368.99,MEE006,ES2002c.S25,no_capture,,1,,18,"Okay, can I just swipe your power cable, I don't think it matters."
+ES2002c.sync.167,2374.79,2380.34,MEE006,ES2002c.S25,no_capture,,1,,18,"Okay lemme okay, I'm gonna pull everybody out first and then put in whoever needs to be left."
+ES2002c.sync.169,2383.43,2383.87,MEE006,ES2002c.S25,no_capture,,1,,18,It's you.
+ES2002c.sync.171,2394.12,2398.25,MEE006,ES2002c.S25,no_capture,,1,,18,Argh. This is a real hassle and a oops.
+ES2002c.sync.173,2399.93,2403.23,MEE006,ES2002c.S26,screenshot,email,2,,18,"I'm gonna take the microphones, 'cause it's too lazy t take them off again."
+ES2002c.sync.175,2405.63,2406.1,MEE006,ES2002c.S26,screenshot,email,1,,18,Cool.
