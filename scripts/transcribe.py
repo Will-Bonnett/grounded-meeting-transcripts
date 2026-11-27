@@ -63,6 +63,33 @@ def make_diarizer(token: str, device: str):
     return DiarizationPipeline(**{key: token}, device=device)
 
 
+def find_cached_diarization(root: Path, model: str, meeting: str,
+                            num_speakers: int | None):
+    """Reuse a diarisation from another model's run of the same meeting.
+
+    pyannote only sees the audio, so its output doesn't depend on the ASR
+    model (confirmed: small and large-v3-turbo RTTMs were byte-identical).
+    Only reuses a run made with the same --num-speakers setting.
+    Returns (rows, {"model", "seconds"}) or None.
+    """
+    for run_json in sorted(root.glob(f"*/{meeting}.run.json")):
+        src = run_json.parent.name
+        rttm = run_json.parent / f"{meeting}.rttm"
+        if src == model or not rttm.exists():
+            continue
+        info = json.loads(run_json.read_text())
+        secs = info.get("stage_seconds", {}).get("diarize")
+        if secs is None or info.get("num_speakers") != num_speakers:
+            continue  # itself a reused run, or different speaker setting
+        rows = []
+        for line in rttm.read_text().splitlines():
+            f = line.split()
+            start, dur = float(f[3]), float(f[4])
+            rows.append({"start": start, "end": start + dur, "speaker": f[7]})
+        return rows, {"model": src, "seconds": secs}
+    return None
+
+
 def to_rows(result: dict, meeting: str) -> tuple[list[dict], list[dict]]:
     """Flatten WhisperX output into our segment and word tables."""
     segments, words = [], []
@@ -113,6 +140,9 @@ def main() -> None:
     p.add_argument("--threads", type=int, default=os.cpu_count(),
                    help="CPU threads for ASR (default: all cores; WhisperX's own default is 4)")
     p.add_argument("--no-diarize", action="store_true")
+    p.add_argument("--fresh-diarization", action="store_true",
+                   help="always run pyannote, even if another model's run of this meeting "
+                        "already has a diarisation to reuse")
     p.add_argument("--num-speakers", type=int, default=None,
                    help="tell pyannote the exact speaker count (uses oracle knowledge; "
                         "off by default)")
@@ -131,13 +161,6 @@ def main() -> None:
     if device == "cpu":
         torch.set_num_threads(args.threads)  # alignment + pyannote run on torch
 
-    token = None
-    if not args.no_diarize:
-        token = load_hf_token()
-        if not token:
-            raise SystemExit("No HF_TOKEN found (env var or .env). "
-                             "Add one, or run with --no-diarize.")
-
     out_dir = args.out / args.model
     out_dir.mkdir(parents=True, exist_ok=True)
 
@@ -149,9 +172,9 @@ def main() -> None:
     asr = whisperx.load_model(args.model, device, compute_type=compute_type,
                               language="en", **load_kw)
     align_model, align_meta = whisperx.load_align_model(language_code="en", device=device)
-    diarizer = make_diarizer(token, device) if token else None
     load_time = time.perf_counter() - t
     print(f"Models loaded in {load_time:.0f}s")
+    diarizer = None  # loaded on first meeting that needs a fresh diarisation
 
     for m in args.meetings:
         wav = args.audio_dir / m / "audio" / f"{m}.Mix-Headset.wav"
@@ -176,16 +199,32 @@ def main() -> None:
         print(f"  align       {timings['align']:.0f}s")
         free_gpu()
 
-        diar_rows = []
-        if diarizer:
+        diar_rows, reused = [], None
+        if not args.no_diarize:
+            import pandas as pd
+            cached = None if args.fresh_diarization else find_cached_diarization(
+                args.out, args.model, m, args.num_speakers)
             t = time.perf_counter()
-            kw = {"num_speakers": args.num_speakers} if args.num_speakers else {}
-            diar = diarizer(audio, **kw)
+            if cached:
+                diar_rows, reused = cached
+                diar = pd.DataFrame(diar_rows)
+                print(f"  diarize     reused from {reused['model']} "
+                      f"(originally {reused['seconds']:.0f}s)")
+            else:
+                if diarizer is None:
+                    token = load_hf_token()
+                    if not token:
+                        raise SystemExit("No HF_TOKEN found (env var or .env). "
+                                         "Add one, or run with --no-diarize.")
+                    diarizer = make_diarizer(token, device)
+                kw = {"num_speakers": args.num_speakers} if args.num_speakers else {}
+                diar = diarizer(audio, **kw)
+                diar_rows = diar[["start", "end", "speaker"]].to_dict("records")
             result = whisperx.assign_word_speakers(diar, result)
-            timings["diarize"] = time.perf_counter() - t
-            diar_rows = diar[["start", "end", "speaker"]].to_dict("records")
+            timings["assign_speakers" if cached else "diarize"] = time.perf_counter() - t
             n_spk = len({r["speaker"] for r in diar_rows})
-            print(f"  diarize     {timings['diarize']:.0f}s  ({n_spk} speakers found)")
+            if not cached:
+                print(f"  diarize     {timings['diarize']:.0f}s  ({n_spk} speakers found)")
             free_gpu()
 
         segments, words = to_rows(result, m)
@@ -201,16 +240,22 @@ def main() -> None:
                             f"<NA> <NA> {r['speaker']} <NA> <NA>\n")
 
         total = sum(timings.values())
+        # Full-pipeline time as if diarisation had been run fresh (for fair comparison).
+        full = total + (reused["seconds"] if reused else 0)
         run = {
             "meeting": m, "model": args.model, "device": device, "gpu": gpu,
             "compute_type": compute_type, "batch_size": batch_size,
             "threads": args.threads if device == "cpu" else None,
             "cpu": platform.processor(),
-            "diarize": bool(diarizer), "num_speakers": args.num_speakers,
+            "diarize": not args.no_diarize, "num_speakers": args.num_speakers,
+            "diarize_reused_from": reused["model"] if reused else None,
+            "diarize_seconds_original": round(reused["seconds"], 1) if reused else None,
             "audio_seconds": round(duration, 2), "model_load_seconds": round(load_time, 1),
             "stage_seconds": {k: round(v, 1) for k, v in timings.items()},
             "total_seconds": round(total, 1),
             "realtime_factor": round(total / duration, 3),
+            "full_pipeline_seconds": round(full, 1),
+            "realtime_factor_full_pipeline": round(full / duration, 3),
             "versions": {"whisperx": getattr(whisperx, "__version__", "unknown"),
                          "torch": torch.__version__, "python": platform.python_version()},
         }

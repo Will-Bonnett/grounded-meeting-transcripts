@@ -1,0 +1,438 @@
+segment_id,start,end,speaker,text
+ES2002b.asr.0,9.561,9.941,SPEAKER_01,Okay.
+ES2002b.asr.1,14.545,15.386,SPEAKER_01,Is that all right now?
+ES2002b.asr.2,15.406,17.808,SPEAKER_01,Okay.
+ES2002b.asr.3,17.828,18.208,SPEAKER_04,That's cool.
+ES2002b.asr.4,18.228,19.049,SPEAKER_04,Someone turn these on.
+ES2002b.asr.5,19.749,20.029,SPEAKER_04,Sorry?
+ES2002b.asr.6,20.049,21.470,SPEAKER_04,Did someone turn these on for us?
+ES2002b.asr.7,21.631,21.891,SPEAKER_04,Great.
+ES2002b.asr.8,23.332,25.313,SPEAKER_01,"Okay, everybody all set to start the meeting."
+ES2002b.asr.9,25.333,32.199,SPEAKER_01,"Okay, we've got half an hour for this one to discuss the functional design."
+ES2002b.asr.10,32.219,33.600,SPEAKER_03,"Okay, thanks."
+ES2002b.asr.11,34.697,35.357,SPEAKER_01,All ready to go?
+ES2002b.asr.12,35.377,37.518,SPEAKER_01,Okay.
+ES2002b.asr.13,37.938,43.241,SPEAKER_01,"So hopefully, if I've been working away, and I've put the minutes of the last meeting in the project folder."
+ES2002b.asr.14,45.882,64.190,SPEAKER_01,"So I guess just to recap on what we did last time, we got to know each other a little bit and got familiar with all the equipment and started to discuss a bit about the project, cost-wise, how much money we had to spend"
+ES2002b.asr.15,101.290,104.631,SPEAKER_01,I just want to tell you that we have three new requirements.
+ES2002b.asr.16,104.891,114.734,SPEAKER_01,The first one is that the companies decided that Teletext is outdated because of how popular the internet is.
+ES2002b.asr.17,114.834,120.016,SPEAKER_01,"Nobody uses Teletext very much anymore, so we don't really need to consider that in the functionality of the..."
+ES2002b.asr.18,120.576,121.556,SPEAKER_01,of the remote control.
+ES2002b.asr.19,121.576,130.579,SPEAKER_01,"They've also suggested that we only use the remote control to control the television, not the VCR or DVD or anything else."
+ES2002b.asr.20,130.819,140.862,SPEAKER_01,"I think the worry is that if the project becomes too complex then it'll affect how long it takes us to get it into production, the time to market."
+ES2002b.asr.21,141.782,144.903,SPEAKER_01,So we're just going to keep it simple and it'll just control the TV.
+ES2002b.asr.22,145.503,150.465,SPEAKER_01,And the other thing was that the company wants the corporate colour and slogan to be implemented in the new design.
+ES2002b.asr.23,152.526,154.567,SPEAKER_01,I'm not entirely sure what the corporate colour is.
+ES2002b.asr.24,155.048,157.689,SPEAKER_01,"It might be yellow, because there seems to be a lot of yellow everywhere."
+ES2002b.asr.25,157.709,162.951,SPEAKER_04,"And the slogan, like the actual written slogan, or just to embody the idea of the slogan?"
+ES2002b.asr.26,163.231,163.992,SPEAKER_01,"Well, that's the thing."
+ES2002b.asr.27,164.232,164.892,SPEAKER_01,I'm not sure.
+ES2002b.asr.28,167.813,171.075,SPEAKER_01,"Because on the company website, what does it say?"
+ES2002b.asr.29,172.402,174.003,SPEAKER_04,Putting the fashion in electronics.
+ES2002b.asr.30,174.083,177.805,SPEAKER_01,"Yeah, I mean, is that something they want actually written on it?"
+ES2002b.asr.31,177.825,178.705,SPEAKER_01,Because it's quite long.
+ES2002b.asr.32,180.666,182.287,SPEAKER_01,"Or yeah, just the idea that I'm not sure."
+ES2002b.asr.33,182.307,183.928,SPEAKER_01,So that's something we can discuss as well.
+ES2002b.asr.34,184.348,185.228,SPEAKER_01,So these are the three things.
+ES2002b.asr.35,185.248,188.270,SPEAKER_01,Just not to worry about teletext.
+ES2002b.asr.36,188.290,189.530,SPEAKER_01,Only control the TV.
+ES2002b.asr.37,190.211,195.273,SPEAKER_01,And incorporate the colour and slogan of the company.
+ES2002b.asr.38,195.293,196.614,SPEAKER_01,So...
+ES2002b.asr.39,198.915,202.938,SPEAKER_01,"Is everybody okay with any of that, or do you want me to recap at all?"
+ES2002b.asr.40,203.739,206.801,SPEAKER_01,Is that time for presentations then?
+ES2002b.asr.41,206.821,207.922,SPEAKER_01,Who would like to go first?
+ES2002b.asr.42,210.264,210.784,SPEAKER_03,I'll go first.
+ES2002b.asr.43,211.164,211.805,SPEAKER_01,"Okay, cool."
+ES2002b.asr.44,217.469,219.631,SPEAKER_03,Can I steal this from the back of your laptop?
+ES2002b.asr.45,219.931,220.452,SPEAKER_00,"Oh yeah, of course."
+ES2002b.asr.46,220.472,221.893,SPEAKER_00,Go ahead.
+ES2002b.asr.47,258.680,260.088,SPEAKER_03,It's just the technical function design.
+ES2002b.asr.48,265.928,275.411,SPEAKER_03,"To do the design, I've had a look online, I've had a look at the homepage, which has given us some inspiration from previous products."
+ES2002b.asr.49,275.471,284.134,SPEAKER_03,"I've had a look at the previous products to see what they offer, and I would like to ask you guys for your ideas about the design at the end of the meeting."
+ES2002b.asr.50,284.655,286.595,SPEAKER_03,"Unfortunately, we're not allowed to talk outside the meeting room."
+ES2002b.asr.51,290.437,295.402,SPEAKER_03,"Having a look at the existing products, I found out it tends to come in sort of two extremes."
+ES2002b.asr.52,295.762,299.806,SPEAKER_03,"There's either a very complicated one that's got lots of buttons, lots of colors, very confusing."
+ES2002b.asr.53,299.926,302.128,SPEAKER_03,You don't know what you're doing.
+ES2002b.asr.54,302.448,304.550,SPEAKER_03,"In that case, the labeling tends to be very bad."
+ES2002b.asr.55,304.950,306.592,SPEAKER_03,There's an example I'll show you at the end.
+ES2002b.asr.56,306.792,308.694,SPEAKER_03,I'll show you now.
+ES2002b.asr.57,315.632,318.074,SPEAKER_03,You see there's a button there and there.
+ES2002b.asr.58,318.094,319.474,SPEAKER_03,This one's prog.
+ES2002b.asr.59,319.935,321.576,SPEAKER_03,"Sorry, that one's perg, and that one's prog."
+ES2002b.asr.60,322.196,323.317,SPEAKER_03,And it doesn't really tell you what it does.
+ES2002b.asr.61,334.555,339.117,SPEAKER_03,I'm not sure if you had a look at the other control in that example.
+ES2002b.asr.62,339.478,340.198,SPEAKER_03,It's a very simple one.
+ES2002b.asr.63,340.238,346.922,SPEAKER_03,"It's got only the basic functions, but it's the same size as the hard to use one."
+ES2002b.asr.64,348.162,349.083,SPEAKER_03,It looks a bit clunky.
+ES2002b.asr.65,349.563,354.085,SPEAKER_03,They're very big and not very much used for access to buttons.
+ES2002b.asr.66,355.066,357.227,SPEAKER_03,And it's just very hard to access the advanced functions.
+ES2002b.asr.67,357.347,359.368,SPEAKER_03,"There's nothing, for instance, for a slow motion button."
+ES2002b.asr.68,363.260,365.501,SPEAKER_03,"My own preferences, I prefer the clunky one."
+ES2002b.asr.69,366.202,366.963,SPEAKER_03,It's very easy to use.
+ES2002b.asr.70,368.023,374.228,SPEAKER_03,"But unfortunately, it does lack the advanced functions, which I quite like having on the controls."
+ES2002b.asr.71,374.548,381.754,SPEAKER_03,So I believe that the advanced functions should maybe be hidden in a drawer or something like that can be pulled out from the bottom of it.
+ES2002b.asr.72,382.474,386.137,SPEAKER_03,"Now that I ask for your preferences, I'm not sure how long we've got."
+ES2002b.asr.73,388.735,393.456,SPEAKER_01,"We can chat away for five minutes or so, I think, at most, just a couple of minutes anyway."
+ES2002b.asr.74,394.316,402.598,SPEAKER_04,"Yeah, like a lot of what I've read and prepared for this meeting fits in really closely with what Craig's just gone over."
+ES2002b.asr.75,403.079,410.641,SPEAKER_04,"So in part, I could give you some of my personal preferences, but I could also add some to this, which is just about sort of market research."
+ES2002b.asr.76,411.521,412.961,SPEAKER_04,But anyway.
+ES2002b.asr.77,412.981,415.142,SPEAKER_01,So we'll stick to kind of your area for now.
+ES2002b.asr.78,415.702,417.843,SPEAKER_04,The clunky one is the one on the right.
+ES2002b.asr.79,418.003,418.983,SPEAKER_04,Clunky in what sense?
+ES2002b.asr.80,419.043,420.884,SPEAKER_04,Like heavier or larger?
+ES2002b.asr.81,421.184,425.406,SPEAKER_03,"I think it's supposed to be the same size, but it's got much fewer buttons."
+ES2002b.asr.82,426.086,427.727,SPEAKER_03,"I see, so it's more spread out."
+ES2002b.asr.83,427.767,431.288,SPEAKER_03,You get the idea it'll be about this size.
+ES2002b.asr.84,431.388,433.089,SPEAKER_03,It's got very few buttons on it.
+ES2002b.asr.85,434.113,435.573,SPEAKER_01,"Well, I think it's a valid point."
+ES2002b.asr.86,435.613,439.715,SPEAKER_01,"I mean, the one on the left looks quite complicated."
+ES2002b.asr.87,439.775,444.476,SPEAKER_01,And that PRG thing is incredibly confusing.
+ES2002b.asr.88,444.896,448.858,SPEAKER_01,So I see why you might prefer the simpler design.
+ES2002b.asr.89,449.178,451.879,SPEAKER_01,"But yeah, you don't want to lose out on what it does."
+ES2002b.asr.90,451.939,455.800,SPEAKER_01,So maybe you get a lot of remote controls where you kind of flip the thing open.
+ES2002b.asr.91,455.820,456.760,SPEAKER_01,I think that's a good idea.
+ES2002b.asr.92,456.780,458.421,SPEAKER_01,I think it is a good idea.
+ES2002b.asr.93,461.392,463.473,SPEAKER_03,Do we have any functions we'd want on it?
+ES2002b.asr.94,463.894,468.277,SPEAKER_03,"So far I've got on and off, switch the channel up and down and put the volume up and down."
+ES2002b.asr.95,469.037,470.799,SPEAKER_03,They're just the very basics you can use for a TV.
+ES2002b.asr.96,471.419,474.381,SPEAKER_01,"And then actual numbers for channels as well, yeah."
+ES2002b.asr.97,475.382,477.303,SPEAKER_03,You say that's a required one or a requested one.
+ES2002b.asr.98,477.683,478.824,SPEAKER_03,Which was that?
+ES2002b.asr.99,479.185,481.006,SPEAKER_03,"The channels, like the numbers."
+ES2002b.asr.100,481.386,482.307,SPEAKER_04,"The numbers or the up, yeah."
+ES2002b.asr.101,483.400,484.622,SPEAKER_01,I would say that's required.
+ES2002b.asr.102,484.662,490.127,SPEAKER_01,"I mean, there's no way anybody's going to buy a remote control these days if she can't actually individually select channels."
+ES2002b.asr.103,490.147,491.748,SPEAKER_01,"I mean, would anybody disagree with that?"
+ES2002b.asr.104,494.291,494.791,SPEAKER_01,What else?
+ES2002b.asr.105,497.093,499.956,SPEAKER_01,"So don't need to worry about teletext, don't need to worry about VCR."
+ES2002b.asr.106,503.239,506.622,SPEAKER_01,Any kind of display controls at all do you think we need to worry about?
+ES2002b.asr.107,506.642,508.123,SPEAKER_01,"You know, like brightness and contrast?"
+ES2002b.asr.108,508.143,510.846,SPEAKER_04,"Well, I think essentially what we're doing right now is we're categorizing."
+ES2002b.asr.109,510.866,518.593,SPEAKER_04,"We're saying, well, we want this to be a product that offers all the sort of more tricky features, but we want them to be in another area."
+ES2002b.asr.110,518.813,519.213,SPEAKER_04,Is that right?
+ES2002b.asr.111,519.614,521.055,SPEAKER_04,Is that what we're doing?
+ES2002b.asr.112,521.095,522.236,SPEAKER_04,We're kind of like sorting them.
+ES2002b.asr.113,522.956,525.759,SPEAKER_04,Or are we actually eliminating things we just don't want the product to have?
+ES2002b.asr.114,526.732,530.313,SPEAKER_01,Are you thinking what we absolutely have to have and what would be nice?
+ES2002b.asr.115,530.533,537.075,SPEAKER_03,"To start with, we need to find out exactly what we have to have, and after that we can add things if they're possible."
+ES2002b.asr.116,537.896,545.278,SPEAKER_01,"Do you want to, at this point, decide on what we absolutely must have as a function of this?"
+ES2002b.asr.117,546.558,550.299,SPEAKER_01,"So far, just to recap, you've got volume and channel control."
+ES2002b.asr.118,550.319,552.980,SPEAKER_03,Volume and channel and skip to certain channels with the numbers.
+ES2002b.asr.119,560.040,577.574,SPEAKER_04,"Well, one way I would look at this would be that we approach the different controls in terms of control types, so that for the user it's very clear what they want to do, where they go, and also think maybe a little bit about what we just want to be easily accessible."
+ES2002b.asr.120,578.054,582.036,SPEAKER_04,"For example, if we had audio controls, those could be something people set up very rarely."
+ES2002b.asr.121,582.396,586.038,SPEAKER_04,"Maybe they're in a little area, but covered up."
+ES2002b.asr.122,588.379,598.984,SPEAKER_04,"Things like channel and volume are used all the time, so we just have them right out on top, just very self-explanatory."
+ES2002b.asr.123,601.865,617.150,SPEAKER_04,"So maybe we need to think about having three or more groupings of controls, you know, like one which are just the habitual ones that should be right within your natural grip and others that are also available and then others that are concealed, something like that."
+ES2002b.asr.124,617.570,617.730,SPEAKER_01,Okay.
+ES2002b.asr.125,617.750,621.291,SPEAKER_01,"Well, just to wrap up quickly on this little section, have I just lost?"
+ES2002b.asr.126,621.671,622.832,SPEAKER_01,I don't know.
+ES2002b.asr.127,623.872,625.352,SPEAKER_01,Do you think maybe that's the only kind of...
+ES2002b.asr.128,627.333,641.757,SPEAKER_01,essential requirements and there may be just things that would be nice if it could do would be things like audio setup and display setup and things like that maybe like a mute button that sort of thing any anything to add to that at all no
+ES2002b.asr.129,643.658,644.058,SPEAKER_01,Okay.
+ES2002b.asr.130,645.158,646.339,SPEAKER_01,Right.
+ES2002b.asr.131,646.499,649.460,SPEAKER_01,"Okay, if we can move on to the next presentation then, please."
+ES2002b.asr.132,650.480,651.360,SPEAKER_01,Sure.
+ES2002b.asr.133,653.201,655.681,SPEAKER_04,Can this plug come across?
+ES2002b.asr.134,655.801,657.162,SPEAKER_01,"Probably not, actually."
+ES2002b.asr.135,658.302,660.823,SPEAKER_04,So why don't I just pick up and... Yeah.
+ES2002b.asr.136,680.915,682.476,SPEAKER_04,Can you go behind me?
+ES2002b.asr.137,682.756,686.800,SPEAKER_04,It's a bit complicated.
+ES2002b.asr.138,686.860,688.742,SPEAKER_01,"It'd be nice if everything was wireless, isn't it?"
+ES2002b.asr.139,689.783,690.103,SPEAKER_04,Okay.
+ES2002b.asr.140,691.685,691.985,SPEAKER_01,Right.
+ES2002b.asr.141,696.263,717.681,SPEAKER_04,um so i can i can say already i don't know whether this is for good or for bad but there'll be a lot of kind of redundancy in the in the the issues and the uh oh like overlap between what you said which is not necessarily a bad thing but what i've already started doing is i created a slide in my presentation here so um
+ES2002b.asr.142,719.703,725.046,SPEAKER_04,"so that we kind of think, well, what's the cumulative effect of what we've taken from your ideas and mine?"
+ES2002b.asr.143,725.066,729.548,SPEAKER_04,Because certainly I have a hard time separating things completely.
+ES2002b.asr.144,729.849,731.670,SPEAKER_04,"It's hard to know where your role ends, yeah."
+ES2002b.asr.145,731.690,738.593,SPEAKER_04,Obviously what you've just told me impacts a lot on what market research that I've been...
+ES2002b.asr.146,738.613,740.894,SPEAKER_04,So how do I get this up?
+ES2002b.asr.147,741.155,742.375,SPEAKER_01,"Function and ethic, yeah."
+ES2002b.asr.148,743.016,743.316,SPEAKER_04,Okay.
+ES2002b.asr.149,745.697,745.957,SPEAKER_04,All right.
+ES2002b.asr.150,746.778,747.078,SPEAKER_04,So...
+ES2002b.asr.151,751.828,752.068,SPEAKER_04,F8.
+ES2002b.asr.152,752.568,755.110,SPEAKER_02,"Function, the blue button, next to the control on the left."
+ES2002b.asr.153,755.230,757.210,SPEAKER_02,"Oh, and F8, OK. You have to push it together."
+ES2002b.asr.154,764.754,766.395,SPEAKER_04,"OK, I think that's doing it now."
+ES2002b.asr.155,769.836,771.197,SPEAKER_03,"No, try that again."
+ES2002b.asr.156,773.338,773.538,SPEAKER_03,Again?
+ES2002b.asr.157,773.578,775.179,SPEAKER_03,I think maybe the wire in the back might be loose.
+ES2002b.asr.158,775.639,778.520,SPEAKER_00,"OK. Yeah, you want to?"
+ES2002b.asr.159,778.740,779.480,SPEAKER_00,"Oh, oh, here we go."
+ES2002b.asr.160,779.541,779.961,SPEAKER_00,"OK, great."
+ES2002b.asr.161,779.981,780.461,SPEAKER_00,There you go.
+ES2002b.asr.162,782.500,782.700,SPEAKER_04,Okay.
+ES2002b.asr.163,783.080,796.709,SPEAKER_04,"Just before I bring this up, what I'll just say is what I've done is tried to collect some information so that I can then relay this to you guys so that it now becomes a collective thing and then kind of lead us in the direction of deciding, okay, what are our options?"
+ES2002b.asr.164,796.749,797.589,SPEAKER_04,What should we decide?
+ES2002b.asr.165,798.230,801.792,SPEAKER_04,Do you know what I mean?
+ES2002b.asr.166,803.393,803.813,SPEAKER_04,Okay.
+ES2002b.asr.167,805.534,805.894,SPEAKER_00,Okay.
+ES2002b.asr.168,807.896,808.176,SPEAKER_00,Right.
+ES2002b.asr.169,810.817,811.298,SPEAKER_00,Can you...
+ES2002b.asr.170,814.824,820.348,SPEAKER_04,Does that make sense?
+ES2002b.asr.171,820.368,836.760,SPEAKER_04,So what I basically got is I just looked into some information and sort of tried to think about how we could review it and what kind of decisions we could take away from it and then maybe by the end of just looking at some of these things we can think about what are our priorities because certainly there's lots of different information to go through.
+ES2002b.asr.172,837.620,860.322,SPEAKER_04,I'm thinking here about primarily about customer needs that we start with the customer and we know what they want and what are issues with with existing products to think about trends and also about try and connect that as you see with the company vision which is about fashion and electronics and then as I say we'd like to prioritize our design features from this and
+ES2002b.asr.173,863.728,865.809,SPEAKER_04,Okay.
+ES2002b.asr.174,866.889,868.230,SPEAKER_04,So this is what I've found here.
+ES2002b.asr.175,868.630,872.052,SPEAKER_04,"A lot of this is new to me, so we'll just read two together."
+ES2002b.asr.176,874.953,877.254,SPEAKER_04,Users dislike the look and feel of current remote controls.
+ES2002b.asr.177,877.394,878.774,SPEAKER_04,So they find them ugly.
+ES2002b.asr.178,878.834,879.935,SPEAKER_04,Most people find them ugly.
+ES2002b.asr.179,881.937,885.543,SPEAKER_04,The vast majority would spend more money for it to look fancy as well.
+ES2002b.asr.180,885.563,886.144,SPEAKER_04,We'll see later.
+ES2002b.asr.181,886.164,892.593,SPEAKER_04,"The vast majority of people would spend more money for slightly more intuitive controls, such as voice recognition."
+ES2002b.asr.182,893.134,895.077,SPEAKER_04,"Okay, we'll look at that in a second."
+ES2002b.asr.183,896.458,900.502,SPEAKER_04,Most people use only a very slim portion of all the controls.
+ES2002b.asr.184,900.962,912.052,SPEAKER_04,"So I guess what we're looking at here is people want this technology, they tend to use the most simple controls, and overall they find remote controls to be something they don't, doesn't really appeal to them."
+ES2002b.asr.185,912.592,919.920,SPEAKER_04,"So I think what we're doing is we're trying to take like, for me this is sort of like three different inspirations."
+ES2002b.asr.186,920.020,923.463,SPEAKER_04,"One is that we want something that's high-tech, but we want it to seem easy."
+ES2002b.asr.187,924.184,930.951,SPEAKER_04,"And in spite of the primitive side of it and the very high-tech side, we want it to just be an appealing piece of equipment in people's hands."
+ES2002b.asr.188,933.994,938.337,SPEAKER_04,"Frustrations, they get lost a lot as it came up in our last meeting."
+ES2002b.asr.189,938.697,941.399,SPEAKER_04,It takes time to learn how to use them.
+ES2002b.asr.190,941.599,946.642,SPEAKER_04,This is why I mentioned when Craig was showing us some ideas that we actually try and group control.
+ES2002b.asr.191,946.682,957.390,SPEAKER_04,"So it doesn't just look like a big panel, kind of like when you look at, you know, a new computer keyboard or something that it's quite explanatory if you want audio, if you want visual, and you have those."
+ES2002b.asr.192,960.228,962.289,SPEAKER_04,"And I will admit, I don't know what RSI stands for."
+ES2002b.asr.193,962.309,963.430,SPEAKER_01,Repetitive strain injury.
+ES2002b.asr.194,964.911,967.453,SPEAKER_02,Is installing a new remote control something that people...
+ES2002b.asr.195,968.430,970.092,SPEAKER_04,"No, that did not come up at all."
+ES2002b.asr.196,972.193,977.137,SPEAKER_04,So here's another sort of a review here of the main things.
+ES2002b.asr.197,977.157,982.562,SPEAKER_04,"I also found that most people would, adults at least, would pay more for voice recognition."
+ES2002b.asr.198,982.622,989.067,SPEAKER_04,"Now, apparently we do have access to all the cutting-edge technology and remote control, so I don't know if that's possible."
+ES2002b.asr.199,989.367,990.728,SPEAKER_04,We might consider getting into it.
+ES2002b.asr.200,994.030,1007.053,SPEAKER_04,"And again here, as we start thinking about how we want to sell and market this, I think a recurring theme here is the company wants us to make something that's fashionable and sleek and trendy."
+ES2002b.asr.201,1007.953,1012.935,SPEAKER_04,People additionally aren't liking the appearance of their products.
+ES2002b.asr.202,1012.955,1021.657,SPEAKER_04,"So we want to think about, as we take all the techie features, how we can put that into a unit which people like."
+ES2002b.asr.203,1021.717,1023.297,SPEAKER_04,They like the aesthetics and the ergonomics.
+ES2002b.asr.204,1023.557,1028.058,SPEAKER_01,"So once something that looks good and is easy to use, big priorities."
+ES2002b.asr.205,1028.218,1041.821,SPEAKER_04,"Yeah, so just looking at what Craig's ideas there sort of tell me that maybe what we want to do is try and separate the different things that we want to include in this."
+ES2002b.asr.206,1041.841,1048.243,SPEAKER_04,"So if we do say, well, we want there to be all the technology, but we try and make that almost be like optional technology."
+ES2002b.asr.207,1048.923,1049.443,SPEAKER_04,It's like...
+ES2002b.asr.208,1050.583,1055.586,SPEAKER_04,"Like I find a lot of TVs these days, something really nice about them is if you want to just turn them on and off, you can."
+ES2002b.asr.209,1055.946,1059.928,SPEAKER_04,But they have little panels where you click and there's just like tons of features.
+ES2002b.asr.210,1060.248,1064.891,SPEAKER_01,"So you want to grip all the different kind of types of functions together, you know."
+ES2002b.asr.211,1065.491,1066.772,SPEAKER_01,That's a good idea.
+ES2002b.asr.212,1068.312,1077.335,SPEAKER_04,"My hope here is that I'm putting out this information so that we can then say, okay, well, how do we collectively move on with it?"
+ES2002b.asr.213,1078.155,1092.680,SPEAKER_04,"I haven't brought out one specific marketing idea, although my sense is that what we should try and think about is what are the current trends in materials and shapes and styles, and then use that, but not let that confine us technologically."
+ES2002b.asr.214,1093.320,1093.821,SPEAKER_00,Okay.
+ES2002b.asr.215,1094.721,1095.022,SPEAKER_00,Right.
+ES2002b.asr.216,1095.482,1095.822,SPEAKER_04,All right.
+ES2002b.asr.217,1096.343,1098.845,SPEAKER_04,Any comments on all of that?
+ES2002b.asr.218,1100.186,1109.153,SPEAKER_01,"Well, one of the things that we have to decide on by the end of the meeting is who we're going to be, who's our target audience, our target market."
+ES2002b.asr.219,1109.433,1119.442,SPEAKER_01,"So if we want something that looks good and is easy to use but has a fairly powerful product or whatever, who do we really want to aim that at?"
+ES2002b.asr.220,1119.502,1119.802,SPEAKER_01,Okay.
+ES2002b.asr.221,1120.362,1120.683,SPEAKER_01,I mean...
+ES2002b.asr.222,1121.183,1121.683,SPEAKER_04,Where's the money?
+ES2002b.asr.223,1122.724,1139.113,SPEAKER_01,"Yeah, who would have the money to spend, well, if like 25 euro is our selling price and you can imagine, well, I'm not really sure how much that will retail at, but it's somebody who's not going to just use the remote that comes with their telly, I suppose, they're going to actually go out and buy one."
+ES2002b.asr.224,1139.633,1141.474,SPEAKER_01,So who do you think we're aiming this at?
+ES2002b.asr.225,1143.968,1152.310,SPEAKER_02,"I think it'll be the mid-range to the high-end market in terms of people, because 25 euros for a remote, how much is that locally in pounds?"
+ES2002b.asr.226,1152.330,1154.231,SPEAKER_02,"It's about 16, 17 pounds, I think."
+ES2002b.asr.227,1154.371,1157.892,SPEAKER_02,Is that a lot of money to buy an extra remote or a replacement remote?
+ES2002b.asr.228,1158.312,1158.752,SPEAKER_02,Okay.
+ES2002b.asr.229,1159.812,1165.093,SPEAKER_02,"So maybe not the high-end range, but maybe middle, middle-uppish."
+ES2002b.asr.230,1165.674,1165.994,SPEAKER_02,Okay.
+ES2002b.asr.231,1166.014,1166.314,SPEAKER_02,Kind of.
+ES2002b.asr.232,1167.394,1167.794,SPEAKER_02,You know how much?
+ES2002b.asr.233,1168.014,1168.354,SPEAKER_02,I don't know.
+ES2002b.asr.234,1168.374,1169.735,SPEAKER_02,"I guess you'd pay, what, 10?"
+ES2002b.asr.235,1172.495,1173.816,SPEAKER_02,Like a simple replacement.
+ES2002b.asr.236,1173.856,1177.337,SPEAKER_02,"I mean, if you lost your remote and the first thing you just want to go out and get."
+ES2002b.asr.237,1177.437,1179.397,SPEAKER_04,"This kind of touches on your comments there, David."
+ES2002b.asr.238,1179.417,1181.818,SPEAKER_04,These are the age groups which we have information on.
+ES2002b.asr.239,1182.138,1185.979,SPEAKER_04,And this is a table of what people would pay more for a certain feature.
+ES2002b.asr.240,1186.280,1191.061,SPEAKER_04,Just gives us a rough idea of where the will to spend money on TV equipment is.
+ES2002b.asr.241,1191.901,1194.122,SPEAKER_04,Mostly focused around the 25 age group.
+ES2002b.asr.242,1194.642,1195.002,SPEAKER_01,Yeah.
+ES2002b.asr.243,1195.062,1197.503,SPEAKER_01,So do you think we're aiming at a fairly young market then?
+ES2002b.asr.244,1198.765,1199.946,SPEAKER_04,Sort of young professional.
+ES2002b.asr.245,1200.346,1200.706,SPEAKER_04,Yeah.
+ES2002b.asr.246,1201.166,1202.567,SPEAKER_01,Okay.
+ES2002b.asr.247,1202.907,1208.289,SPEAKER_01,Do you think then voice recognition is something we should really seriously consider?
+ES2002b.asr.248,1210.610,1211.650,SPEAKER_01,"What do you think, Craig?"
+ES2002b.asr.249,1212.010,1215.892,SPEAKER_03,"Well, do you not say it was the adults that were going for the voice recognition?"
+ES2002b.asr.250,1216.992,1220.294,SPEAKER_03,Yeah.
+ES2002b.asr.251,1220.394,1223.915,SPEAKER_04,It does fit with the market that we're sort of identifying in terms of...
+ES2002b.asr.252,1224.608,1233.530,SPEAKER_01,"I think we are going to have to narrow it down to say, let's target these people and give them what they want, because there needs to be some kind of selling point to it."
+ES2002b.asr.253,1234.010,1246.913,SPEAKER_01,"So anybody, anything to add, just kind of young professionals, like if we are going to include speech recognition, it's kind of between 15 and 35, seems to be like a really high response to that."
+ES2002b.asr.254,1247.473,1250.256,SPEAKER_01,So we could say that was our target.
+ES2002b.asr.255,1250.316,1253.659,SPEAKER_02,I think 25 to 35 is fair to add that in.
+ES2002b.asr.256,1253.719,1259.183,SPEAKER_02,Because that's more than half your group of people who are willing to at least try and use your technology.
+ES2002b.asr.257,1259.624,1261.425,SPEAKER_01,"Okay, so 15 to 35 look fairly young."
+ES2002b.asr.258,1262.046,1265.048,SPEAKER_01,They have a bit of expendable income to spend on this sort of thing.
+ES2002b.asr.259,1265.068,1268.972,SPEAKER_02,I think perhaps that age group is significant as well because those are people who use the computer.
+ES2002b.asr.260,1269.932,1273.313,SPEAKER_02,who are familiar with computers in their everyday work.
+ES2002b.asr.261,1273.493,1285.836,SPEAKER_02,"I think people who are maybe about, I wouldn't say 35, but people who are 40ish and above now would not be so dependent and reliant on a computer or a mobile phone or something like that."
+ES2002b.asr.262,1286.136,1287.797,SPEAKER_02,"These are people who are gadgety, right?"
+ES2002b.asr.263,1287.817,1292.798,SPEAKER_02,"People who are growing up used to, you know, in schools and in universities when they go on to their working lives."
+ES2002b.asr.264,1292.978,1296.521,SPEAKER_01,"Yeah, so they're not shy away from something quite high-tech."
+ES2002b.asr.265,1296.561,1302.585,SPEAKER_01,That's a good point.
+ES2002b.asr.266,1303.346,1306.308,SPEAKER_01,Shall we make the decision to include speech recognition?
+ES2002b.asr.267,1307.208,1307.649,SPEAKER_01,If we can.
+ES2002b.asr.268,1308.049,1308.309,SPEAKER_01,Okay.
+ES2002b.asr.269,1308.329,1308.910,SPEAKER_02,Why is that?
+ES2002b.asr.270,1308.950,1309.130,SPEAKER_02,Right.
+ES2002b.asr.271,1309.150,1309.290,SPEAKER_02,Okay.
+ES2002b.asr.272,1325.949,1327.249,SPEAKER_04,Could it be an on-off thing?
+ES2002b.asr.273,1327.909,1330.470,SPEAKER_04,"Like, if you want it... We can activate and deactivate."
+ES2002b.asr.274,1330.490,1338.172,SPEAKER_02,We're trying to lock ourselves into a particular kind of technology rather than focusing on exactly what are the features that we're going to say.
+ES2002b.asr.275,1338.632,1344.033,SPEAKER_02,"You know, say speech recognition is good for this, speech recognition is not good for this."
+ES2002b.asr.276,1344.113,1346.734,SPEAKER_02,I suggest that we think about speech recognition.
+ES2002b.asr.277,1346.794,1352.895,SPEAKER_02,"It's something that can be used to fulfill a function, but at the end of the day, we don't look at the technology, but we look at the function first."
+ES2002b.asr.278,1353.475,1358.139,SPEAKER_01,Do you want to give us your presentation?
+ES2002b.asr.279,1358.499,1362.483,SPEAKER_01,It might have been a good idea to all deliver our presentations and then discuss.
+ES2002b.asr.280,1362.503,1366.066,SPEAKER_04,Good to get ideas out while they're fresh in mind.
+ES2002b.asr.281,1366.226,1366.866,SPEAKER_01,Exactly.
+ES2002b.asr.282,1367.807,1370.129,SPEAKER_01,It's something that's just occurred to me as well.
+ES2002b.asr.283,1371.810,1378.676,SPEAKER_01,"If we incorporate speech recognition, that's appealing to people maybe with a physical disability as well."
+ES2002b.asr.284,1379.316,1388.084,SPEAKER_04,"Yeah, and not losing, and also it helps in terms of people not losing this, you know, they're saying, oh, I lose it in the couch."
+ES2002b.asr.285,1389.385,1395.691,SPEAKER_04,"It's like we're kind of, what we're sort of getting into here is mating different design features together."
+ES2002b.asr.286,1397.112,1405.517,SPEAKER_03,"One problem with speech recognition is I've actually seen one of them used, and the technology in that one wasn't particularly amusing, so you end up yelling at the control for hours."
+ES2002b.asr.287,1405.797,1406.357,SPEAKER_03,Really?
+ES2002b.asr.288,1406.657,1407.558,SPEAKER_03,I've really seen one before.
+ES2002b.asr.289,1407.578,1413.201,SPEAKER_01,Do you think maybe we need further advances in that kind of area until it's worthwhile incorporating it?
+ES2002b.asr.290,1413.221,1415.282,SPEAKER_03,I think it would probably be quite expensive to end.
+ES2002b.asr.291,1415.362,1416.362,SPEAKER_00,Of course not.
+ES2002b.asr.292,1417.623,1418.223,SPEAKER_00,There you go.
+ES2002b.asr.293,1422.093,1423.734,SPEAKER_02,"Well, this is just the working design."
+ES2002b.asr.294,1425.834,1428.535,SPEAKER_02,"Well, this is just how I would go about it."
+ES2002b.asr.295,1429.835,1433.936,SPEAKER_02,"I guess I try to define what we're doing now, try to define what we're trying to get done."
+ES2002b.asr.296,1434.556,1437.037,SPEAKER_02,"I think in a practical way, we kind of know what it is."
+ES2002b.asr.297,1437.237,1443.538,SPEAKER_02,"We've used it, we're familiar with it, but we haven't narrowed down exactly what are the things we're trying to fulfill."
+ES2002b.asr.298,1445.099,1448.819,SPEAKER_02,"Besides the basics, I think in the back of our minds, we know what the basics are."
+ES2002b.asr.299,1449.220,1450.740,SPEAKER_02,"It's to change channels, it's to change volume,"
+ES2002b.asr.300,1451.640,1453.141,SPEAKER_02,"in like specifics, right?"
+ES2002b.asr.301,1453.201,1454.982,SPEAKER_02,Which one of the basics are you trying to target?
+ES2002b.asr.302,1455.882,1460.104,SPEAKER_02,Are there certain parts of the basics that are more important or less important than the basics?
+ES2002b.asr.303,1460.144,1468.448,SPEAKER_02,"And I just, the idea is just to get everybody to, I usually have a design as a basic."
+ES2002b.asr.304,1468.968,1471.930,SPEAKER_02,"So, you know, things that, to start everything going."
+ES2002b.asr.305,1472.570,1476.132,SPEAKER_02,"But I guess everybody does have some ideas, so I don't think there's a need for that."
+ES2002b.asr.306,1478.954,1483.158,SPEAKER_02,"Okay, this finding things is a little bit confusing, so I'll go into the diagram first."
+ES2002b.asr.307,1483.398,1489.163,SPEAKER_02,"It just explains how the process goes through from the basic technology point of view, the basic steps that you need."
+ES2002b.asr.308,1489.864,1492.446,SPEAKER_02,And the diagram in this slide probably works better.
+ES2002b.asr.309,1493.607,1498.708,SPEAKER_02,"Okay, you need some power source, like a battery or something to keep it going."
+ES2002b.asr.310,1498.908,1504.550,SPEAKER_02,And that power source is important because it ties you down to how long the device will last.
+ES2002b.asr.311,1505.370,1514.272,SPEAKER_02,"It ties you down perhaps a bit later on in terms of technologies, how far you can transmit the signal or the complexity of the functions that you want."
+ES2002b.asr.312,1514.292,1516.292,SPEAKER_02,"Like for example, voice recognition, right?"
+ES2002b.asr.313,1516.612,1520.653,SPEAKER_02,"That might be constrained because you might need to power a microphone, you might need to power other things."
+ES2002b.asr.314,1521.173,1523.014,SPEAKER_02,So that's one perhaps constraint there.
+ES2002b.asr.315,1526.135,1538.679,SPEAKER_02,"Okay, the basic thing is there's a user interface where people punch a button or talk into it or smile to it or blink their eyes, whatever, you know, and that picks up an input from a user."
+ES2002b.asr.316,1539.160,1551.384,SPEAKER_02,"A logic, a series of logic has to decide what the user is telling the device and the device has to, you know, based on you push button A, so I will do something with button A, so maybe button A is the power button."
+ES2002b.asr.317,1553.005,1557.148,SPEAKER_02,"And then it needs to be able to send the signal out to the device itself, which is the receiver here."
+ES2002b.asr.318,1558.068,1561.611,SPEAKER_02,And I think that's about it in terms of my design.
+ES2002b.asr.319,1562.972,1564.013,SPEAKER_02,It's fairly general.
+ES2002b.asr.320,1564.773,1571.238,SPEAKER_02,"And I guess the purpose of this is also not to restrict you in the way you're thinking, like voice recognition, right?"
+ES2002b.asr.321,1573.199,1578.323,SPEAKER_02,"If it's something which is important, then we just add more power rather than having to think that we don't have enough power."
+ES2002b.asr.322,1578.343,1579.824,SPEAKER_02,So it's not really a constraint in that sense.
+ES2002b.asr.323,1580.464,1586.288,SPEAKER_02,"I mean, these are functionally, you know, the base of what technology has to do."
+ES2002b.asr.324,1587.049,1591.532,SPEAKER_02,"So I guess the rest of it, I think we should, maybe you want to go back to what the functions are?"
+ES2002b.asr.325,1591.812,1594.313,SPEAKER_02,I think that's more relevant to the discussion.
+ES2002b.asr.326,1594.634,1598.236,SPEAKER_01,"Well, do you want to finish up your whole presentation?"
+ES2002b.asr.327,1598.356,1599.177,SPEAKER_01,Are you all done?
+ES2002b.asr.328,1599.757,1603.899,SPEAKER_02,"Since we're on the topic of the technology, what are our options?"
+ES2002b.asr.329,1603.919,1607.440,SPEAKER_02,Is this the only way that we go about it?
+ES2002b.asr.330,1624.827,1627.269,SPEAKER_02,These aren't technology options in that sense.
+ES2002b.asr.331,1627.309,1632.292,SPEAKER_02,This is just basic principles and basic components that are needed.
+ES2002b.asr.332,1632.312,1645.482,SPEAKER_02,"For example, if you need it to add a voice recognition, then your user interface will be split, broken down into more components, which you have a microphone, a VR, and stuff like that."
+ES2002b.asr.333,1645.582,1648.123,SPEAKER_01,So this just shows how we're kind of modularizing the whole thing?
+ES2002b.asr.334,1648.344,1648.764,SPEAKER_01,Okay.
+ES2002b.asr.335,1648.924,1659.547,SPEAKER_02,"So each component represents one function, but I think the basic functions of the logic, the transmitter, and the receiver, and the power are things that you won't have to care about."
+ES2002b.asr.336,1660.367,1665.729,SPEAKER_02,"And those are things that, based on what your user interface requires, they will add more functionality to it."
+ES2002b.asr.337,1666.189,1670.670,SPEAKER_02,"There might be one other consideration, which would be the transmission between"
+ES2002b.asr.338,1671.410,1674.973,SPEAKER_02,"The remote control and the TV, for example."
+ES2002b.asr.339,1675.594,1680.438,SPEAKER_02,Are we going to restrict ourselves to using the traditional technologies of the infrared?
+ES2002b.asr.340,1680.478,1685.222,SPEAKER_02,Because that's something you need to be physically pointing to.
+ES2002b.asr.341,1685.262,1693.669,SPEAKER_01,"Well, a worry that was expressed in the new requirements was that if we made this too complex, it would affect how long it took us to get this to market."
+ES2002b.asr.342,1694.610,1706.860,SPEAKER_01,"I suspect it might be a good idea just to restrict our creative influence on this on the user interface and not worry so much about how we transmit it, because it's tried and tested in infrared."
+ES2002b.asr.343,1707.260,1712.605,SPEAKER_02,There might be one other problem with the transmission in particular right now since we're talking about voice recognition.
+ES2002b.asr.344,1713.205,1717.526,SPEAKER_02,"If somebody's going to talk to the device, you ideally want them to hold it to them."
+ES2002b.asr.345,1718.526,1728.169,SPEAKER_02,"You may not require that, but it's something very natural, I guess, to hold it, signal to the user, and push a button maybe to start talking about it."
+ES2002b.asr.346,1728.389,1729.749,SPEAKER_02,Then you need to send the signal out.
+ES2002b.asr.347,1729.769,1731.990,SPEAKER_02,"So if you're using infrared, the line of sight."
+ES2002b.asr.348,1733.171,1737.254,SPEAKER_02,Say the TV's at that chair and I'm standing in front of here and the transmitter is here.
+ES2002b.asr.349,1737.474,1738.055,SPEAKER_02,It blocks it.
+ES2002b.asr.350,1738.715,1744.940,SPEAKER_02,"So in that sense, there's not really a restriction, but it's something you may have to think about later on in the process."
+ES2002b.asr.351,1745.641,1747.903,SPEAKER_04,And just a clarification before we finish this.
+ES2002b.asr.352,1748.763,1760.966,SPEAKER_04,"Does our controller have the option of being on a standard frequency as all of the other equipment, so that the one controller can control several pieces of equipment?"
+ES2002b.asr.353,1761.006,1768.388,SPEAKER_02,"There's not much specific information, but I think that one indication of infrared means that you're just targeting traditional devices."
+ES2002b.asr.354,1768.608,1770.488,SPEAKER_02,Because infrared is something which everybody has.
+ES2002b.asr.355,1770.608,1775.091,SPEAKER_01,"Well, in the new requirements spec, they said just to focus on the TV."
+ES2002b.asr.356,1775.151,1776.612,SPEAKER_01,"So that's what we should do for now, I think."
+ES2002b.asr.357,1776.912,1779.014,SPEAKER_01,Something I was wondering about was the power.
+ES2002b.asr.358,1779.554,1784.478,SPEAKER_01,Is it worth considering having a charging unit as opposed to just regular batteries?
+ES2002b.asr.359,1784.938,1787.540,SPEAKER_01,"I mean, is that something you really want to go into, do you think?"
+ES2002b.asr.360,1787.680,1790.242,SPEAKER_01,Or should we just consider running on regular batteries?
+ES2002b.asr.361,1790.842,1819.268,SPEAKER_02,component point of view there's added complexity you add cost to it and then there's probably the fact that you need another physical component you need a docking cradle for example put it into charge or you need to get the user to plug it in most users are already used to the idea of buying batteries and putting it into the controller but unless the controller is going to consume a lot of batteries like he's going to run through like 20 batteries a month then i don't think rechargeable is something which
+ES2002b.asr.362,1820.848,1834.351,SPEAKER_01,I'm just going to recap what I said at the start.
+ES2002b.asr.363,1834.391,1842.973,SPEAKER_01,The whole point of this meeting was to absolutely finalise who we're going to aim this at and what exactly the product is going to do.
+ES2002b.asr.364,1843.533,1855.618,SPEAKER_01,"So just to recap, are we all happy about the idea of aiming the product at the 15 to 35 bracket?"
+ES2002b.asr.365,1856.698,1860.020,SPEAKER_01,And also the actual functions of what it's going to do.
+ES2002b.asr.366,1860.380,1861.921,SPEAKER_01,"Do you want to recap on that, Craig?"
+ES2002b.asr.367,1863.421,1872.745,SPEAKER_03,"I think we used to say it was going to be the most basic stuff possible on our up and down channels, up and down volume, and skip to our channel."
+ES2002b.asr.368,1875.410,1881.094,SPEAKER_04,Is it going to include any of the more advanced features or are we going to eliminate those?
+ES2002b.asr.369,1881.654,1888.979,SPEAKER_03,"I think we include mute, but apart from that, I think we just go for the simpleness."
+ES2002b.asr.370,1889.219,1893.842,SPEAKER_04,Is it not an option still that we include some things just as a sort of under a door?
+ES2002b.asr.371,1895.003,1897.225,SPEAKER_01,"Yeah, it's optional functions."
+ES2002b.asr.372,1897.245,1913.521,SPEAKER_04,"What I'd be a bit worried about is if someone had previously developed habits of expecting to control surround sound or this and that with their controller, and then they get ours, it doesn't have that."
+ES2002b.asr.373,1913.541,1915.263,SPEAKER_04,I don't know if that would be a problem.
+ES2002b.asr.374,1916.662,1924.468,SPEAKER_02,"Another thing that you were saying about categorizing the controls, maybe I could suggest we break them down into three simple categories."
+ES2002b.asr.375,1925.109,1929.712,SPEAKER_02,"One would be audio controls, one would be video controls, the other one would be a device."
+ES2002b.asr.376,1930.493,1942.642,SPEAKER_02,"This may not map very well to advanced functionality especially, but I think that from a manufacturer's point of view, from a person designing the device, but I think from a point of view of a person using the device,"
+ES2002b.asr.377,1943.222,1945.324,SPEAKER_02,"You know, a TV is something they see and something they hear."
+ES2002b.asr.378,1946.224,1949.827,SPEAKER_02,"And it's something they do other things to, like turn it on and turn it off."
+ES2002b.asr.379,1950.507,1952.549,SPEAKER_02,"So what we could have is like three buckets, right?"
+ES2002b.asr.380,1952.709,1955.631,SPEAKER_02,"Where we could throw things into, like, if we want this feature, let's throw it into there."
+ES2002b.asr.381,1955.931,1959.313,SPEAKER_02,"And then from there, decide whether it's basic or it's non-basic."
+ES2002b.asr.382,1959.373,1961.535,SPEAKER_02,And it might help with the visualization.
+ES2002b.asr.383,1961.915,1964.917,SPEAKER_02,And it would actually help with the component build as well.
+ES2002b.asr.384,1965.217,1965.677,SPEAKER_02,Okay.
+ES2002b.asr.385,1965.997,1966.437,SPEAKER_02,"Okay, great."
+ES2002b.asr.386,1966.577,1967.898,SPEAKER_01,Right.
+ES2002b.asr.387,1968.578,1972.139,SPEAKER_01,"Okay, well, I've got five minutes to wrap up now."
+ES2002b.asr.388,1972.339,1974.099,SPEAKER_01,Next thing we're doing is having lunch.
+ES2002b.asr.389,1975.039,1979.720,SPEAKER_01,And then we're going to have 30 minutes of working on the next stage.
+ES2002b.asr.390,1979.940,1986.182,SPEAKER_01,So I'll be putting the minutes of this meeting into the project documents folder.
+ES2002b.asr.391,1986.842,1993.324,SPEAKER_01,So I guess just to confirm that we know what we're doing in the 30 minutes after lunch anyway.
+ES2002b.asr.392,1995.964,2001.246,SPEAKER_01,"For our industrial designer, you're going to be thinking about the components concept."
+ES2002b.asr.393,2001.346,2004.127,SPEAKER_01,"User interface designer, you're going to be thinking about our user interface."
+ES2002b.asr.394,2004.387,2006.608,SPEAKER_01,"And marketing, you're going to be thinking about trend watching."
+ES2002b.asr.395,2007.428,2009.788,SPEAKER_01,And you'll all get specific instructions as well.
+ES2002b.asr.396,2010.349,2017.911,SPEAKER_01,So just to ask now if you've got anything else you've thought about while we've been talking.
+ES2002b.asr.397,2018.711,2020.712,SPEAKER_01,Do you want to start with David?
+ES2002b.asr.398,2021.232,2022.312,SPEAKER_01,Anything else to say at all?
+ES2002b.asr.399,2023.473,2023.673,SPEAKER_01,No?
+ES2002b.asr.400,2023.933,2024.213,SPEAKER_01,Okay.
+ES2002b.asr.401,2025.193,2037.524,SPEAKER_04,"Yeah, I just wanted to ask then before we wrap up, should we agree for sake of sort of clarity and when we resume that we'll use this idea, David's proposed, where we think of these three sort of buckets?"
+ES2002b.asr.402,2037.844,2040.106,SPEAKER_04,"Yeah, I think that's definitely a good idea."
+ES2002b.asr.403,2040.546,2041.547,SPEAKER_04,"Okay, we're talking about this."
+ES2002b.asr.404,2042.088,2042.688,SPEAKER_04,Should we do that then?
+ES2002b.asr.405,2042.868,2043.209,SPEAKER_04,Yeah.
+ES2002b.asr.406,2043.289,2044.770,SPEAKER_04,"Okay, great."
+ES2002b.asr.407,2044.950,2048.373,SPEAKER_03,"Just about the three buckets, what would go on the device functions one?"
+ES2002b.asr.408,2048.885,2049.545,SPEAKER_02,Things like on-off.
+ES2002b.asr.409,2050.826,2052.886,SPEAKER_02,Because they don't have anything to do with what you see.
+ES2002b.asr.410,2053.566,2057.727,SPEAKER_02,"I mean, in terms of picture and the entertainment value."
+ES2002b.asr.411,2058.867,2060.888,SPEAKER_02,And channel.
+ES2002b.asr.412,2061.168,2061.688,SPEAKER_02,And channel.
+ES2002b.asr.413,2062.168,2067.089,SPEAKER_02,"Because the on-off also goes... On-off like power, not on-off sound."
+ES2002b.asr.414,2067.129,2068.450,SPEAKER_02,On-off video.
+ES2002b.asr.415,2068.770,2071.190,SPEAKER_02,Although you don't turn off the video on your TV.
+ES2002b.asr.416,2071.230,2073.811,SPEAKER_02,But you might want to turn off the sound.
+ES2002b.asr.417,2073.831,2077.012,SPEAKER_02,"Say you want to pick up the phone, there's a mute button."
+ES2002b.asr.418,2077.032,2078.292,SPEAKER_02,You have a choice of putting it on to...
+ES2002b.asr.419,2080.354,2085.700,SPEAKER_02,okay so you're gonna have audio which is gonna be like you know your base settings and actual volume okay okay and then visual
+ES2002b.asr.420,2097.574,2100.816,SPEAKER_01,"Okay, so brightness, contrast, things like that."
+ES2002b.asr.421,2100.896,2106.540,SPEAKER_01,"And then just actual device things like what channel you're watching, turning on and off, stuff like that."
+ES2002b.asr.422,2107.021,2108.682,SPEAKER_01,Okay.
+ES2002b.asr.423,2108.902,2116.527,SPEAKER_04,I suppose quite likely what would happen is in the device category there might be some which are just like the habitual standard and then others which are maybe a bit more...
+ES2002b.asr.424,2116.727,2118.729,SPEAKER_04,"Random, which we have no other place to put."
+ES2002b.asr.425,2118.769,2121.092,SPEAKER_02,We need it somewhere there.
+ES2002b.asr.426,2121.212,2125.497,SPEAKER_02,"Even if it doesn't map very clearly, what happens is that people at least have some in their mind."
+ES2002b.asr.427,2125.677,2126.478,SPEAKER_02,It's easy to use.
+ES2002b.asr.428,2126.598,2127.759,SPEAKER_02,I think that's one thing.
+ES2002b.asr.429,2129.561,2133.165,SPEAKER_02,"And I guess from the component point of view, it's easy to build as well because things are fixed."
+ES2002b.asr.430,2134.266,2134.687,SPEAKER_01,Okay.
+ES2002b.asr.431,2135.407,2143.353,SPEAKER_01,"So, yeah, I guess just things to think about are, you know, like the fact it's got to look good because of who we're, you know, targeting this at."
+ES2002b.asr.432,2143.694,2150.659,SPEAKER_01,"Something maybe kind of quirky in design, maybe make it kind of ergonomic kind of to hold, you know, things like that."
+ES2002b.asr.433,2152.220,2154.122,SPEAKER_01,So I guess that's it.
+ES2002b.asr.434,2154.142,2155.203,SPEAKER_01,That's the meeting over.
+ES2002b.asr.435,2155.723,2156.143,SPEAKER_01,Woo-hoo.
+ES2002b.asr.436,2162.676,2165.181,SPEAKER_04,Now we get to go find out what was picked up for lunch for us.
