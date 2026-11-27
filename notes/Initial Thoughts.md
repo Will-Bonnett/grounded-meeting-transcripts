@@ -41,3 +41,13 @@ When It comes to grading the results to work out WER, my proposed approach is to
 - C1: Minor change but no effect on ultimate meaning 
 
 - C2: Major change resulting in drastic change in meaning that can result in issues further up the pipeline.
+
+
+## Session 2
+So Took some time away to think a bit more, and my thoughts are possibly hold on the grading, only because when i think about the outcome of this project and with the time constraints, the benefit it gives of realistically a more accurate WER and where the differences are has diminishing returns. So my current thoughts are we keep the types, as it is easy to work out and has a little bit more info, but possibly hold and use that WER that gave the initial 28%, that also means we can hopefully run another couple of transcription models to see which one does the best, with the improvements that could be done with a longer time constraint being a further refined WER model and more models to compare. This also might need a restructure of the outputs im thinking a folder per meeting aswell for ease and readability. 
+
+Then I was also thinking about Task 2, from the comparison JSON, the layout seems clear to me, we have the screenshots from the meetings as jpgs, with the names being the timestamps, and we already have the timestamps of each block so it makes sense to link them easily with that, but also at some point we will have to run some OCR models, which again im thinking we should compare a couple options to see which is best and again easiest to work with in time frame, possibly building another JSON with the file name for each slide and the text, 
+
+And then again thinking about the final pipeline, My thinking is the pipeline we input the recording and slide folders which then would go through the transcription model, then have the slides which have been through the OCR process that we will choose, combining into one JSON, with flags for if one of the utterances we will work out later is detected?
+
+Thoughts on all these, this is what im invisioning right now but open to other options.
