@@ -130,8 +130,8 @@ def main() -> None:
                    default=["ES2002a", "ES2002b", "ES2002c", "ES2002d"])
     p.add_argument("--audio-dir", type=Path, default=Path("data/ami/meetings"))
     p.add_argument("--out", type=Path, default=Path("outputs/transcripts"))
-    p.add_argument("--model", default="large-v3",
-                   help="tiny, base, small, medium, large-v3, ... (default large-v3)")
+    p.add_argument("--model", default="large-v3-turbo",
+                   help="tiny, base, small, medium, large-v3, large-v3-turbo (default)")
     p.add_argument("--device", default="auto", choices=["auto", "cuda", "cpu"])
     p.add_argument("--compute-type", default="auto",
                    help="float16 / int8_float16 / int8 (default: float16 on GPU, int8 on CPU)")

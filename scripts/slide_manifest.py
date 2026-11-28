@@ -41,6 +41,8 @@ def main() -> None:
     p.add_argument("--seed", type=int, default=2026)
     p.add_argument("--out", type=Path, default=Path("outputs/slides"))
     p.add_argument("--labels", type=Path, default=Path("labels/ocr"))
+    p.add_argument("--resample", action="store_true",
+                   help="draw a new OCR sample even if labels/ocr/sample.csv exists")
     args = p.parse_args()
 
     groups = []
@@ -77,6 +79,12 @@ def main() -> None:
         w.writeheader()
         w.writerows(rows)
 
+    total = sum(r["n_images"] for r in rows)
+    print(f"{total} images -> {len(rows)} distinct groups -> {args.out / 'slide_groups.csv'}")
+    if (args.labels / "sample.csv").exists() and not args.resample:
+        print(f"Keeping existing {args.labels / 'sample.csv'} (use --resample to draw a new one)")
+        return
+
     sample = sorted(random.Random(args.seed).sample(rows, args.sample),
                     key=lambda r: (r["meeting"], float(r["start"])))
     args.labels.mkdir(parents=True, exist_ok=True)
@@ -92,8 +100,6 @@ def main() -> None:
             w.writerow({k: r[k] for k in ["group_id", "meeting", "image", "start", "end",
                                           "n_images", "path"]} | {"truth_file": str(truth)})
 
-    total = sum(r["n_images"] for r in rows)
-    print(f"{total} images -> {len(rows)} distinct groups -> {args.out / 'slide_groups.csv'}")
     print(f"Random sample of {args.sample} (seed {args.seed}) -> {args.labels / 'sample.csv'}")
     for r in sample:
         print(f"  {r['group_id']}  {r['meeting']}  {r['image']}  (x{r['n_images']})")

@@ -3,6 +3,9 @@
 Resolving deictic references ("this one", "that bit there") in engineering-style
 meetings, using the AMI Meeting Corpus (scenario series ES2002a–d).
 
+Write-up: `notes/Technical Exercise Writeup.md` · working notes for every stage: `notes/`
+· hand labels: `labels/`.
+
 ## Setup (Windows, Anaconda)
 
 Run these in an **Anaconda Prompt**, from the project folder.
@@ -15,11 +18,12 @@ conda activate cadillac
 :: 2. ffmpeg (needed to read audio)
 conda install -c conda-forge ffmpeg -y
 
-:: 3. WhisperX (pulls in CPU PyTorch 2.8 on Windows)
-pip install whisperx
+:: 3. WhisperX (pulls in CPU PyTorch 2.8 on Windows) and the OCR engines
+pip install whisperx easyocr pytesseract
+conda install -c conda-forge tesseract -y
 
 :: 4. Check it imports
-python -c "import whisperx, torch; print('ok', torch.__version__)"
+python -c "import whisperx, easyocr, torch; print('ok', torch.__version__)"
 ```
 
 Runs on CPU. WhisperX's speech recognition uses CTranslate2, which only
@@ -36,38 +40,67 @@ Every new terminal: `conda activate cadillac` before running anything.
 3. Create a file called `.env` in the project folder containing `HF_TOKEN=hf_yourtoken`.
    `.env` is git-ignored, so the token is never committed.
 
-## Pipeline
+## Running it
 
 ```bat
-python scripts\download_data.py        :: AMI audio, slides, annotations -> data\ami
-python scripts\build_reference.py      :: merge 4 speaker files -> data\reference
-python scripts\transcribe.py --meetings ES2002a   :: WhisperX -> outputs\transcripts
-python scripts\compare.py --model small --meetings ES2002a   :: WER -> outputs\comparison
+python scripts\download_data.py              :: AMI audio, slides, annotations -> data\ami (re-run to resume)
+python scripts\run_pipeline.py --status      :: where am I up to? (runs nothing)
+python scripts\run_pipeline.py               :: run every stage that isn't done yet
 ```
+
+`run_pipeline.py` checks each stage's outputs, runs only what's missing, and ends with a
+checklist:
+
+```
+  ✓  1  data            done       4/4 meetings' audio
+  ✓  2  reference       done       skipped (outputs exist)
+  ✓  3  transcribe      done       skipped (outputs exist)
+  ✗  4  wer             to do      4 output(s) missing
+  ...
+```
+
+| # | Stage | Script | Output |
+|---|---|---|---|
+| 1 | data | `download_data.py` | `data/ami/` |
+| 2 | reference | `build_reference.py` – merge AMI's 4 per-speaker files | `data/reference/` |
+| 3 | transcribe | `transcribe.py` – WhisperX + pyannote (diarisation reused across models) | `outputs/transcripts/<model>/` |
+| 4 | wer | `compare.py` – time-blocked alignment, WER, auto-C0 tags, wrong-speaker rate | `outputs/comparison/<model>/` |
+| 5 | der | `score_der.py` – diarisation error rate | `outputs/diarisation/` |
+| 6 | slide groups | `slide_manifest.py` – 101 captures → 45 distinct screens | `outputs/slides/slide_groups.csv` |
+| 7 | ocr | `run_ocr.py` – EasyOCR (Tesseract optional) | `outputs/slides/ocr/` |
+| 8 | screen types | `classify_screens.py` – zero-shot CLIP slide / screenshot / blank | `outputs/slides/screen_types_clip.csv` |
+| 9 | timeline | `build_timeline.py` – screens + whiteboard on the audio clock, linked to every segment and word, vague-word flag | `outputs/timeline/<meeting>/` |
+| 10 | timeline chart | `plot_timeline.py` | `notes/figures/timeline_overview.png` |
+| 11 | task 3 scoring | `score_deixis.py`, `resolve_deixis.py`, `plot_flags.py` | `outputs/deixis/`, `notes/figures/` |
+
+Options: `--meetings ES2002a`, `--model small`, `--force timeline` (redo a stage),
+`--dry-run`, `--type-source labels` (use the hand-checked screen types instead of CLIP),
+`--data <folder>` (any folder laid out as `<meeting>/audio/<meeting>.Mix-Headset.wav`,
+`<meeting>/slidesBackUp/*.jpg`, `<meeting>/whiteboard/`). Stages 2, 4, 5 and 11 need the AMI
+reference or hand labels and are skipped (n/a) for meetings without them.
+
+Settings that matter: slide offset 0 s and whiteboard offset −20.2 s (`build_timeline.py
+--slide-offset / --whiteboard-offset`, see `notes/Timeline and synchronisation.md`); vague
+words in `config/vague_terms.json`.
+
+## Other scripts
 
 | Script | What it does |
 |---|---|
-| `scripts/download_data.py` | Downloads the AMI files used (re-run to resume) |
 | `scripts/explore_reference.py` | Summary statistics of the reference transcripts |
-| `scripts/build_reference.py` | One time-ordered reference per meeting (words, utterances, RTTM) |
-| `scripts/transcribe.py` | WhisperX ASR + alignment + diarisation, with timings |
-| `scripts/compare.py` | Time-blocked alignment against the reference; WER, error list for grading |
 | `scripts/plot_asr.py` | WER (with / without auto-C0) vs processing speed, one point per model |
 | `scripts/make_av_check.py` | Side-by-side Corner/Overhead video with meeting audio and clock, for sync checks |
-| `scripts/slide_manifest.py` | Groups near-identical slide captures (101 -> 45); random OCR test sample |
-| `scripts/run_ocr.py` | Tesseract (raw / preprocessed) and EasyOCR on every distinct slide |
-| `scripts/score_ocr.py` | CER, WER, word recall/precision against hand-typed slide text |
-| `scripts/plot_ocr.py` | OCR result charts -> `notes/figures/` |
-| `scripts/classify_screens.py` | Zero-shot CLIP screen type (slide / screenshot / blank), scored against labels |
-| `scripts/score_deixis.py` | Task 3: brute-force vague-word baseline scored against hand labels (precision, recall, per word / category) |
-| `scripts/resolve_deixis.py` | Task 3 steps 4-5: "what's on screen" baseline, lag, text-match and router resolvers scored on the hand labels, with failure reasons |
-| `scripts/screen_sheet.py` | Picture sheet of each meeting's distinct screens with group IDs (for filling `true_screen`) |
-| `scripts/plot_flags.py` | Timeline chart of every brute-force flag (hit / miss) against the hand labels |
-| `scripts/make_label_page.py` | Task 3: local labelling page (playback, scrolling transcript, current screen, label form, CSV export) |
-| `scripts/plot_timeline.py` | Timeline chart: speech, screen captures and whiteboard per meeting |
-| `scripts/build_timeline.py` | Task 2: screen + whiteboard timeline on the audio clock, linked to transcript segments and words |
+| `scripts/score_ocr.py`, `plot_ocr.py` | OCR CER / WER / recall / precision against hand-typed slide text, charts |
+| `scripts/screen_sheet.py` | Picture sheet of each meeting's screens with group IDs |
+| `scripts/make_label_page.py` | Task 3 labelling page (playback, scrolling transcript, current screen, label form, CSV export) |
+| `scripts/labels_io.py` | Reads the hand-label CSVs (tolerates editor column padding) |
 
-OCR needs: `conda install -c conda-forge tesseract -y` and `pip install pytesseract easyocr`.
+## Hand labels
+
+- `labels/deixis/ES2002{b,c,d}_labels.csv` – 43 references found by watching the meetings
+  (all labels are my own; no model proposed candidates), with `watched_spans.json`.
+- `labels/screen_types.csv` – screen type for all 45 distinct screens (drafted, then checked).
+- `labels/ocr/` – hand-typed text for 12 randomly sampled screens.
 
 ## Data
 
@@ -77,3 +110,4 @@ Data is not included in this repo. Files used, from the
 - AMI manual annotations v1.6.2 (`words/`, `segments/`, `corpusResources/`)
 - `ES2002{a,b,c,d}/audio/ES2002x.Mix-Headset.wav`
 - `ES2002{a,b,c,d}/slidesBackUp/`, `whiteboard/`, `pens/`, `shared-doc/`
+- Optional: `ES2002{a,b,c,d}/video/ES2002x.Corner.avi`, `ES2002x.Overhead.avi` (sync checks only)

@@ -395,7 +395,7 @@ def compare(meeting: str, ref_dir: Path, hyp_dir: Path, out_dir: Path) -> dict:
 
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    p.add_argument("--model", default="small", help="subfolder of outputs/transcripts")
+    p.add_argument("--model", default="large-v3-turbo", help="subfolder of outputs/transcripts")
     p.add_argument("--meetings", nargs="+", default=["ES2002a"])
     p.add_argument("--ref-dir", type=Path, default=Path("data/reference"))
     p.add_argument("--hyp-root", type=Path, default=Path("outputs/transcripts"))
