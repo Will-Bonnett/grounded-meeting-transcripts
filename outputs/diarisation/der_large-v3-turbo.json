@@ -1,0 +1,154 @@
+{
+  "ES2002a": {
+    "no_collar": {
+      "DER": 0.1246,
+      "missed": 0.0663,
+      "false_alarm": 0.0398,
+      "confusion": 0.0184,
+      "reference_speech_s": 890.5,
+      "overlap_share": 0.0999,
+      "speakers_ref": 4,
+      "speakers_hyp": 4,
+      "mapping": {
+        "SPEAKER_00": "MEE006",
+        "SPEAKER_01": "MEE007",
+        "SPEAKER_02": "MEE008",
+        "SPEAKER_03": "FEE005"
+      }
+    },
+    "collar_0.25": {
+      "DER": 0.0668,
+      "missed": 0.0446,
+      "false_alarm": 0.0166,
+      "confusion": 0.0056,
+      "reference_speech_s": 692.6,
+      "overlap_share": 0.0523,
+      "speakers_ref": 4,
+      "speakers_hyp": 4,
+      "mapping": {
+        "SPEAKER_00": "MEE006",
+        "SPEAKER_01": "MEE007",
+        "SPEAKER_02": "MEE008",
+        "SPEAKER_03": "FEE005"
+      }
+    },
+    "scored_span_s": [
+      50.4,
+      1109.5
+    ]
+  },
+  "ES2002b": {
+    "no_collar": {
+      "DER": 0.113,
+      "missed": 0.0569,
+      "false_alarm": 0.0217,
+      "confusion": 0.0345,
+      "reference_speech_s": 2178.4,
+      "overlap_share": 0.1146,
+      "speakers_ref": 4,
+      "speakers_hyp": 5,
+      "mapping": {
+        "SPEAKER_01": "FEE005",
+        "SPEAKER_02": "MEE006",
+        "SPEAKER_03": "MEE007",
+        "SPEAKER_04": "MEE008"
+      }
+    },
+    "collar_0.25": {
+      "DER": 0.0516,
+      "missed": 0.0306,
+      "false_alarm": 0.0094,
+      "confusion": 0.0116,
+      "reference_speech_s": 1704.7,
+      "overlap_share": 0.0502,
+      "speakers_ref": 4,
+      "speakers_hyp": 5,
+      "mapping": {
+        "SPEAKER_01": "FEE005",
+        "SPEAKER_02": "MEE006",
+        "SPEAKER_03": "MEE007",
+        "SPEAKER_04": "MEE008"
+      }
+    },
+    "scored_span_s": [
+      14.6,
+      2165.8
+    ]
+  },
+  "ES2002c": {
+    "no_collar": {
+      "DER": 0.0996,
+      "missed": 0.0441,
+      "false_alarm": 0.0303,
+      "confusion": 0.0251,
+      "reference_speech_s": 2305.9,
+      "overlap_share": 0.101,
+      "speakers_ref": 4,
+      "speakers_hyp": 4,
+      "mapping": {
+        "SPEAKER_00": "FEE005",
+        "SPEAKER_01": "MEE006",
+        "SPEAKER_02": "MEE008",
+        "SPEAKER_03": "MEE007"
+      }
+    },
+    "collar_0.25": {
+      "DER": 0.043,
+      "missed": 0.0229,
+      "false_alarm": 0.0116,
+      "confusion": 0.0086,
+      "reference_speech_s": 1815.5,
+      "overlap_share": 0.0442,
+      "speakers_ref": 4,
+      "speakers_hyp": 4,
+      "mapping": {
+        "SPEAKER_00": "FEE005",
+        "SPEAKER_01": "MEE006",
+        "SPEAKER_02": "MEE008",
+        "SPEAKER_03": "MEE007"
+      }
+    },
+    "scored_span_s": [
+      0.0,
+      2406.1
+    ]
+  },
+  "ES2002d": {
+    "no_collar": {
+      "DER": 0.1614,
+      "missed": 0.0745,
+      "false_alarm": 0.0383,
+      "confusion": 0.0485,
+      "reference_speech_s": 2430.8,
+      "overlap_share": 0.1461,
+      "speakers_ref": 4,
+      "speakers_hyp": 4,
+      "mapping": {
+        "SPEAKER_00": "MEE007",
+        "SPEAKER_01": "MEE008",
+        "SPEAKER_02": "MEE006",
+        "SPEAKER_03": "FEE005"
+      }
+    },
+    "collar_0.25": {
+      "DER": 0.0817,
+      "missed": 0.0453,
+      "false_alarm": 0.0123,
+      "confusion": 0.0241,
+      "reference_speech_s": 1714.8,
+      "overlap_share": 0.0732,
+      "speakers_ref": 4,
+      "speakers_hyp": 4,
+      "mapping": {
+        "SPEAKER_00": "MEE007",
+        "SPEAKER_01": "MEE008",
+        "SPEAKER_02": "MEE006",
+        "SPEAKER_03": "FEE005"
+      }
+    },
+    "scored_span_s": [
+      2.4,
+      2400.9
+    ]
+  }
+}
