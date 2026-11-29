@@ -1,6 +1,8 @@
-# --- Brief (not ours to publish) ---
+# --- Brief (not ours to publish) and the submitted write-up ---
 AI_Aero_Technical_Exercise.docx
 ~$*.docx
+notes/Technical Exercise Writeup*.md
+notes/*.pdf
 
 # --- Data: large, and the brief asks us not to send it ---
 data/

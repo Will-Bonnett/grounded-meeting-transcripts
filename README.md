@@ -3,8 +3,7 @@
 Resolving deictic references ("this one", "that bit there") in engineering-style
 meetings, using the AMI Meeting Corpus (scenario series ES2002a–d).
 
-Write-up: `notes/Technical Exercise Writeup.md` · working notes for every stage: `notes/`
-· hand labels: `labels/`.
+Working notes for every stage: `notes/` · hand labels: `labels/`.
 
 ## Setup (Windows, Anaconda)
 
@@ -18,13 +17,27 @@ conda activate cadillac
 :: 2. ffmpeg (needed to read audio)
 conda install -c conda-forge ffmpeg -y
 
-:: 3. WhisperX (pulls in CPU PyTorch 2.8 on Windows) and the OCR engines
-pip install whisperx easyocr pytesseract
+:: 3. Tesseract (OCR engine), then the Python packages at the versions used here
 conda install -c conda-forge tesseract -y
+pip install -r requirements.txt
 
 :: 4. Check it imports
 python -c "import whisperx, easyocr, torch; print('ok', torch.__version__)"
 ```
+
+**Without conda:** install [ffmpeg](https://ffmpeg.org/download.html) and
+[Tesseract](https://github.com/tesseract-ocr/tesseract) yourself (they aren't Python
+packages) and make sure both are on your PATH, then, in a Python 3.11 virtual environment:
+
+```bat
+python -m venv .venv
+.venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+`requirements.txt` pins the packages the scripts use, at the versions this project was run
+with (Python 3.11.18, CPU PyTorch 2.8.0). `requirements-full.txt` is the complete snapshot
+of that environment, for an exact reproduction: `pip install -r requirements-full.txt`.
 
 Runs on CPU. WhisperX's speech recognition uses CTranslate2, which only
 supports NVIDIA GPUs, so an AMD GPU is not used. On an NVIDIA machine,
